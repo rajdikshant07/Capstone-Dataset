@@ -19,7 +19,6 @@ LandStack_Module3_PostGIS/
 ├── 04_Vector_Tiles/                # Vector tile configurations (pg_tileserv & martin) + interactive HTML demo
 ├── 05_ERD_and_Models/              # Mermaid ERD diagrams, visual models, and comprehensive data dictionary
 ├── 06_Documentation/               # Database architecture, spatial indexing guide, integration contracts
-├── 07_Study_Material/              # Complete study guide, 55+ viva Q&A, elevator pitch & presentation scripts
 ├── 08_Final_Deliverables/          # Audit reports, quality dashboard, and completion certificates
 ├── docker-compose.yml              # One-click Docker container orchestration (PostGIS + pg_tileserv + pgAdmin)
 ├── .env.example                    # Environment variable template
@@ -69,4 +68,4 @@ If you have local PostgreSQL 16 + PostGIS 3.4 installed:
 - **53,621 Clean Records Ingested:** 100% referential integrity with zero orphaned records.
 - **10 Production Spatial Queries:** Implemented, benchmarked, and exported (ULPIN single-window search, buffer proximity, overlap detection, geodetic area discrepancy, mortgage clearance, etc.).
 - **Dynamic MVT Vector Tile Serving:** High-performance binary protobuf tiles served at 60 FPS via MapLibre GL.
-- **Comprehensive Academic Suite:** 55+ Viva Q&A, 2-minute elevator pitch, 5-minute presentation script, and visual ERD.
+- **Enterprise Models & Documentation:** Visual ERD models, 271-column data dictionary, and multi-member API contracts.

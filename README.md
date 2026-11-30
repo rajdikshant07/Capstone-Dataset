@@ -28,14 +28,13 @@ MyRole/
 ├── LandStack_Module1/               # Module 1: Raw Synthetic Datasets & Generation Scripts
 ├── MODULE_1_FREEZE/                 # Module 1 Frozen Release (53,621 records, SHA-256 verified)
 ├── LandStack_Module2_ETL/           # Module 2: 13-Stage Automated ETL, Data Cleaning & Validation
-├── LandStack_Module3_PostGIS/       # Module 3: PostGIS 16 Database, GiST Indexes, Vector Tiles, ERD & Viva Suite
+├── LandStack_Module3_PostGIS/       # Module 3: PostGIS 16 Database, GiST Indexes, Vector Tiles & ERD
 │   ├── 01_Database_Schema/          # PostgreSQL 16 + PostGIS 3.4 DDL scripts & constraints
 │   ├── 02_Data_Ingestion/           # Standalone SQL dump (19.26 MB) & Python ingestion engine
 │   ├── 03_Spatial_Queries/          # 10 production spatial SQL queries benchmarked at 29.84 ms
 │   ├── 04_Vector_Tiles/             # pg_tileserv configuration & interactive web cadastre viewer
 │   ├── 05_ERD_and_Models/           # Mermaid ERD diagrams, visual architecture PNG & 271-col Data Dictionary
 │   ├── 06_Documentation/            # Technical architecture, spatial indexing guide & team API contracts
-│   ├── 07_Study_Material/           # Comprehensive study guide, 55+ Viva Q&A & presentation scripts
 │   └── 08_Final_Deliverables/       # Audit reports, quality Excel dashboard & release archives
 ├── docker-compose.yml               # PostGIS 16 + pg_tileserv + pgAdmin container orchestration
 ├── FREEZE_NOTES.md                  # Module 1 freeze documentation
@@ -87,11 +86,9 @@ Double-click [`LandStack_Module3_PostGIS/04_Vector_Tiles/vector_tile_demo.html`]
 
 ---
 
-## 📜 Academic Evaluation & Viva Voce Suite
-- **Complete Study Guide:** [`LandStack_Module3_PostGIS/07_Study_Material/MODULE_3_COMPLETE_STUDY_GUIDE.md`](LandStack_Module3_PostGIS/07_Study_Material/MODULE_3_COMPLETE_STUDY_GUIDE.md)
-- **55+ Viva Q&A:** [`LandStack_Module3_PostGIS/07_Study_Material/MODULE_3_VIVA_QUESTIONS_AND_ANSWERS.md`](LandStack_Module3_PostGIS/07_Study_Material/MODULE_3_VIVA_QUESTIONS_AND_ANSWERS.md)
-- **2-Minute Pitch & Presentation Script:** [`LandStack_Module3_PostGIS/07_Study_Material/MODULE_3_REVISION_NOTES.md`](LandStack_Module3_PostGIS/07_Study_Material/MODULE_3_REVISION_NOTES.md)
+## 📜 Quality Assurance & Audit
 - **Final Audit Report:** [`LandStack_Module3_PostGIS/08_Final_Deliverables/MODULE_3_FINAL_AUDIT.md`](LandStack_Module3_PostGIS/08_Final_Deliverables/MODULE_3_FINAL_AUDIT.md)
+- **Quality Dashboard:** [`LandStack_Module3_PostGIS/08_Final_Deliverables/phase3_database_quality_dashboard.xlsx`](LandStack_Module3_PostGIS/08_Final_Deliverables/phase3_database_quality_dashboard.xlsx)
 
 ---
 

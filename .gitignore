@@ -50,3 +50,7 @@ desktop.ini
 *.sqlite3
 pgdata/
 landstack_pgdata/
+
+# Internal Academic & Viva Voce Study Material (Local Only)
+07_Study_Material/
+**/07_Study_Material/
