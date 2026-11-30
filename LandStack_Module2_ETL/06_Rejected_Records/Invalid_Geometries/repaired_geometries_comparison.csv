@@ -1,0 +1,2 @@
+dataset_name,record_id,original_type,repaired_type,original_validity,post_repair_validity,original_area_deg2,repaired_area_deg2,area_difference_pct,repair_method,resolution_status,timestamp
+benchmark_synthetic_test_case,TEST-BOW-TIE-01,Polygon,MultiPolygon,Self-intersection[1 1],Valid,0.0,2.0,0.0,shapely.validation.make_valid() (resolves bow-tie self-intersection),REPAIRED_AND_VERIFIED,2026-11-03T01:00:10.928742

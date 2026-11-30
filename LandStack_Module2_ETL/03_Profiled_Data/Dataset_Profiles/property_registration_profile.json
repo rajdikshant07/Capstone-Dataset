@@ -1,0 +1,194 @@
+{
+  "dataset_name": "property_registration",
+  "input_path": "D:\\Study And Work\\College\\Seventh Semester\\Capstone\\MyRole\\MODULE_1_FREEZE\\02_Synthetic_Departmental_Records\\Registration\\property_registration.csv",
+  "file_format": "csv",
+  "category": "tabular",
+  "file_size_bytes": 634392,
+  "file_size_kb": 619.52,
+  "record_count": 2500,
+  "column_count": 15,
+  "primary_id_column": "registration_id",
+  "unique_id_count": 2500,
+  "id_duplicate_count": 0,
+  "exact_duplicate_rows": 0,
+  "total_null_cells": 0,
+  "overall_null_percentage": 0.0,
+  "geospatial_profile": null,
+  "columns": {
+    "registration_id": {
+      "data_type": "str",
+      "null_count": 0,
+      "null_percentage": 0.0,
+      "unique_values_count": 2500,
+      "top_frequencies": {
+        "REG_MH_000001": 1,
+        "REG_PB_000002": 1,
+        "REG_GJ_000003": 1,
+        "REG_PB_000004": 1,
+        "REG_PB_000005": 1
+      }
+    },
+    "parcel_id": {
+      "data_type": "str",
+      "null_count": 0,
+      "null_percentage": 0.0,
+      "unique_values_count": 2500,
+      "top_frequencies": {
+        "PRCL_27_05_001_0038": 1,
+        "PRCL_03_03_004_0041": 1,
+        "PRCL_24_01_003_0008": 1,
+        "PRCL_03_03_001_0063": 1,
+        "PRCL_03_04_002_0033": 1
+      }
+    },
+    "simulated_ulpin": {
+      "data_type": "str",
+      "null_count": 0,
+      "null_percentage": 0.0,
+      "unique_values_count": 2500,
+      "top_frequencies": {
+        "2705001MPRQKBK": 1,
+        "0303004Y4TK4SG": 1,
+        "2401003SPM9RL4": 1,
+        "0303001UCV7HBA": 1,
+        "0304002FJR3OZL": 1
+      }
+    },
+    "deed_number": {
+      "data_type": "str",
+      "null_count": 0,
+      "null_percentage": 0.0,
+      "unique_values_count": 2482,
+      "top_frequencies": {
+        "DOC-MH-2020-4947": 2,
+        "DOC-MH-2019-4586": 2,
+        "DOC-GJ-2022-6261": 2,
+        "DOC-GJ-2019-4921": 2,
+        "DOC-MH-2022-2476": 2
+      }
+    },
+    "deed_type": {
+      "data_type": "str",
+      "null_count": 0,
+      "null_percentage": 0.0,
+      "unique_values_count": 6,
+      "top_frequencies": {
+        "Sale Deed": 1271,
+        "Inheritance / Succession": 378,
+        "Gift Deed": 345,
+        "Lease Deed (30 Yrs)": 209,
+        "Partition Deed": 167
+      }
+    },
+    "seller_owner_id": {
+      "data_type": "str",
+      "null_count": 0,
+      "null_percentage": 0.0,
+      "unique_values_count": 2097,
+      "top_frequencies": {
+        "OWN_GJ_004969": 5,
+        "OWN_GJ_004781": 4,
+        "OWN_GJ_004960": 4,
+        "OWN_MH_002034": 4,
+        "OWN_GJ_006379": 3
+      }
+    },
+    "buyer_owner_id": {
+      "data_type": "str",
+      "null_count": 0,
+      "null_percentage": 0.0,
+      "unique_values_count": 2075,
+      "top_frequencies": {
+        "OWN_GJ_006086": 4,
+        "OWN_MH_000852": 4,
+        "OWN_PB_003024": 4,
+        "OWN_GJ_004876": 4,
+        "OWN_PB_003927": 4
+      }
+    },
+    "registration_date": {
+      "data_type": "str",
+      "null_count": 0,
+      "null_percentage": 0.0,
+      "unique_values_count": 1462,
+      "top_frequencies": {
+        "2024-08-16": 7,
+        "2019-11-13": 7,
+        "2021-08-22": 6,
+        "2023-02-26": 6,
+        "2022-02-28": 6
+      }
+    },
+    "transaction_value_inr": {
+      "data_type": "float64",
+      "null_count": 0,
+      "null_percentage": 0.0,
+      "unique_values_count": 1182,
+      "min": 482000.0,
+      "max": 85000000.0,
+      "mean": 60366124.8,
+      "std": 29711056.7998
+    },
+    "stamp_duty_inr": {
+      "data_type": "float64",
+      "null_count": 0,
+      "null_percentage": 0.0,
+      "unique_values_count": 1193,
+      "min": 24100.0,
+      "max": 5950000.0,
+      "mean": 3617996.448,
+      "std": 1854456.8626
+    },
+    "registration_fee_inr": {
+      "data_type": "float64",
+      "null_count": 0,
+      "null_percentage": 0.0,
+      "unique_values_count": 23,
+      "min": 4820.0,
+      "max": 30000.0,
+      "mean": 29888.532,
+      "std": 1299.0705
+    },
+    "sub_registrar_office": {
+      "data_type": "str",
+      "null_count": 0,
+      "null_percentage": 0.0,
+      "unique_values_count": 15,
+      "top_frequencies": {
+        "SRO Surat South (Majura)": 200,
+        "SRO Haveli No. 3 (Pune)": 181,
+        "SRO Sambhajinagar Cantonment": 179,
+        "SRO Karveer (Kolhapur)": 174,
+        "SRO Jalandhar West": 168
+      }
+    },
+    "registration_status": {
+      "data_type": "str",
+      "null_count": 0,
+      "null_percentage": 0.0,
+      "unique_values_count": 2,
+      "top_frequencies": {
+        "Registered": 2372,
+        "Scanned_and_Archived": 128
+      }
+    },
+    "data_status": {
+      "data_type": "str",
+      "null_count": 0,
+      "null_percentage": 0.0,
+      "unique_values_count": 1,
+      "top_frequencies": {
+        "SYNTHETIC": 2500
+      }
+    },
+    "provenance": {
+      "data_type": "str",
+      "null_count": 0,
+      "null_percentage": 0.0,
+      "unique_values_count": 1,
+      "top_frequencies": {
+        "Synthetic computerized property registration deed transaction": 2500
+      }
+    }
+  }
+}

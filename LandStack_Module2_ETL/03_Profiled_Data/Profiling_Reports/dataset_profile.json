@@ -1,0 +1,3498 @@
+{
+  "stage": "02_profiling",
+  "execution_timestamp": "2026-11-03T00:59:52.865007",
+  "elapsed_seconds": 1.63,
+  "datasets": {
+    "states": {
+      "dataset_name": "states",
+      "input_path": "D:\\Study And Work\\College\\Seventh Semester\\Capstone\\MyRole\\MODULE_1_FREEZE\\01_Data_Acquisition\\Administrative_Geography\\states.geojson",
+      "file_format": "geojson",
+      "category": "geospatial",
+      "file_size_bytes": 3565,
+      "file_size_kb": 3.48,
+      "record_count": 3,
+      "column_count": 13,
+      "primary_id_column": "state_id",
+      "unique_id_count": 3,
+      "id_duplicate_count": 0,
+      "exact_duplicate_rows": 0,
+      "total_null_cells": 0,
+      "overall_null_percentage": 0.0,
+      "geospatial_profile": {
+        "crs": "EPSG:4326",
+        "geometry_types": [
+          "Polygon"
+        ],
+        "valid_geometries_count": 3,
+        "invalid_geometries_count": 0,
+        "total_bounds": {
+          "min_lon": 70.3522,
+          "min_lat": 16.285,
+          "max_lon": 79.5382,
+          "max_lat": 32.054
+        }
+      },
+      "columns": {
+        "state_id": {
+          "data_type": "str",
+          "null_count": 0,
+          "null_percentage": 0.0,
+          "unique_values_count": 3,
+          "top_frequencies": {
+            "MH": 1,
+            "PB": 1,
+            "GJ": 1
+          }
+        },
+        "state_code": {
+          "data_type": "str",
+          "null_count": 0,
+          "null_percentage": 0.0,
+          "unique_values_count": 3,
+          "top_frequencies": {
+            "27": 1,
+            "03": 1,
+            "24": 1
+          }
+        },
+        "state_name": {
+          "data_type": "str",
+          "null_count": 0,
+          "null_percentage": 0.0,
+          "unique_values_count": 3,
+          "top_frequencies": {
+            "Maharashtra": 1,
+            "Punjab": 1,
+            "Gujarat": 1
+          }
+        },
+        "state_abbr": {
+          "data_type": "str",
+          "null_count": 0,
+          "null_percentage": 0.0,
+          "unique_values_count": 3,
+          "top_frequencies": {
+            "MH": 1,
+            "PB": 1,
+            "GJ": 1
+          }
+        },
+        "ref_latitude": {
+          "data_type": "float64",
+          "null_count": 0,
+          "null_percentage": 0.0,
+          "unique_values_count": 3,
+          "min": 19.7515,
+          "max": 31.1471,
+          "mean": 24.3858,
+          "std": 5.9882
+        },
+        "ref_longitude": {
+          "data_type": "float64",
+          "null_count": 0,
+          "null_percentage": 0.0,
+          "unique_values_count": 3,
+          "min": 71.1924,
+          "max": 75.7139,
+          "mean": 74.0825,
+          "std": 2.5098
+        },
+        "sample_district_count": {
+          "data_type": "int32",
+          "null_count": 0,
+          "null_percentage": 0.0,
+          "unique_values_count": 1,
+          "min": 5.0,
+          "max": 5.0,
+          "mean": 5.0,
+          "std": 0.0
+        },
+        "sample_village_count": {
+          "data_type": "int32",
+          "null_count": 0,
+          "null_percentage": 0.0,
+          "unique_values_count": 1,
+          "min": 25.0,
+          "max": 25.0,
+          "mean": 25.0,
+          "std": 0.0
+        },
+        "boundary_type": {
+          "data_type": "str",
+          "null_count": 0,
+          "null_percentage": 0.0,
+          "unique_values_count": 1,
+          "top_frequencies": {
+            "SYNTHETIC_STATE_ENVELOPE": 3
+          }
+        },
+        "crs": {
+          "data_type": "str",
+          "null_count": 0,
+          "null_percentage": 0.0,
+          "unique_values_count": 1,
+          "top_frequencies": {
+            "EPSG:4326 (WGS 84 - 2D Geographic Coordinate Reference System)": 3
+          }
+        },
+        "data_status": {
+          "data_type": "str",
+          "null_count": 0,
+          "null_percentage": 0.0,
+          "unique_values_count": 1,
+          "top_frequencies": {
+            "SYNTHETIC": 3
+          }
+        },
+        "provenance": {
+          "data_type": "str",
+          "null_count": 0,
+          "null_percentage": 0.0,
+          "unique_values_count": 1,
+          "top_frequencies": {
+            "Generated synthetic state envelope for Land Stack demonstration": 3
+          }
+        }
+      }
+    },
+    "districts": {
+      "dataset_name": "districts",
+      "input_path": "D:\\Study And Work\\College\\Seventh Semester\\Capstone\\MyRole\\MODULE_1_FREEZE\\01_Data_Acquisition\\Administrative_Geography\\districts.geojson",
+      "file_format": "geojson",
+      "category": "geospatial",
+      "file_size_bytes": 16298,
+      "file_size_kb": 15.92,
+      "record_count": 15,
+      "column_count": 13,
+      "primary_id_column": "district_id",
+      "unique_id_count": 15,
+      "id_duplicate_count": 0,
+      "exact_duplicate_rows": 0,
+      "total_null_cells": 0,
+      "overall_null_percentage": 0.0,
+      "geospatial_profile": {
+        "crs": "EPSG:4326",
+        "geometry_types": [
+          "Polygon"
+        ],
+        "valid_geometries_count": 15,
+        "invalid_geometries_count": 0,
+        "total_bounds": {
+          "min_lon": 70.5522,
+          "min_lat": 16.485,
+          "max_lon": 79.3382,
+          "max_lat": 31.854
+        }
+      },
+      "columns": {
+        "district_id": {
+          "data_type": "str",
+          "null_count": 0,
+          "null_percentage": 0.0,
+          "unique_values_count": 15,
+          "top_frequencies": {
+            "MH_PUN": 1,
+            "MH_NAG": 1,
+            "MH_NSK": 1,
+            "MH_CSN": 1,
+            "MH_KOL": 1
+          }
+        },
+        "district_code": {
+          "data_type": "str",
+          "null_count": 0,
+          "null_percentage": 0.0,
+          "unique_values_count": 5,
+          "top_frequencies": {
+            "01": 3,
+            "02": 3,
+            "03": 3,
+            "04": 3,
+            "05": 3
+          }
+        },
+        "district_name": {
+          "data_type": "str",
+          "null_count": 0,
+          "null_percentage": 0.0,
+          "unique_values_count": 15,
+          "top_frequencies": {
+            "Pune": 1,
+            "Nagpur": 1,
+            "Nashik": 1,
+            "Chhatrapati Sambhajinagar": 1,
+            "Kolhapur": 1
+          }
+        },
+        "state_id": {
+          "data_type": "str",
+          "null_count": 0,
+          "null_percentage": 0.0,
+          "unique_values_count": 3,
+          "top_frequencies": {
+            "MH": 5,
+            "PB": 5,
+            "GJ": 5
+          }
+        },
+        "state_name": {
+          "data_type": "str",
+          "null_count": 0,
+          "null_percentage": 0.0,
+          "unique_values_count": 3,
+          "top_frequencies": {
+            "Maharashtra": 5,
+            "Punjab": 5,
+            "Gujarat": 5
+          }
+        },
+        "headquarters": {
+          "data_type": "str",
+          "null_count": 0,
+          "null_percentage": 0.0,
+          "unique_values_count": 15,
+          "top_frequencies": {
+            "Pune": 1,
+            "Nagpur": 1,
+            "Nashik": 1,
+            "Chhatrapati Sambhajinagar": 1,
+            "Kolhapur": 1
+          }
+        },
+        "latitude": {
+          "data_type": "float64",
+          "null_count": 0,
+          "null_percentage": 0.0,
+          "unique_values_count": 15,
+          "min": 16.705,
+          "max": 31.634,
+          "mean": 24.1784,
+          "std": 5.1934
+        },
+        "longitude": {
+          "data_type": "float64",
+          "null_count": 0,
+          "null_percentage": 0.0,
+          "unique_values_count": 15,
+          "min": 70.8022,
+          "max": 79.0882,
+          "mean": 74.3988,
+          "std": 1.9799
+        },
+        "sample_village_count": {
+          "data_type": "int32",
+          "null_count": 0,
+          "null_percentage": 0.0,
+          "unique_values_count": 1,
+          "min": 5.0,
+          "max": 5.0,
+          "mean": 5.0,
+          "std": 0.0
+        },
+        "boundary_type": {
+          "data_type": "str",
+          "null_count": 0,
+          "null_percentage": 0.0,
+          "unique_values_count": 1,
+          "top_frequencies": {
+            "SYNTHETIC_ENVELOPE": 15
+          }
+        },
+        "data_status": {
+          "data_type": "str",
+          "null_count": 0,
+          "null_percentage": 0.0,
+          "unique_values_count": 1,
+          "top_frequencies": {
+            "SYNTHETIC": 15
+          }
+        },
+        "provenance": {
+          "data_type": "str",
+          "null_count": 0,
+          "null_percentage": 0.0,
+          "unique_values_count": 1,
+          "top_frequencies": {
+            "Generated synthetic district anchor for Land Stack simulation": 15
+          }
+        }
+      }
+    },
+    "villages": {
+      "dataset_name": "villages",
+      "input_path": "D:\\Study And Work\\College\\Seventh Semester\\Capstone\\MyRole\\MODULE_1_FREEZE\\01_Data_Acquisition\\Administrative_Geography\\villages.geojson",
+      "file_format": "geojson",
+      "category": "geospatial",
+      "file_size_bytes": 92026,
+      "file_size_kb": 89.87,
+      "record_count": 75,
+      "column_count": 16,
+      "primary_id_column": "village_id",
+      "unique_id_count": 75,
+      "id_duplicate_count": 0,
+      "exact_duplicate_rows": 0,
+      "total_null_cells": 0,
+      "overall_null_percentage": 0.0,
+      "geospatial_profile": {
+        "crs": "EPSG:4326",
+        "geometry_types": [
+          "Polygon"
+        ],
+        "valid_geometries_count": 75,
+        "invalid_geometries_count": 0,
+        "total_bounds": {
+          "min_lon": 70.6042,
+          "min_lat": 16.549,
+          "max_lon": 79.1962,
+          "max_lat": 31.8
+        }
+      },
+      "columns": {
+        "village_id": {
+          "data_type": "str",
+          "null_count": 0,
+          "null_percentage": 0.0,
+          "unique_values_count": 75,
+          "top_frequencies": {
+            "VIL_MH_PUN_001": 1,
+            "VIL_MH_PUN_002": 1,
+            "VIL_MH_PUN_003": 1,
+            "VIL_MH_PUN_004": 1,
+            "VIL_MH_PUN_005": 1
+          }
+        },
+        "village_code": {
+          "data_type": "str",
+          "null_count": 0,
+          "null_percentage": 0.0,
+          "unique_values_count": 5,
+          "top_frequencies": {
+            "001": 15,
+            "002": 15,
+            "003": 15,
+            "004": 15,
+            "005": 15
+          }
+        },
+        "village_name": {
+          "data_type": "str",
+          "null_count": 0,
+          "null_percentage": 0.0,
+          "unique_values_count": 75,
+          "top_frequencies": {
+            "Wagholi": 1,
+            "Manchar": 1,
+            "Hinjawadi": 1,
+            "Shirur": 1,
+            "Baramati": 1
+          }
+        },
+        "district_id": {
+          "data_type": "str",
+          "null_count": 0,
+          "null_percentage": 0.0,
+          "unique_values_count": 15,
+          "top_frequencies": {
+            "MH_PUN": 5,
+            "MH_NAG": 5,
+            "MH_NSK": 5,
+            "MH_CSN": 5,
+            "MH_KOL": 5
+          }
+        },
+        "district_name": {
+          "data_type": "str",
+          "null_count": 0,
+          "null_percentage": 0.0,
+          "unique_values_count": 15,
+          "top_frequencies": {
+            "Pune": 5,
+            "Nagpur": 5,
+            "Nashik": 5,
+            "Chhatrapati Sambhajinagar": 5,
+            "Kolhapur": 5
+          }
+        },
+        "state_id": {
+          "data_type": "str",
+          "null_count": 0,
+          "null_percentage": 0.0,
+          "unique_values_count": 3,
+          "top_frequencies": {
+            "MH": 25,
+            "PB": 25,
+            "GJ": 25
+          }
+        },
+        "state_name": {
+          "data_type": "str",
+          "null_count": 0,
+          "null_percentage": 0.0,
+          "unique_values_count": 3,
+          "top_frequencies": {
+            "Maharashtra": 25,
+            "Punjab": 25,
+            "Gujarat": 25
+          }
+        },
+        "village_type": {
+          "data_type": "str",
+          "null_count": 0,
+          "null_percentage": 0.0,
+          "unique_values_count": 3,
+          "top_frequencies": {
+            "Rural": 39,
+            "Peri-Urban": 30,
+            "Urban": 6
+          }
+        },
+        "population_category": {
+          "data_type": "str",
+          "null_count": 0,
+          "null_percentage": 0.0,
+          "unique_values_count": 3,
+          "top_frequencies": {
+            "Medium": 34,
+            "High": 21,
+            "Small": 20
+          }
+        },
+        "target_parcel_count": {
+          "data_type": "int32",
+          "null_count": 0,
+          "null_percentage": 0.0,
+          "unique_values_count": 1,
+          "min": 70.0,
+          "max": 70.0,
+          "mean": 70.0,
+          "std": 0.0
+        },
+        "centroid_latitude": {
+          "data_type": "float64",
+          "null_count": 0,
+          "null_percentage": 0.0,
+          "unique_values_count": 75,
+          "min": 16.565,
+          "max": 31.784,
+          "mean": 24.1686,
+          "std": 5.0293
+        },
+        "centroid_longitude": {
+          "data_type": "float64",
+          "null_count": 0,
+          "null_percentage": 0.0,
+          "unique_values_count": 75,
+          "min": 70.6222,
+          "max": 79.1782,
+          "mean": 74.4135,
+          "std": 1.9268
+        },
+        "boundary_type": {
+          "data_type": "str",
+          "null_count": 0,
+          "null_percentage": 0.0,
+          "unique_values_count": 1,
+          "top_frequencies": {
+            "SYNTHETIC_CADASTRAL_ZONE": 75
+          }
+        },
+        "data_status": {
+          "data_type": "str",
+          "null_count": 0,
+          "null_percentage": 0.0,
+          "unique_values_count": 1,
+          "top_frequencies": {
+            "SYNTHETIC": 75
+          }
+        },
+        "provenance": {
+          "data_type": "str",
+          "null_count": 0,
+          "null_percentage": 0.0,
+          "unique_values_count": 1,
+          "top_frequencies": {
+            "Generated synthetic village zone for Land Stack demonstration": 75
+          }
+        }
+      }
+    },
+    "parcels": {
+      "dataset_name": "parcels",
+      "input_path": "D:\\Study And Work\\College\\Seventh Semester\\Capstone\\MyRole\\MODULE_1_FREEZE\\01_Data_Acquisition\\Parcel_Data\\parcels.geojson",
+      "file_format": "geojson",
+      "category": "geospatial",
+      "file_size_bytes": 5148872,
+      "file_size_kb": 5028.2,
+      "record_count": 5250,
+      "column_count": 23,
+      "primary_id_column": "parcel_id",
+      "unique_id_count": 5250,
+      "id_duplicate_count": 0,
+      "exact_duplicate_rows": 0,
+      "total_null_cells": 0,
+      "overall_null_percentage": 0.0,
+      "geospatial_profile": {
+        "crs": "EPSG:4326",
+        "geometry_types": [
+          "Polygon"
+        ],
+        "valid_geometries_count": 5250,
+        "invalid_geometries_count": 0,
+        "total_bounds": {
+          "min_lon": 70.6122,
+          "min_lat": 16.556,
+          "max_lon": 79.1882,
+          "max_lat": 31.793
+        }
+      },
+      "columns": {
+        "parcel_id": {
+          "data_type": "str",
+          "null_count": 0,
+          "null_percentage": 0.0,
+          "unique_values_count": 5250,
+          "top_frequencies": {
+            "PRCL_27_01_001_0001": 1,
+            "PRCL_27_01_001_0002": 1,
+            "PRCL_27_01_001_0003": 1,
+            "PRCL_27_01_001_0004": 1,
+            "PRCL_27_01_001_0005": 1
+          }
+        },
+        "state_id": {
+          "data_type": "str",
+          "null_count": 0,
+          "null_percentage": 0.0,
+          "unique_values_count": 3,
+          "top_frequencies": {
+            "MH": 1750,
+            "PB": 1750,
+            "GJ": 1750
+          }
+        },
+        "state_name": {
+          "data_type": "str",
+          "null_count": 0,
+          "null_percentage": 0.0,
+          "unique_values_count": 3,
+          "top_frequencies": {
+            "Maharashtra": 1750,
+            "Punjab": 1750,
+            "Gujarat": 1750
+          }
+        },
+        "district_id": {
+          "data_type": "str",
+          "null_count": 0,
+          "null_percentage": 0.0,
+          "unique_values_count": 15,
+          "top_frequencies": {
+            "MH_PUN": 350,
+            "MH_NAG": 350,
+            "MH_NSK": 350,
+            "MH_CSN": 350,
+            "MH_KOL": 350
+          }
+        },
+        "district_name": {
+          "data_type": "str",
+          "null_count": 0,
+          "null_percentage": 0.0,
+          "unique_values_count": 15,
+          "top_frequencies": {
+            "Pune": 350,
+            "Nagpur": 350,
+            "Nashik": 350,
+            "Chhatrapati Sambhajinagar": 350,
+            "Kolhapur": 350
+          }
+        },
+        "village_id": {
+          "data_type": "str",
+          "null_count": 0,
+          "null_percentage": 0.0,
+          "unique_values_count": 75,
+          "top_frequencies": {
+            "VIL_MH_PUN_001": 70,
+            "VIL_MH_PUN_002": 70,
+            "VIL_MH_PUN_003": 70,
+            "VIL_MH_PUN_004": 70,
+            "VIL_MH_PUN_005": 70
+          }
+        },
+        "village_name": {
+          "data_type": "str",
+          "null_count": 0,
+          "null_percentage": 0.0,
+          "unique_values_count": 75,
+          "top_frequencies": {
+            "Wagholi": 70,
+            "Manchar": 70,
+            "Hinjawadi": 70,
+            "Shirur": 70,
+            "Baramati": 70
+          }
+        },
+        "survey_number": {
+          "data_type": "str",
+          "null_count": 0,
+          "null_percentage": 0.0,
+          "unique_values_count": 68,
+          "top_frequencies": {
+            "Khasra No. 1": 200,
+            "Khasra No. 2": 200,
+            "Khasra No. 3": 200,
+            "Khasra No. 4": 200,
+            "Khasra No. 5": 200
+          }
+        },
+        "sub_survey_number": {
+          "data_type": "str",
+          "null_count": 0,
+          "null_percentage": 0.0,
+          "unique_values_count": 13,
+          "top_frequencies": {
+            "P2": 875,
+            "P1": 875,
+            "2": 600,
+            "3": 575,
+            "1": 575
+          }
+        },
+        "parcel_number": {
+          "data_type": "int32",
+          "null_count": 0,
+          "null_percentage": 0.0,
+          "unique_values_count": 70,
+          "min": 1.0,
+          "max": 70.0,
+          "mean": 35.5,
+          "std": 20.2071
+        },
+        "land_type": {
+          "data_type": "str",
+          "null_count": 0,
+          "null_percentage": 0.0,
+          "unique_values_count": 3,
+          "top_frequencies": {
+            "Non-Agricultural": 3151,
+            "Agricultural": 1883,
+            "Forest Land": 216
+          }
+        },
+        "land_use_category": {
+          "data_type": "str",
+          "null_count": 0,
+          "null_percentage": 0.0,
+          "unique_values_count": 8,
+          "top_frequencies": {
+            "Agricultural": 1749,
+            "Residential": 1623,
+            "Commercial": 464,
+            "Mixed Use": 390,
+            "Vacant Land": 290
+          }
+        },
+        "area_sq_m": {
+          "data_type": "float64",
+          "null_count": 0,
+          "null_percentage": 0.0,
+          "unique_values_count": 5248,
+          "min": 214.14,
+          "max": 470582.41,
+          "mean": 57667.7329,
+          "std": 57284.9173
+        },
+        "area_hectares": {
+          "data_type": "float64",
+          "null_count": 0,
+          "null_percentage": 0.0,
+          "unique_values_count": 5123,
+          "min": 0.0214,
+          "max": 47.0582,
+          "mean": 5.7668,
+          "std": 5.7285
+        },
+        "perimeter_m": {
+          "data_type": "float64",
+          "null_count": 0,
+          "null_percentage": 0.0,
+          "unique_values_count": 5168,
+          "min": 82.76,
+          "max": 2664.28,
+          "mean": 912.4604,
+          "std": 470.1549
+        },
+        "centroid_latitude": {
+          "data_type": "float64",
+          "null_count": 0,
+          "null_percentage": 0.0,
+          "unique_values_count": 5238,
+          "min": 16.556699,
+          "max": 31.792423,
+          "mean": 24.1686,
+          "std": 4.9962
+        },
+        "centroid_longitude": {
+          "data_type": "float64",
+          "null_count": 0,
+          "null_percentage": 0.0,
+          "unique_values_count": 5231,
+          "min": 70.6129,
+          "max": 79.186686,
+          "mean": 74.4135,
+          "std": 1.9141
+        },
+        "simulated_ulpin": {
+          "data_type": "str",
+          "null_count": 0,
+          "null_percentage": 0.0,
+          "unique_values_count": 5250,
+          "top_frequencies": {
+            "2701001V3EFULB": 1,
+            "2701001SAZFP1Z": 1,
+            "27010018WEN8HH": 1,
+            "2701001G5UO788": 1,
+            "270100184C5NWK": 1
+          }
+        },
+        "record_status": {
+          "data_type": "str",
+          "null_count": 0,
+          "null_percentage": 0.0,
+          "unique_values_count": 4,
+          "top_frequencies": {
+            "Active": 4632,
+            "Mutated": 357,
+            "Under_Dispute": 158,
+            "Subdivided": 103
+          }
+        },
+        "created_at": {
+          "data_type": "datetime64[ms]",
+          "null_count": 0,
+          "null_percentage": 0.0,
+          "unique_values_count": 899,
+          "top_frequencies": {
+            "2022-01-03 00:00:00": 15,
+            "2021-06-29 00:00:00": 14,
+            "2023-01-10 00:00:00": 13,
+            "2023-04-24 00:00:00": 13,
+            "2022-04-09 00:00:00": 13
+          }
+        },
+        "updated_at": {
+          "data_type": "datetime64[ms]",
+          "null_count": 0,
+          "null_percentage": 0.0,
+          "unique_values_count": 301,
+          "top_frequencies": {
+            "2024-06-18 00:00:00": 33,
+            "2024-08-04 00:00:00": 28,
+            "2024-07-10 00:00:00": 27,
+            "2024-02-13 00:00:00": 26,
+            "2024-05-25 00:00:00": 26
+          }
+        },
+        "data_status": {
+          "data_type": "str",
+          "null_count": 0,
+          "null_percentage": 0.0,
+          "unique_values_count": 1,
+          "top_frequencies": {
+            "SYNTHETIC": 5250
+          }
+        }
+      }
+    },
+    "land_use": {
+      "dataset_name": "land_use",
+      "input_path": "D:\\Study And Work\\College\\Seventh Semester\\Capstone\\MyRole\\MODULE_1_FREEZE\\01_Data_Acquisition\\Land_Use\\land_use.geojson",
+      "file_format": "geojson",
+      "category": "geospatial",
+      "file_size_bytes": 5694136,
+      "file_size_kb": 5560.68,
+      "record_count": 5250,
+      "column_count": 20,
+      "primary_id_column": "land_use_id",
+      "unique_id_count": 5250,
+      "id_duplicate_count": 0,
+      "exact_duplicate_rows": 0,
+      "total_null_cells": 0,
+      "overall_null_percentage": 0.0,
+      "geospatial_profile": {
+        "crs": "EPSG:4326",
+        "geometry_types": [
+          "Polygon"
+        ],
+        "valid_geometries_count": 5250,
+        "invalid_geometries_count": 0,
+        "total_bounds": {
+          "min_lon": 70.6122,
+          "min_lat": 16.556,
+          "max_lon": 79.1882,
+          "max_lat": 31.793
+        }
+      },
+      "columns": {
+        "land_use_id": {
+          "data_type": "str",
+          "null_count": 0,
+          "null_percentage": 0.0,
+          "unique_values_count": 5250,
+          "top_frequencies": {
+            "LU_MH_000001": 1,
+            "LU_MH_000002": 1,
+            "LU_MH_000003": 1,
+            "LU_MH_000004": 1,
+            "LU_MH_000005": 1
+          }
+        },
+        "parcel_id": {
+          "data_type": "str",
+          "null_count": 0,
+          "null_percentage": 0.0,
+          "unique_values_count": 5250,
+          "top_frequencies": {
+            "PRCL_27_01_001_0001": 1,
+            "PRCL_27_01_001_0002": 1,
+            "PRCL_27_01_001_0003": 1,
+            "PRCL_27_01_001_0004": 1,
+            "PRCL_27_01_001_0005": 1
+          }
+        },
+        "simulated_ulpin": {
+          "data_type": "str",
+          "null_count": 0,
+          "null_percentage": 0.0,
+          "unique_values_count": 5250,
+          "top_frequencies": {
+            "2701001V3EFULB": 1,
+            "2701001SAZFP1Z": 1,
+            "27010018WEN8HH": 1,
+            "2701001G5UO788": 1,
+            "270100184C5NWK": 1
+          }
+        },
+        "state_id": {
+          "data_type": "str",
+          "null_count": 0,
+          "null_percentage": 0.0,
+          "unique_values_count": 3,
+          "top_frequencies": {
+            "MH": 1750,
+            "PB": 1750,
+            "GJ": 1750
+          }
+        },
+        "state_name": {
+          "data_type": "str",
+          "null_count": 0,
+          "null_percentage": 0.0,
+          "unique_values_count": 3,
+          "top_frequencies": {
+            "Maharashtra": 1750,
+            "Punjab": 1750,
+            "Gujarat": 1750
+          }
+        },
+        "district_id": {
+          "data_type": "str",
+          "null_count": 0,
+          "null_percentage": 0.0,
+          "unique_values_count": 15,
+          "top_frequencies": {
+            "MH_PUN": 350,
+            "MH_NAG": 350,
+            "MH_NSK": 350,
+            "MH_CSN": 350,
+            "MH_KOL": 350
+          }
+        },
+        "district_name": {
+          "data_type": "str",
+          "null_count": 0,
+          "null_percentage": 0.0,
+          "unique_values_count": 15,
+          "top_frequencies": {
+            "Pune": 350,
+            "Nagpur": 350,
+            "Nashik": 350,
+            "Chhatrapati Sambhajinagar": 350,
+            "Kolhapur": 350
+          }
+        },
+        "village_id": {
+          "data_type": "str",
+          "null_count": 0,
+          "null_percentage": 0.0,
+          "unique_values_count": 75,
+          "top_frequencies": {
+            "VIL_MH_PUN_001": 70,
+            "VIL_MH_PUN_002": 70,
+            "VIL_MH_PUN_003": 70,
+            "VIL_MH_PUN_004": 70,
+            "VIL_MH_PUN_005": 70
+          }
+        },
+        "village_name": {
+          "data_type": "str",
+          "null_count": 0,
+          "null_percentage": 0.0,
+          "unique_values_count": 75,
+          "top_frequencies": {
+            "Wagholi": 70,
+            "Manchar": 70,
+            "Hinjawadi": 70,
+            "Shirur": 70,
+            "Baramati": 70
+          }
+        },
+        "land_use_category": {
+          "data_type": "str",
+          "null_count": 0,
+          "null_percentage": 0.0,
+          "unique_values_count": 7,
+          "top_frequencies": {
+            "Built-up Area": 2995,
+            "Cropland": 856,
+            "Plantation": 448,
+            "Fallow Land": 445,
+            "Grassland": 267
+          }
+        },
+        "land_use_subcategory": {
+          "data_type": "str",
+          "null_count": 0,
+          "null_percentage": 0.0,
+          "unique_values_count": 14,
+          "top_frequencies": {
+            "Built-up Rural Settlement (Abadi)": 816,
+            "Built-up Peri-Urban Plotted Development": 807,
+            "Commercial Retail & Market Yard": 464,
+            "Plantation (Horticulture/Orchards)": 448,
+            "Cropland Irrigated": 447
+          }
+        },
+        "parcel_category": {
+          "data_type": "str",
+          "null_count": 0,
+          "null_percentage": 0.0,
+          "unique_values_count": 8,
+          "top_frequencies": {
+            "Agricultural": 1749,
+            "Residential": 1623,
+            "Commercial": 464,
+            "Mixed Use": 390,
+            "Vacant Land": 290
+          }
+        },
+        "classification_year": {
+          "data_type": "int32",
+          "null_count": 0,
+          "null_percentage": 0.0,
+          "unique_values_count": 1,
+          "min": 2024.0,
+          "max": 2024.0,
+          "mean": 2024.0,
+          "std": 0.0
+        },
+        "classification_source": {
+          "data_type": "str",
+          "null_count": 0,
+          "null_percentage": 0.0,
+          "unique_values_count": 1,
+          "top_frequencies": {
+            "Simulated Multi-Spectral Optical Satellite Classification (Sentinel-2 10m L2A Simulation)": 5250
+          }
+        },
+        "confidence_score": {
+          "data_type": "float64",
+          "null_count": 0,
+          "null_percentage": 0.0,
+          "unique_values_count": 121,
+          "min": 0.86,
+          "max": 0.98,
+          "mean": 0.9198,
+          "std": 0.0345
+        },
+        "area_sq_m": {
+          "data_type": "float64",
+          "null_count": 0,
+          "null_percentage": 0.0,
+          "unique_values_count": 5248,
+          "min": 214.14,
+          "max": 470582.41,
+          "mean": 57667.7329,
+          "std": 57284.9173
+        },
+        "area_hectares": {
+          "data_type": "float64",
+          "null_count": 0,
+          "null_percentage": 0.0,
+          "unique_values_count": 5123,
+          "min": 0.0214,
+          "max": 47.0582,
+          "mean": 5.7668,
+          "std": 5.7285
+        },
+        "data_status": {
+          "data_type": "str",
+          "null_count": 0,
+          "null_percentage": 0.0,
+          "unique_values_count": 1,
+          "top_frequencies": {
+            "SYNTHETIC": 5250
+          }
+        },
+        "provenance": {
+          "data_type": "str",
+          "null_count": 0,
+          "null_percentage": 0.0,
+          "unique_values_count": 1,
+          "top_frequencies": {
+            "Simulated raster-to-cadastral zonal aggregation for Land Stack Module 1": 5250
+          }
+        }
+      }
+    },
+    "roads": {
+      "dataset_name": "roads",
+      "input_path": "D:\\Study And Work\\College\\Seventh Semester\\Capstone\\MyRole\\MODULE_1_FREEZE\\01_Data_Acquisition\\Roads\\roads.geojson",
+      "file_format": "geojson",
+      "category": "geospatial",
+      "file_size_bytes": 387612,
+      "file_size_kb": 378.53,
+      "record_count": 375,
+      "column_count": 16,
+      "primary_id_column": "road_id",
+      "unique_id_count": 375,
+      "id_duplicate_count": 0,
+      "exact_duplicate_rows": 0,
+      "total_null_cells": 0,
+      "overall_null_percentage": 0.0,
+      "geospatial_profile": {
+        "crs": "EPSG:4326",
+        "geometry_types": [
+          "LineString"
+        ],
+        "valid_geometries_count": 375,
+        "invalid_geometries_count": 0,
+        "total_bounds": {
+          "min_lon": 70.5822,
+          "min_lat": 16.5594,
+          "max_lon": 79.3282,
+          "max_lat": 31.7896
+        }
+      },
+      "columns": {
+        "road_id": {
+          "data_type": "str",
+          "null_count": 0,
+          "null_percentage": 0.0,
+          "unique_values_count": 375,
+          "top_frequencies": {
+            "RD_MH_00001": 1,
+            "RD_MH_00002": 1,
+            "RD_MH_00003": 1,
+            "RD_MH_00004": 1,
+            "RD_MH_00005": 1
+          }
+        },
+        "road_name": {
+          "data_type": "str",
+          "null_count": 0,
+          "null_percentage": 0.0,
+          "unique_values_count": 375,
+          "top_frequencies": {
+            "Maharashtra Arterial Highway Corridor Pune": 1,
+            "Pune-Wagholi District Link": 1,
+            "Wagholi Cadastral Access Sector 1": 1,
+            "Wagholi Cadastral Access Sector 2": 1,
+            "Wagholi Cadastral Access Sector 3": 1
+          }
+        },
+        "state_id": {
+          "data_type": "str",
+          "null_count": 0,
+          "null_percentage": 0.0,
+          "unique_values_count": 3,
+          "top_frequencies": {
+            "MH": 125,
+            "PB": 125,
+            "GJ": 125
+          }
+        },
+        "state_name": {
+          "data_type": "str",
+          "null_count": 0,
+          "null_percentage": 0.0,
+          "unique_values_count": 3,
+          "top_frequencies": {
+            "Maharashtra": 125,
+            "Punjab": 125,
+            "Gujarat": 125
+          }
+        },
+        "district_id": {
+          "data_type": "str",
+          "null_count": 0,
+          "null_percentage": 0.0,
+          "unique_values_count": 15,
+          "top_frequencies": {
+            "MH_PUN": 25,
+            "MH_NAG": 25,
+            "MH_NSK": 25,
+            "MH_CSN": 25,
+            "MH_KOL": 25
+          }
+        },
+        "district_name": {
+          "data_type": "str",
+          "null_count": 0,
+          "null_percentage": 0.0,
+          "unique_values_count": 15,
+          "top_frequencies": {
+            "Pune": 25,
+            "Nagpur": 25,
+            "Nashik": 25,
+            "Chhatrapati Sambhajinagar": 25,
+            "Kolhapur": 25
+          }
+        },
+        "village_id": {
+          "data_type": "str",
+          "null_count": 0,
+          "null_percentage": 0.0,
+          "unique_values_count": 136,
+          "top_frequencies": {
+            "REGIONAL_CORRIDOR": 15,
+            "VIL_MH_PUN_001": 4,
+            "VIL_MH_PUN_002": 4,
+            "VIL_MH_PUN_003": 4,
+            "VIL_MH_PUN_004": 4
+          }
+        },
+        "village_name": {
+          "data_type": "str",
+          "null_count": 0,
+          "null_percentage": 0.0,
+          "unique_values_count": 136,
+          "top_frequencies": {
+            "Multiple Jurisdictions": 15,
+            "Wagholi": 4,
+            "Manchar": 4,
+            "Hinjawadi": 4,
+            "Shirur": 4
+          }
+        },
+        "road_category": {
+          "data_type": "str",
+          "null_count": 0,
+          "null_percentage": 0.0,
+          "unique_values_count": 4,
+          "top_frequencies": {
+            "Village Road": 210,
+            "District Road": 75,
+            "Local Road": 75,
+            "State Highway": 15
+          }
+        },
+        "road_surface": {
+          "data_type": "str",
+          "null_count": 0,
+          "null_percentage": 0.0,
+          "unique_values_count": 4,
+          "top_frequencies": {
+            "Bituminous (Asphalt)": 150,
+            "Concrete": 75,
+            "Bituminous": 75,
+            "WBM (Gravel/Earthen)": 75
+          }
+        },
+        "road_width_m": {
+          "data_type": "float64",
+          "null_count": 0,
+          "null_percentage": 0.0,
+          "unique_values_count": 4,
+          "min": 3.75,
+          "max": 14.0,
+          "mean": 5.54,
+          "std": 2.2196
+        },
+        "road_length_m": {
+          "data_type": "float64",
+          "null_count": 0,
+          "null_percentage": 0.0,
+          "unique_values_count": 375,
+          "min": 2625.62,
+          "max": 107718.91,
+          "mean": 18716.4078,
+          "std": 24737.0181
+        },
+        "connectivity_info": {
+          "data_type": "str",
+          "null_count": 0,
+          "null_percentage": 0.0,
+          "unique_values_count": 225,
+          "top_frequencies": {
+            "Serves interior farm parcels and abadi of Wagholi": 3,
+            "Serves interior farm parcels and abadi of Manchar": 3,
+            "Serves interior farm parcels and abadi of Hinjawadi": 3,
+            "Serves interior farm parcels and abadi of Shirur": 3,
+            "Serves interior farm parcels and abadi of Baramati": 3
+          }
+        },
+        "data_status": {
+          "data_type": "str",
+          "null_count": 0,
+          "null_percentage": 0.0,
+          "unique_values_count": 1,
+          "top_frequencies": {
+            "SYNTHETIC": 375
+          }
+        },
+        "provenance": {
+          "data_type": "str",
+          "null_count": 0,
+          "null_percentage": 0.0,
+          "unique_values_count": 4,
+          "top_frequencies": {
+            "Synthetic village internal access network": 225,
+            "Synthetic district link road for Land Stack simulation": 75,
+            "Synthetic inter-village link": 60,
+            "Synthetic road centerline alignment for demonstration": 15
+          }
+        }
+      }
+    },
+    "water_bodies": {
+      "dataset_name": "water_bodies",
+      "input_path": "D:\\Study And Work\\College\\Seventh Semester\\Capstone\\MyRole\\MODULE_1_FREEZE\\01_Data_Acquisition\\Water_Bodies\\water_bodies.geojson",
+      "file_format": "geojson",
+      "category": "geospatial",
+      "file_size_bytes": 253296,
+      "file_size_kb": 247.36,
+      "record_count": 105,
+      "column_count": 16,
+      "primary_id_column": "waterbody_id",
+      "unique_id_count": 105,
+      "id_duplicate_count": 0,
+      "exact_duplicate_rows": 0,
+      "total_null_cells": 0,
+      "overall_null_percentage": 0.0,
+      "geospatial_profile": {
+        "crs": "EPSG:4326",
+        "geometry_types": [
+          "Polygon",
+          "LineString"
+        ],
+        "valid_geometries_count": 105,
+        "invalid_geometries_count": 0,
+        "total_bounds": {
+          "min_lon": 70.600801,
+          "min_lat": 16.525,
+          "max_lon": 79.3096,
+          "max_lat": 31.785399
+        }
+      },
+      "columns": {
+        "waterbody_id": {
+          "data_type": "str",
+          "null_count": 0,
+          "null_percentage": 0.0,
+          "unique_values_count": 105,
+          "top_frequencies": {
+            "WB_MH_00001": 1,
+            "WB_MH_00002": 1,
+            "WB_MH_00003": 1,
+            "WB_MH_00004": 1,
+            "WB_MH_00005": 1
+          }
+        },
+        "waterbody_name": {
+          "data_type": "str",
+          "null_count": 0,
+          "null_percentage": 0.0,
+          "unique_values_count": 105,
+          "top_frequencies": {
+            "Pune Main Drainage River": 1,
+            "Pune Left Bank Irrigation Canal": 1,
+            "Wagholi Gram Panchayat Lake": 1,
+            "Manchar Gram Panchayat Lake": 1,
+            "Hinjawadi Gram Panchayat Lake": 1
+          }
+        },
+        "state_id": {
+          "data_type": "str",
+          "null_count": 0,
+          "null_percentage": 0.0,
+          "unique_values_count": 3,
+          "top_frequencies": {
+            "MH": 35,
+            "PB": 35,
+            "GJ": 35
+          }
+        },
+        "state_name": {
+          "data_type": "str",
+          "null_count": 0,
+          "null_percentage": 0.0,
+          "unique_values_count": 3,
+          "top_frequencies": {
+            "Maharashtra": 35,
+            "Punjab": 35,
+            "Gujarat": 35
+          }
+        },
+        "district_id": {
+          "data_type": "str",
+          "null_count": 0,
+          "null_percentage": 0.0,
+          "unique_values_count": 15,
+          "top_frequencies": {
+            "MH_PUN": 7,
+            "MH_NAG": 7,
+            "MH_NSK": 7,
+            "MH_CSN": 7,
+            "MH_KOL": 7
+          }
+        },
+        "district_name": {
+          "data_type": "str",
+          "null_count": 0,
+          "null_percentage": 0.0,
+          "unique_values_count": 15,
+          "top_frequencies": {
+            "Pune": 7,
+            "Nagpur": 7,
+            "Nashik": 7,
+            "Chhatrapati Sambhajinagar": 7,
+            "Kolhapur": 7
+          }
+        },
+        "village_id": {
+          "data_type": "str",
+          "null_count": 0,
+          "null_percentage": 0.0,
+          "unique_values_count": 77,
+          "top_frequencies": {
+            "REGIONAL_BASIN": 15,
+            "DISTRICT_CANAL_NETWORK": 15,
+            "VIL_MH_PUN_001": 1,
+            "VIL_MH_PUN_002": 1,
+            "VIL_MH_PUN_003": 1
+          }
+        },
+        "village_name": {
+          "data_type": "str",
+          "null_count": 0,
+          "null_percentage": 0.0,
+          "unique_values_count": 76,
+          "top_frequencies": {
+            "Multiple Jurisdictions": 30,
+            "Wagholi": 1,
+            "Manchar": 1,
+            "Hinjawadi": 1,
+            "Shirur": 1
+          }
+        },
+        "waterbody_type": {
+          "data_type": "str",
+          "null_count": 0,
+          "null_percentage": 0.0,
+          "unique_values_count": 5,
+          "top_frequencies": {
+            "Lake": 29,
+            "Reservoir": 26,
+            "Pond": 20,
+            "River": 15,
+            "Canal": 15
+          }
+        },
+        "geometry_type": {
+          "data_type": "str",
+          "null_count": 0,
+          "null_percentage": 0.0,
+          "unique_values_count": 2,
+          "top_frequencies": {
+            "Polygon": 90,
+            "LineString": 15
+          }
+        },
+        "perennial_status": {
+          "data_type": "str",
+          "null_count": 0,
+          "null_percentage": 0.0,
+          "unique_values_count": 3,
+          "top_frequencies": {
+            "Semi-Perennial": 75,
+            "Perennial": 15,
+            "Seasonal / Controlled Flow": 15
+          }
+        },
+        "approx_area_sq_m": {
+          "data_type": "float64",
+          "null_count": 0,
+          "null_percentage": 0.0,
+          "unique_values_count": 105,
+          "min": 52048.59,
+          "max": 16660627.72,
+          "mean": 2418555.789,
+          "std": 5509702.5671
+        },
+        "approx_length_m": {
+          "data_type": "float64",
+          "null_count": 0,
+          "null_percentage": 0.0,
+          "unique_values_count": 105,
+          "min": 852.01,
+          "max": 93855.42,
+          "mean": 21327.7864,
+          "std": 33836.3227
+        },
+        "data_status": {
+          "data_type": "str",
+          "null_count": 0,
+          "null_percentage": 0.0,
+          "unique_values_count": 1,
+          "top_frequencies": {
+            "SYNTHETIC": 105
+          }
+        },
+        "provenance": {
+          "data_type": "str",
+          "null_count": 0,
+          "null_percentage": 0.0,
+          "unique_values_count": 3,
+          "top_frequencies": {
+            "Synthetic village water tank for spatial overlay": 75,
+            "Synthetic river channel envelope for spatial buffer queries": 15,
+            "Synthetic irrigation canal network centerline": 15
+          }
+        }
+      }
+    },
+    "utilities": {
+      "dataset_name": "utilities",
+      "input_path": "D:\\Study And Work\\College\\Seventh Semester\\Capstone\\MyRole\\MODULE_1_FREEZE\\01_Data_Acquisition\\Utilities\\utilities.geojson",
+      "file_format": "geojson",
+      "category": "geospatial",
+      "file_size_bytes": 768815,
+      "file_size_kb": 750.8,
+      "record_count": 900,
+      "column_count": 14,
+      "primary_id_column": "utility_id",
+      "unique_id_count": 900,
+      "id_duplicate_count": 0,
+      "exact_duplicate_rows": 0,
+      "total_null_cells": 0,
+      "overall_null_percentage": 0.0,
+      "geospatial_profile": {
+        "crs": "EPSG:4326",
+        "geometry_types": [
+          "LineString",
+          "Point"
+        ],
+        "valid_geometries_count": 900,
+        "invalid_geometries_count": 0,
+        "total_bounds": {
+          "min_lon": 70.613432,
+          "min_lat": 16.556942,
+          "max_lon": 79.185741,
+          "max_lat": 31.791308
+        }
+      },
+      "columns": {
+        "utility_id": {
+          "data_type": "str",
+          "null_count": 0,
+          "null_percentage": 0.0,
+          "unique_values_count": 900,
+          "top_frequencies": {
+            "UTL_GJ_000001": 1,
+            "UTL_GJ_000002": 1,
+            "UTL_GJ_000003": 1,
+            "UTL_GJ_000004": 1,
+            "UTL_GJ_000005": 1
+          }
+        },
+        "utility_type": {
+          "data_type": "str",
+          "null_count": 0,
+          "null_percentage": 0.0,
+          "unique_values_count": 5,
+          "top_frequencies": {
+            "Electricity Pole / Transformer": 600,
+            "Electricity Distribution Line (11kV)": 75,
+            "Water Supply Pipeline": 75,
+            "Drainage Pipeline": 75,
+            "Telecom Infrastructure": 75
+          }
+        },
+        "parcel_id": {
+          "data_type": "str",
+          "null_count": 0,
+          "null_percentage": 0.0,
+          "unique_values_count": 654,
+          "top_frequencies": {
+            "MULTIPLE_PARCEL_RIGHT_OF_WAY": 75,
+            "PUBLIC_ROAD_RIGHT_OF_WAY": 75,
+            "ROAD_MARGIN_RESERVE": 75,
+            "PRCL_24_01_002_0001": 2,
+            "PRCL_24_03_001_0001": 2
+          }
+        },
+        "simulated_ulpin": {
+          "data_type": "str",
+          "null_count": 0,
+          "null_percentage": 0.0,
+          "unique_values_count": 654,
+          "top_frequencies": {
+            "CORRIDOR_OVERLAY": 75,
+            "UTILITY_CORRIDOR": 75,
+            "DRAINAGE_NETWORK": 75,
+            "2401002QI3HHGE": 2,
+            "240300144EZVKY": 2
+          }
+        },
+        "village_id": {
+          "data_type": "str",
+          "null_count": 0,
+          "null_percentage": 0.0,
+          "unique_values_count": 75,
+          "top_frequencies": {
+            "VIL_GJ_AMD_001": 12,
+            "VIL_GJ_AMD_002": 12,
+            "VIL_GJ_AMD_003": 12,
+            "VIL_GJ_AMD_004": 12,
+            "VIL_GJ_AMD_005": 12
+          }
+        },
+        "village_name": {
+          "data_type": "str",
+          "null_count": 0,
+          "null_percentage": 0.0,
+          "unique_values_count": 75,
+          "top_frequencies": {
+            "Sanand": 12,
+            "Dholka": 12,
+            "Viramgam": 12,
+            "Bavla": 12,
+            "Daskroi": 12
+          }
+        },
+        "district_id": {
+          "data_type": "str",
+          "null_count": 0,
+          "null_percentage": 0.0,
+          "unique_values_count": 15,
+          "top_frequencies": {
+            "GJ_AMD": 60,
+            "GJ_BRD": 60,
+            "GJ_GND": 60,
+            "GJ_RJT": 60,
+            "GJ_SRT": 60
+          }
+        },
+        "state_id": {
+          "data_type": "str",
+          "null_count": 0,
+          "null_percentage": 0.0,
+          "unique_values_count": 3,
+          "top_frequencies": {
+            "GJ": 300,
+            "MH": 300,
+            "PB": 300
+          }
+        },
+        "installation_year": {
+          "data_type": "int32",
+          "null_count": 0,
+          "null_percentage": 0.0,
+          "unique_values_count": 10,
+          "min": 2012.0,
+          "max": 2023.0,
+          "mean": 2018.39,
+          "std": 2.6802
+        },
+        "operational_status": {
+          "data_type": "str",
+          "null_count": 0,
+          "null_percentage": 0.0,
+          "unique_values_count": 1,
+          "top_frequencies": {
+            "Operational": 900
+          }
+        },
+        "capacity_spec": {
+          "data_type": "str",
+          "null_count": 0,
+          "null_percentage": 0.0,
+          "unique_values_count": 5,
+          "top_frequencies": {
+            "100 kVA Distribution Transformer Substation": 600,
+            "11 kV High Tension 3-Phase Overhead Cable": 75,
+            "200mm DI Potable Main Distribution": 75,
+            "450mm RCC Gravity Storm/Sullage Drain": 75,
+            "40m Ground-Based Telecom Tower (4G/5G Shared RAN)": 75
+          }
+        },
+        "data_status": {
+          "data_type": "str",
+          "null_count": 0,
+          "null_percentage": 0.0,
+          "unique_values_count": 1,
+          "top_frequencies": {
+            "SYNTHETIC": 900
+          }
+        },
+        "provenance": {
+          "data_type": "str",
+          "null_count": 0,
+          "null_percentage": 0.0,
+          "unique_values_count": 5,
+          "top_frequencies": {
+            "Synthetic local distribution asset": 600,
+            "Synthetic utility transmission corridor": 75,
+            "Synthetic rural water pipeline network": 75,
+            "Synthetic drainage line": 75,
+            "Synthetic telecommunication mast asset": 75
+          }
+        }
+      }
+    },
+    "land_restrictions": {
+      "dataset_name": "land_restrictions",
+      "input_path": "D:\\Study And Work\\College\\Seventh Semester\\Capstone\\MyRole\\MODULE_1_FREEZE\\02_Synthetic_Departmental_Records\\Land_Restrictions\\land_restrictions.geojson",
+      "file_format": "geojson",
+      "category": "geospatial",
+      "file_size_bytes": 719740,
+      "file_size_kb": 702.87,
+      "record_count": 450,
+      "column_count": 15,
+      "primary_id_column": "restriction_id",
+      "unique_id_count": 450,
+      "id_duplicate_count": 0,
+      "exact_duplicate_rows": 0,
+      "total_null_cells": 0,
+      "overall_null_percentage": 0.0,
+      "geospatial_profile": {
+        "crs": "EPSG:4326",
+        "geometry_types": [
+          "Polygon"
+        ],
+        "valid_geometries_count": 450,
+        "invalid_geometries_count": 0,
+        "total_bounds": {
+          "min_lon": 70.6122,
+          "min_lat": 16.557559,
+          "max_lon": 79.182172,
+          "max_lat": 31.792207
+        }
+      },
+      "columns": {
+        "restriction_id": {
+          "data_type": "str",
+          "null_count": 0,
+          "null_percentage": 0.0,
+          "unique_values_count": 450,
+          "top_frequencies": {
+            "RES_GJ_00001": 1,
+            "RES_MH_00002": 1,
+            "RES_MH_00003": 1,
+            "RES_PB_00004": 1,
+            "RES_PB_00005": 1
+          }
+        },
+        "parcel_id": {
+          "data_type": "str",
+          "null_count": 0,
+          "null_percentage": 0.0,
+          "unique_values_count": 450,
+          "top_frequencies": {
+            "PRCL_24_05_005_0059": 1,
+            "PRCL_27_03_004_0003": 1,
+            "PRCL_27_01_003_0065": 1,
+            "PRCL_03_02_003_0014": 1,
+            "PRCL_03_01_004_0047": 1
+          }
+        },
+        "simulated_ulpin": {
+          "data_type": "str",
+          "null_count": 0,
+          "null_percentage": 0.0,
+          "unique_values_count": 450,
+          "top_frequencies": {
+            "24050059DXWX26": 1,
+            "2703004TWTJH11": 1,
+            "2701003HM3JUEZ": 1,
+            "0302003I9C9RCJ": 1,
+            "0301004GMU4869": 1
+          }
+        },
+        "state_id": {
+          "data_type": "str",
+          "null_count": 0,
+          "null_percentage": 0.0,
+          "unique_values_count": 3,
+          "top_frequencies": {
+            "MH": 159,
+            "PB": 153,
+            "GJ": 138
+          }
+        },
+        "district_id": {
+          "data_type": "str",
+          "null_count": 0,
+          "null_percentage": 0.0,
+          "unique_values_count": 15,
+          "top_frequencies": {
+            "PB_ASR": 41,
+            "MH_NAG": 39,
+            "MH_NSK": 36,
+            "PB_LDH": 33,
+            "GJ_RJT": 32
+          }
+        },
+        "village_id": {
+          "data_type": "str",
+          "null_count": 0,
+          "null_percentage": 0.0,
+          "unique_values_count": 75,
+          "top_frequencies": {
+            "VIL_MH_NAG_004": 12,
+            "VIL_MH_CSN_004": 10,
+            "VIL_PB_LDH_003": 9,
+            "VIL_PB_ASR_002": 9,
+            "VIL_MH_NSK_002": 9
+          }
+        },
+        "restriction_type": {
+          "data_type": "str",
+          "null_count": 0,
+          "null_percentage": 0.0,
+          "unique_values_count": 6,
+          "top_frequencies": {
+            "Court-related restriction": 95,
+            "Development restriction": 86,
+            "Government acquisition": 76,
+            "Heritage restriction": 68,
+            "Forest restriction": 66
+          }
+        },
+        "description": {
+          "data_type": "str",
+          "null_count": 0,
+          "null_percentage": 0.0,
+          "unique_values_count": 96,
+          "top_frequencies": {
+            "Green Belt reservation in Regional Development Plan 2031 (No construction permitted)": 86,
+            "Preliminary notification under Section 11 of Right to Fair Compensation in Land Acquisition Act (RFCTLARR)": 76,
+            "100m prohibited perimeter around protected archaeological monument": 68,
+            "Boundary buffer notification under Indian Forest Act Section 35 (Soil Conservation Reserve)": 66,
+            "Prohibited non-forest industrial activity within 500m eco-sensitive buffer": 59
+          }
+        },
+        "effective_date": {
+          "data_type": "datetime64[ms]",
+          "null_count": 0,
+          "null_percentage": 0.0,
+          "unique_values_count": 389,
+          "top_frequencies": {
+            "2022-12-07 00:00:00": 4,
+            "2022-08-22 00:00:00": 4,
+            "2022-04-27 00:00:00": 3,
+            "2023-08-02 00:00:00": 3,
+            "2023-05-06 00:00:00": 3
+          }
+        },
+        "expiry_date": {
+          "data_type": "str",
+          "null_count": 0,
+          "null_percentage": 0.0,
+          "unique_values_count": 77,
+          "top_frequencies": {
+            "Indefinite / Subject to Court/Govt Order": 374,
+            "2026-12-05": 1,
+            "2025-04-13": 1,
+            "2026-07-25": 1,
+            "2023-08-07": 1
+          }
+        },
+        "status": {
+          "data_type": "str",
+          "null_count": 0,
+          "null_percentage": 0.0,
+          "unique_values_count": 4,
+          "top_frequencies": {
+            "Active": 387,
+            "Expired": 25,
+            "Under_Review": 24,
+            "Discharged": 14
+          }
+        },
+        "issuing_authority": {
+          "data_type": "str",
+          "null_count": 0,
+          "null_percentage": 0.0,
+          "unique_values_count": 18,
+          "top_frequencies": {
+            "Court of Civil Judge Senior Division, Gujarat": 38,
+            "Special Land Acquisition Officer (NHAI Road Widening Cell), Maharashtra": 37,
+            "Metropolitan Region Town Planning Authority, Maharashtra": 32,
+            "Metropolitan Region Town Planning Authority, Punjab": 29,
+            "Court of Civil Judge Senior Division, Punjab": 29
+          }
+        },
+        "data_status": {
+          "data_type": "str",
+          "null_count": 0,
+          "null_percentage": 0.0,
+          "unique_values_count": 1,
+          "top_frequencies": {
+            "SYNTHETIC": 450
+          }
+        },
+        "provenance": {
+          "data_type": "str",
+          "null_count": 0,
+          "null_percentage": 0.0,
+          "unique_values_count": 1,
+          "top_frequencies": {
+            "Synthetic statutory / legal restriction register for demonstration": 450
+          }
+        }
+      }
+    },
+    "survey_numbers": {
+      "dataset_name": "survey_numbers",
+      "input_path": "D:\\Study And Work\\College\\Seventh Semester\\Capstone\\MyRole\\MODULE_1_FREEZE\\01_Data_Acquisition\\Survey_Records\\survey_numbers.csv",
+      "file_format": "csv",
+      "category": "tabular",
+      "file_size_bytes": 1110453,
+      "file_size_kb": 1084.43,
+      "record_count": 5250,
+      "column_count": 14,
+      "primary_id_column": "survey_id",
+      "unique_id_count": 5250,
+      "id_duplicate_count": 0,
+      "exact_duplicate_rows": 0,
+      "total_null_cells": 0,
+      "overall_null_percentage": 0.0,
+      "geospatial_profile": null,
+      "columns": {
+        "survey_id": {
+          "data_type": "str",
+          "null_count": 0,
+          "null_percentage": 0.0,
+          "unique_values_count": 5250,
+          "top_frequencies": {
+            "SRV_MH_000001": 1,
+            "SRV_MH_000002": 1,
+            "SRV_MH_000003": 1,
+            "SRV_MH_000004": 1,
+            "SRV_MH_000005": 1
+          }
+        },
+        "survey_number": {
+          "data_type": "str",
+          "null_count": 0,
+          "null_percentage": 0.0,
+          "unique_values_count": 68,
+          "top_frequencies": {
+            "Khasra No. 1": 200,
+            "Khasra No. 2": 200,
+            "Khasra No. 3": 200,
+            "Khasra No. 4": 200,
+            "Khasra No. 5": 200
+          }
+        },
+        "sub_survey_number": {
+          "data_type": "str",
+          "null_count": 0,
+          "null_percentage": 0.0,
+          "unique_values_count": 13,
+          "top_frequencies": {
+            "P2": 875,
+            "P1": 875,
+            "2": 600,
+            "3": 575,
+            "1": 575
+          }
+        },
+        "full_survey_reference": {
+          "data_type": "str",
+          "null_count": 0,
+          "null_percentage": 0.0,
+          "unique_values_count": 210,
+          "top_frequencies": {
+            "Gat No. 1/2": 25,
+            "Gat No. 1/3": 25,
+            "Gat No. 1/1": 25,
+            "Gat No. 2/2": 25,
+            "Gat No. 2/3": 25
+          }
+        },
+        "parcel_id": {
+          "data_type": "str",
+          "null_count": 0,
+          "null_percentage": 0.0,
+          "unique_values_count": 5250,
+          "top_frequencies": {
+            "PRCL_27_01_001_0001": 1,
+            "PRCL_27_01_001_0002": 1,
+            "PRCL_27_01_001_0003": 1,
+            "PRCL_27_01_001_0004": 1,
+            "PRCL_27_01_001_0005": 1
+          }
+        },
+        "simulated_ulpin": {
+          "data_type": "str",
+          "null_count": 0,
+          "null_percentage": 0.0,
+          "unique_values_count": 5250,
+          "top_frequencies": {
+            "2701001V3EFULB": 1,
+            "2701001SAZFP1Z": 1,
+            "27010018WEN8HH": 1,
+            "2701001G5UO788": 1,
+            "270100184C5NWK": 1
+          }
+        },
+        "village_id": {
+          "data_type": "str",
+          "null_count": 0,
+          "null_percentage": 0.0,
+          "unique_values_count": 75,
+          "top_frequencies": {
+            "VIL_MH_PUN_001": 70,
+            "VIL_MH_PUN_002": 70,
+            "VIL_MH_PUN_003": 70,
+            "VIL_MH_PUN_004": 70,
+            "VIL_MH_PUN_005": 70
+          }
+        },
+        "district_id": {
+          "data_type": "str",
+          "null_count": 0,
+          "null_percentage": 0.0,
+          "unique_values_count": 15,
+          "top_frequencies": {
+            "MH_PUN": 350,
+            "MH_NAG": 350,
+            "MH_NSK": 350,
+            "MH_CSN": 350,
+            "MH_KOL": 350
+          }
+        },
+        "state_id": {
+          "data_type": "str",
+          "null_count": 0,
+          "null_percentage": 0.0,
+          "unique_values_count": 3,
+          "top_frequencies": {
+            "MH": 1750,
+            "PB": 1750,
+            "GJ": 1750
+          }
+        },
+        "survey_year": {
+          "data_type": "int64",
+          "null_count": 0,
+          "null_percentage": 0.0,
+          "unique_values_count": 6,
+          "min": 2018.0,
+          "max": 2023.0,
+          "mean": 2020.5291,
+          "std": 1.7084
+        },
+        "survey_type": {
+          "data_type": "str",
+          "null_count": 0,
+          "null_percentage": 0.0,
+          "unique_values_count": 8,
+          "top_frequencies": {
+            "Settlement Survey Revision": 1057,
+            "Re-survey Project (DGPS)": 970,
+            "Consolidation Survey (Murabba Bandi)": 955,
+            "Cadastral Resurvey (ETS/DGPS)": 899,
+            "City Survey Cadastral Mapping": 441
+          }
+        },
+        "survey_status": {
+          "data_type": "str",
+          "null_count": 0,
+          "null_percentage": 0.0,
+          "unique_values_count": 4,
+          "top_frequencies": {
+            "Settled": 3665,
+            "Finalized": 1055,
+            "Promulgated": 386,
+            "Under Verification": 144
+          }
+        },
+        "data_status": {
+          "data_type": "str",
+          "null_count": 0,
+          "null_percentage": 0.0,
+          "unique_values_count": 1,
+          "top_frequencies": {
+            "SYNTHETIC": 5250
+          }
+        },
+        "provenance": {
+          "data_type": "str",
+          "null_count": 0,
+          "null_percentage": 0.0,
+          "unique_values_count": 1,
+          "top_frequencies": {
+            "Simulated cadastral survey reference for Land Stack": 5250
+          }
+        }
+      }
+    },
+    "ulpin_records": {
+      "dataset_name": "ulpin_records",
+      "input_path": "D:\\Study And Work\\College\\Seventh Semester\\Capstone\\MyRole\\MODULE_1_FREEZE\\03_ULPIN_Simulation\\ulpin_records.csv",
+      "file_format": "csv",
+      "category": "tabular",
+      "file_size_bytes": 1416549,
+      "file_size_kb": 1383.35,
+      "record_count": 5250,
+      "column_count": 15,
+      "primary_id_column": "ulpin",
+      "unique_id_count": 5250,
+      "id_duplicate_count": 0,
+      "exact_duplicate_rows": 0,
+      "total_null_cells": 0,
+      "overall_null_percentage": 0.0,
+      "geospatial_profile": null,
+      "columns": {
+        "ulpin": {
+          "data_type": "str",
+          "null_count": 0,
+          "null_percentage": 0.0,
+          "unique_values_count": 5250,
+          "top_frequencies": {
+            "2701001V3EFULB": 1,
+            "2701001SAZFP1Z": 1,
+            "27010018WEN8HH": 1,
+            "2701001G5UO788": 1,
+            "270100184C5NWK": 1
+          }
+        },
+        "parcel_id": {
+          "data_type": "str",
+          "null_count": 0,
+          "null_percentage": 0.0,
+          "unique_values_count": 5250,
+          "top_frequencies": {
+            "PRCL_27_01_001_0001": 1,
+            "PRCL_27_01_001_0002": 1,
+            "PRCL_27_01_001_0003": 1,
+            "PRCL_27_01_001_0004": 1,
+            "PRCL_27_01_001_0005": 1
+          }
+        },
+        "state_id": {
+          "data_type": "str",
+          "null_count": 0,
+          "null_percentage": 0.0,
+          "unique_values_count": 3,
+          "top_frequencies": {
+            "MH": 1750,
+            "PB": 1750,
+            "GJ": 1750
+          }
+        },
+        "state_code": {
+          "data_type": "int64",
+          "null_count": 0,
+          "null_percentage": 0.0,
+          "unique_values_count": 3,
+          "min": 3.0,
+          "max": 27.0,
+          "mean": 18.0,
+          "std": 10.6781
+        },
+        "district_id": {
+          "data_type": "str",
+          "null_count": 0,
+          "null_percentage": 0.0,
+          "unique_values_count": 15,
+          "top_frequencies": {
+            "MH_PUN": 350,
+            "MH_NAG": 350,
+            "MH_NSK": 350,
+            "MH_CSN": 350,
+            "MH_KOL": 350
+          }
+        },
+        "district_code": {
+          "data_type": "int64",
+          "null_count": 0,
+          "null_percentage": 0.0,
+          "unique_values_count": 5,
+          "min": 1.0,
+          "max": 5.0,
+          "mean": 3.0,
+          "std": 1.4143
+        },
+        "village_id": {
+          "data_type": "str",
+          "null_count": 0,
+          "null_percentage": 0.0,
+          "unique_values_count": 75,
+          "top_frequencies": {
+            "VIL_MH_PUN_001": 70,
+            "VIL_MH_PUN_002": 70,
+            "VIL_MH_PUN_003": 70,
+            "VIL_MH_PUN_004": 70,
+            "VIL_MH_PUN_005": 70
+          }
+        },
+        "village_code": {
+          "data_type": "int64",
+          "null_count": 0,
+          "null_percentage": 0.0,
+          "unique_values_count": 5,
+          "min": 1.0,
+          "max": 5.0,
+          "mean": 3.0,
+          "std": 1.4143
+        },
+        "centroid_latitude": {
+          "data_type": "float64",
+          "null_count": 0,
+          "null_percentage": 0.0,
+          "unique_values_count": 5238,
+          "min": 16.556699,
+          "max": 31.792423,
+          "mean": 24.1686,
+          "std": 4.9962
+        },
+        "centroid_longitude": {
+          "data_type": "float64",
+          "null_count": 0,
+          "null_percentage": 0.0,
+          "unique_values_count": 5231,
+          "min": 70.6129,
+          "max": 79.186686,
+          "mean": 74.4135,
+          "std": 1.9141
+        },
+        "generation_method": {
+          "data_type": "str",
+          "null_count": 0,
+          "null_percentage": 0.0,
+          "unique_values_count": 1,
+          "top_frequencies": {
+            "DETERMINISTIC_GEO_BASE36_SIMULATION": 5250
+          }
+        },
+        "generation_timestamp": {
+          "data_type": "str",
+          "null_count": 0,
+          "null_percentage": 0.0,
+          "unique_values_count": 706,
+          "top_frequencies": {
+            "2026-11-02T19:01:52.497852+00:00": 13,
+            "2026-11-02T19:01:52.397590+00:00": 12,
+            "2026-11-02T19:01:52.798569+00:00": 12,
+            "2026-11-02T19:01:52.262632+00:00": 9,
+            "2026-11-02T19:01:52.275644+00:00": 9
+          }
+        },
+        "uniqueness_status": {
+          "data_type": "str",
+          "null_count": 0,
+          "null_percentage": 0.0,
+          "unique_values_count": 1,
+          "top_frequencies": {
+            "GUARANTEED_UNIQUE": 5250
+          }
+        },
+        "data_status": {
+          "data_type": "str",
+          "null_count": 0,
+          "null_percentage": 0.0,
+          "unique_values_count": 1,
+          "top_frequencies": {
+            "SIMULATED": 5250
+          }
+        },
+        "disclaimer": {
+          "data_type": "str",
+          "null_count": 0,
+          "null_percentage": 0.0,
+          "unique_values_count": 1,
+          "top_frequencies": {
+            "Simulated 14-char identifier for DPI demonstration; not official GoI Bhu-Aadhaar.": 5250
+          }
+        }
+      }
+    },
+    "ownership_records": {
+      "dataset_name": "ownership_records",
+      "input_path": "D:\\Study And Work\\College\\Seventh Semester\\Capstone\\MyRole\\MODULE_1_FREEZE\\02_Synthetic_Departmental_Records\\Ownership\\ownership_records.csv",
+      "file_format": "csv",
+      "category": "tabular",
+      "file_size_bytes": 1702039,
+      "file_size_kb": 1662.15,
+      "record_count": 6748,
+      "column_count": 14,
+      "primary_id_column": "owner_id",
+      "unique_id_count": 6748,
+      "id_duplicate_count": 0,
+      "exact_duplicate_rows": 0,
+      "total_null_cells": 0,
+      "overall_null_percentage": 0.0,
+      "geospatial_profile": null,
+      "columns": {
+        "owner_id": {
+          "data_type": "str",
+          "null_count": 0,
+          "null_percentage": 0.0,
+          "unique_values_count": 6748,
+          "top_frequencies": {
+            "OWN_MH_000001": 1,
+            "OWN_MH_000002": 1,
+            "OWN_MH_000003": 1,
+            "OWN_MH_000004": 1,
+            "OWN_MH_000005": 1
+          }
+        },
+        "parcel_id": {
+          "data_type": "str",
+          "null_count": 0,
+          "null_percentage": 0.0,
+          "unique_values_count": 5250,
+          "top_frequencies": {
+            "PRCL_27_01_001_0007": 3,
+            "PRCL_27_01_001_0014": 3,
+            "PRCL_27_01_001_0018": 3,
+            "PRCL_27_01_001_0028": 3,
+            "PRCL_27_01_001_0043": 3
+          }
+        },
+        "simulated_ulpin": {
+          "data_type": "str",
+          "null_count": 0,
+          "null_percentage": 0.0,
+          "unique_values_count": 5250,
+          "top_frequencies": {
+            "2701001AF3T302": 3,
+            "2701001W07AFAD": 3,
+            "2701001WTFBIWM": 3,
+            "2701001DY1PP1Q": 3,
+            "270100165QEWM2": 3
+          }
+        },
+        "owner_name": {
+          "data_type": "str",
+          "null_count": 0,
+          "null_percentage": 0.0,
+          "unique_values_count": 655,
+          "top_frequencies": {
+            "Revenue & Forest Department, Government of Maharashtra": 93,
+            "Department of Agriculture & Farmers Welfare, Punjab": 90,
+            "Gujarat Industrial Development Corporation (GIDC)": 86,
+            "Sardar Vallabhbhai Rural Welfare Foundation": 44,
+            "Sardar Agro Processing LLP": 38
+          }
+        },
+        "ownership_type": {
+          "data_type": "str",
+          "null_count": 0,
+          "null_percentage": 0.0,
+          "unique_values_count": 5,
+          "top_frequencies": {
+            "Individual": 3389,
+            "Joint": 2799,
+            "Government": 269,
+            "Company": 151,
+            "Trust": 140
+          }
+        },
+        "ownership_percentage": {
+          "data_type": "float64",
+          "null_count": 0,
+          "null_percentage": 0.0,
+          "unique_values_count": 6,
+          "min": 33.33,
+          "max": 100.0,
+          "mean": 77.8008,
+          "std": 26.9183
+        },
+        "fictional_address": {
+          "data_type": "str",
+          "null_count": 0,
+          "null_percentage": 0.0,
+          "unique_values_count": 5806,
+          "top_frequencies": {
+            "Administrative Complex, Vadodara Collectorate, Gujarat": 24,
+            "Administrative Complex, Jalandhar Collectorate, Punjab": 23,
+            "Administrative Complex, Nashik Collectorate, Maharashtra": 22,
+            "Administrative Complex, Gandhinagar Collectorate, Gujarat": 22,
+            "Administrative Complex, Chhatrapati Sambhajinagar Collectorate, Maharashtra": 20
+          }
+        },
+        "state_id": {
+          "data_type": "str",
+          "null_count": 0,
+          "null_percentage": 0.0,
+          "unique_values_count": 3,
+          "top_frequencies": {
+            "MH": 2261,
+            "GJ": 2251,
+            "PB": 2236
+          }
+        },
+        "district_id": {
+          "data_type": "str",
+          "null_count": 0,
+          "null_percentage": 0.0,
+          "unique_values_count": 15,
+          "top_frequencies": {
+            "MH_PUN": 466,
+            "MH_KOL": 466,
+            "GJ_RJT": 462,
+            "PB_BTI": 458,
+            "GJ_SRT": 456
+          }
+        },
+        "village_id": {
+          "data_type": "str",
+          "null_count": 0,
+          "null_percentage": 0.0,
+          "unique_values_count": 75,
+          "top_frequencies": {
+            "VIL_GJ_AMD_005": 101,
+            "VIL_GJ_SRT_002": 98,
+            "VIL_PB_BTI_005": 97,
+            "VIL_MH_PUN_001": 96,
+            "VIL_MH_PUN_002": 96
+          }
+        },
+        "acquisition_date": {
+          "data_type": "str",
+          "null_count": 0,
+          "null_percentage": 0.0,
+          "unique_values_count": 3329,
+          "top_frequencies": {
+            "1975-04-01": 269,
+            "1998-08-15": 140,
+            "2017-05-13": 10,
+            "2020-01-21": 10,
+            "2016-02-10": 9
+          }
+        },
+        "ownership_status": {
+          "data_type": "str",
+          "null_count": 0,
+          "null_percentage": 0.0,
+          "unique_values_count": 1,
+          "top_frequencies": {
+            "Active": 6748
+          }
+        },
+        "data_status": {
+          "data_type": "str",
+          "null_count": 0,
+          "null_percentage": 0.0,
+          "unique_values_count": 1,
+          "top_frequencies": {
+            "SYNTHETIC": 6748
+          }
+        },
+        "provenance": {
+          "data_type": "str",
+          "null_count": 0,
+          "null_percentage": 0.0,
+          "unique_values_count": 5,
+          "top_frequencies": {
+            "Synthetic individual private land title record": 3389,
+            "Synthetic joint co-ownership fractional title": 2799,
+            "Synthetic government parcel title record": 269,
+            "Synthetic corporate ownership record": 151,
+            "Synthetic charitable trust ownership record": 140
+          }
+        }
+      }
+    },
+    "ror_records": {
+      "dataset_name": "ror_records",
+      "input_path": "D:\\Study And Work\\College\\Seventh Semester\\Capstone\\MyRole\\MODULE_1_FREEZE\\02_Synthetic_Departmental_Records\\RoR\\ror_records.csv",
+      "file_format": "csv",
+      "category": "tabular",
+      "file_size_bytes": 1951050,
+      "file_size_kb": 1905.32,
+      "record_count": 5250,
+      "column_count": 16,
+      "primary_id_column": "ror_id",
+      "unique_id_count": 5250,
+      "id_duplicate_count": 0,
+      "exact_duplicate_rows": 0,
+      "total_null_cells": 0,
+      "overall_null_percentage": 0.0,
+      "geospatial_profile": null,
+      "columns": {
+        "ror_id": {
+          "data_type": "str",
+          "null_count": 0,
+          "null_percentage": 0.0,
+          "unique_values_count": 5250,
+          "top_frequencies": {
+            "ROR_MH_000001": 1,
+            "ROR_MH_000002": 1,
+            "ROR_MH_000003": 1,
+            "ROR_MH_000004": 1,
+            "ROR_MH_000005": 1
+          }
+        },
+        "parcel_id": {
+          "data_type": "str",
+          "null_count": 0,
+          "null_percentage": 0.0,
+          "unique_values_count": 5250,
+          "top_frequencies": {
+            "PRCL_27_01_001_0001": 1,
+            "PRCL_27_01_001_0002": 1,
+            "PRCL_27_01_001_0003": 1,
+            "PRCL_27_01_001_0004": 1,
+            "PRCL_27_01_001_0005": 1
+          }
+        },
+        "simulated_ulpin": {
+          "data_type": "str",
+          "null_count": 0,
+          "null_percentage": 0.0,
+          "unique_values_count": 5250,
+          "top_frequencies": {
+            "2701001V3EFULB": 1,
+            "2701001SAZFP1Z": 1,
+            "27010018WEN8HH": 1,
+            "2701001G5UO788": 1,
+            "270100184C5NWK": 1
+          }
+        },
+        "survey_number": {
+          "data_type": "str",
+          "null_count": 0,
+          "null_percentage": 0.0,
+          "unique_values_count": 68,
+          "top_frequencies": {
+            "Khasra No. 1": 200,
+            "Khasra No. 2": 200,
+            "Khasra No. 3": 200,
+            "Khasra No. 4": 200,
+            "Khasra No. 5": 200
+          }
+        },
+        "sub_survey_number": {
+          "data_type": "str",
+          "null_count": 0,
+          "null_percentage": 0.0,
+          "unique_values_count": 13,
+          "top_frequencies": {
+            "P2": 875,
+            "P1": 875,
+            "2": 600,
+            "3": 575,
+            "1": 575
+          }
+        },
+        "primary_owner_id": {
+          "data_type": "str",
+          "null_count": 0,
+          "null_percentage": 0.0,
+          "unique_values_count": 5250,
+          "top_frequencies": {
+            "OWN_MH_000001": 1,
+            "OWN_MH_000003": 1,
+            "OWN_MH_000004": 1,
+            "OWN_MH_000005": 1,
+            "OWN_MH_000006": 1
+          }
+        },
+        "land_classification": {
+          "data_type": "str",
+          "null_count": 0,
+          "null_percentage": 0.0,
+          "unique_values_count": 11,
+          "top_frequencies": {
+            "Bin Kheti (NA Order Approved)": 1177,
+            "Non-Agricultural (Akarani Form 8A)": 1164,
+            "Gair Mumkin Abadi / Karkhana": 1160,
+            "Bagayat (Garden/Irrigated)": 396,
+            "Chahi (Well/Tubewell Irrigated)": 207
+          }
+        },
+        "cultivation_details": {
+          "data_type": "str",
+          "null_count": 0,
+          "null_percentage": 0.0,
+          "unique_values_count": 24,
+          "top_frequencies": {
+            "Bin Kheti (Non-Agricultural Industrial/Residential)": 1177,
+            "Non-Cultivable / Non-Agricultural (NA)": 1164,
+            "Gair Mumkin (Unculturable / Built-up)": 1160,
+            "Fodder / Barseem": 111,
+            "Mustard / Sarson": 109
+          }
+        },
+        "irrigation_status": {
+          "data_type": "str",
+          "null_count": 0,
+          "null_percentage": 0.0,
+          "unique_values_count": 12,
+          "top_frequencies": {
+            "Local Authority Water Main": 1177,
+            "Municipal / Commercial Connection": 1164,
+            "Commercial / Civil Supply": 1160,
+            "Tubewell (Nalka)": 207,
+            "Canal (Nehri)": 205
+          }
+        },
+        "tenure_type": {
+          "data_type": "str",
+          "null_count": 0,
+          "null_percentage": 0.0,
+          "unique_values_count": 9,
+          "top_frequencies": {
+            "Government Lessee": 630,
+            "New Tenure (Navi Sharat)": 595,
+            "Occupancy Tenant (Muzaria)": 588,
+            "Pattadar / Leaseholder": 587,
+            "Old Tenure (Juni Sharat)": 586
+          }
+        },
+        "state_ror_extract_type": {
+          "data_type": "str",
+          "null_count": 0,
+          "null_percentage": 0.0,
+          "unique_values_count": 3,
+          "top_frequencies": {
+            "7/12 Extract (Saat-Baara)": 1750,
+            "Jamabandi Nakal (Record of Rights)": 1750,
+            "Village Form 7/12 (VF-7/12 Hakk Patra)": 1750
+          }
+        },
+        "state_specific_metadata": {
+          "data_type": "str",
+          "null_count": 0,
+          "null_percentage": 0.0,
+          "unique_values_count": 5248,
+          "top_frequencies": {
+            "Khata No: 416, Pot-Kharaba: 0.02 Ha, Mutation Entry (Ferfar): #5541": 2,
+            "Khewat No: 224, Khatoni No: 313, Land Revenue: Rs. 233": 2,
+            "Khata No: 755, Pot-Kharaba: 0.02 Ha, Mutation Entry (Ferfar): #1609": 1,
+            "Khata No: 860, Pot-Kharaba: 0.02 Ha, Mutation Entry (Ferfar): #5212": 1,
+            "Khata No: 329, Pot-Kharaba: 0.02 Ha, Mutation Entry (Ferfar): #2879": 1
+          }
+        },
+        "record_year": {
+          "data_type": "int64",
+          "null_count": 0,
+          "null_percentage": 0.0,
+          "unique_values_count": 1,
+          "min": 2024.0,
+          "max": 2024.0,
+          "mean": 2024.0,
+          "std": 0.0
+        },
+        "record_status": {
+          "data_type": "str",
+          "null_count": 0,
+          "null_percentage": 0.0,
+          "unique_values_count": 1,
+          "top_frequencies": {
+            "Certified": 5250
+          }
+        },
+        "data_status": {
+          "data_type": "str",
+          "null_count": 0,
+          "null_percentage": 0.0,
+          "unique_values_count": 1,
+          "top_frequencies": {
+            "SYNTHETIC": 5250
+          }
+        },
+        "provenance": {
+          "data_type": "str",
+          "null_count": 0,
+          "null_percentage": 0.0,
+          "unique_values_count": 1,
+          "top_frequencies": {
+            "Synthetic computerized land record extract for Land Stack": 5250
+          }
+        }
+      }
+    },
+    "property_registration": {
+      "dataset_name": "property_registration",
+      "input_path": "D:\\Study And Work\\College\\Seventh Semester\\Capstone\\MyRole\\MODULE_1_FREEZE\\02_Synthetic_Departmental_Records\\Registration\\property_registration.csv",
+      "file_format": "csv",
+      "category": "tabular",
+      "file_size_bytes": 634392,
+      "file_size_kb": 619.52,
+      "record_count": 2500,
+      "column_count": 15,
+      "primary_id_column": "registration_id",
+      "unique_id_count": 2500,
+      "id_duplicate_count": 0,
+      "exact_duplicate_rows": 0,
+      "total_null_cells": 0,
+      "overall_null_percentage": 0.0,
+      "geospatial_profile": null,
+      "columns": {
+        "registration_id": {
+          "data_type": "str",
+          "null_count": 0,
+          "null_percentage": 0.0,
+          "unique_values_count": 2500,
+          "top_frequencies": {
+            "REG_MH_000001": 1,
+            "REG_PB_000002": 1,
+            "REG_GJ_000003": 1,
+            "REG_PB_000004": 1,
+            "REG_PB_000005": 1
+          }
+        },
+        "parcel_id": {
+          "data_type": "str",
+          "null_count": 0,
+          "null_percentage": 0.0,
+          "unique_values_count": 2500,
+          "top_frequencies": {
+            "PRCL_27_05_001_0038": 1,
+            "PRCL_03_03_004_0041": 1,
+            "PRCL_24_01_003_0008": 1,
+            "PRCL_03_03_001_0063": 1,
+            "PRCL_03_04_002_0033": 1
+          }
+        },
+        "simulated_ulpin": {
+          "data_type": "str",
+          "null_count": 0,
+          "null_percentage": 0.0,
+          "unique_values_count": 2500,
+          "top_frequencies": {
+            "2705001MPRQKBK": 1,
+            "0303004Y4TK4SG": 1,
+            "2401003SPM9RL4": 1,
+            "0303001UCV7HBA": 1,
+            "0304002FJR3OZL": 1
+          }
+        },
+        "deed_number": {
+          "data_type": "str",
+          "null_count": 0,
+          "null_percentage": 0.0,
+          "unique_values_count": 2482,
+          "top_frequencies": {
+            "DOC-MH-2020-4947": 2,
+            "DOC-MH-2019-4586": 2,
+            "DOC-GJ-2022-6261": 2,
+            "DOC-GJ-2019-4921": 2,
+            "DOC-MH-2022-2476": 2
+          }
+        },
+        "deed_type": {
+          "data_type": "str",
+          "null_count": 0,
+          "null_percentage": 0.0,
+          "unique_values_count": 6,
+          "top_frequencies": {
+            "Sale Deed": 1271,
+            "Inheritance / Succession": 378,
+            "Gift Deed": 345,
+            "Lease Deed (30 Yrs)": 209,
+            "Partition Deed": 167
+          }
+        },
+        "seller_owner_id": {
+          "data_type": "str",
+          "null_count": 0,
+          "null_percentage": 0.0,
+          "unique_values_count": 2097,
+          "top_frequencies": {
+            "OWN_GJ_004969": 5,
+            "OWN_GJ_004781": 4,
+            "OWN_GJ_004960": 4,
+            "OWN_MH_002034": 4,
+            "OWN_GJ_006379": 3
+          }
+        },
+        "buyer_owner_id": {
+          "data_type": "str",
+          "null_count": 0,
+          "null_percentage": 0.0,
+          "unique_values_count": 2075,
+          "top_frequencies": {
+            "OWN_GJ_006086": 4,
+            "OWN_MH_000852": 4,
+            "OWN_PB_003024": 4,
+            "OWN_GJ_004876": 4,
+            "OWN_PB_003927": 4
+          }
+        },
+        "registration_date": {
+          "data_type": "str",
+          "null_count": 0,
+          "null_percentage": 0.0,
+          "unique_values_count": 1462,
+          "top_frequencies": {
+            "2024-08-16": 7,
+            "2019-11-13": 7,
+            "2021-08-22": 6,
+            "2023-02-26": 6,
+            "2022-02-28": 6
+          }
+        },
+        "transaction_value_inr": {
+          "data_type": "float64",
+          "null_count": 0,
+          "null_percentage": 0.0,
+          "unique_values_count": 1182,
+          "min": 482000.0,
+          "max": 85000000.0,
+          "mean": 60366124.8,
+          "std": 29711056.7998
+        },
+        "stamp_duty_inr": {
+          "data_type": "float64",
+          "null_count": 0,
+          "null_percentage": 0.0,
+          "unique_values_count": 1193,
+          "min": 24100.0,
+          "max": 5950000.0,
+          "mean": 3617996.448,
+          "std": 1854456.8626
+        },
+        "registration_fee_inr": {
+          "data_type": "float64",
+          "null_count": 0,
+          "null_percentage": 0.0,
+          "unique_values_count": 23,
+          "min": 4820.0,
+          "max": 30000.0,
+          "mean": 29888.532,
+          "std": 1299.0705
+        },
+        "sub_registrar_office": {
+          "data_type": "str",
+          "null_count": 0,
+          "null_percentage": 0.0,
+          "unique_values_count": 15,
+          "top_frequencies": {
+            "SRO Surat South (Majura)": 200,
+            "SRO Haveli No. 3 (Pune)": 181,
+            "SRO Sambhajinagar Cantonment": 179,
+            "SRO Karveer (Kolhapur)": 174,
+            "SRO Jalandhar West": 168
+          }
+        },
+        "registration_status": {
+          "data_type": "str",
+          "null_count": 0,
+          "null_percentage": 0.0,
+          "unique_values_count": 2,
+          "top_frequencies": {
+            "Registered": 2372,
+            "Scanned_and_Archived": 128
+          }
+        },
+        "data_status": {
+          "data_type": "str",
+          "null_count": 0,
+          "null_percentage": 0.0,
+          "unique_values_count": 1,
+          "top_frequencies": {
+            "SYNTHETIC": 2500
+          }
+        },
+        "provenance": {
+          "data_type": "str",
+          "null_count": 0,
+          "null_percentage": 0.0,
+          "unique_values_count": 1,
+          "top_frequencies": {
+            "Synthetic computerized property registration deed transaction": 2500
+          }
+        }
+      }
+    },
+    "property_tax": {
+      "dataset_name": "property_tax",
+      "input_path": "D:\\Study And Work\\College\\Seventh Semester\\Capstone\\MyRole\\MODULE_1_FREEZE\\02_Synthetic_Departmental_Records\\Property_Tax\\property_tax.csv",
+      "file_format": "csv",
+      "category": "tabular",
+      "file_size_bytes": 2385522,
+      "file_size_kb": 2329.61,
+      "record_count": 10500,
+      "column_count": 13,
+      "primary_id_column": "tax_id",
+      "unique_id_count": 10500,
+      "id_duplicate_count": 0,
+      "exact_duplicate_rows": 0,
+      "total_null_cells": 2066,
+      "overall_null_percentage": 1.514,
+      "geospatial_profile": null,
+      "columns": {
+        "tax_id": {
+          "data_type": "str",
+          "null_count": 0,
+          "null_percentage": 0.0,
+          "unique_values_count": 10500,
+          "top_frequencies": {
+            "TAX_MH_0000001": 1,
+            "TAX_MH_0000002": 1,
+            "TAX_MH_0000003": 1,
+            "TAX_MH_0000004": 1,
+            "TAX_MH_0000005": 1
+          }
+        },
+        "parcel_id": {
+          "data_type": "str",
+          "null_count": 0,
+          "null_percentage": 0.0,
+          "unique_values_count": 5250,
+          "top_frequencies": {
+            "PRCL_27_01_001_0001": 2,
+            "PRCL_27_01_001_0002": 2,
+            "PRCL_27_01_001_0003": 2,
+            "PRCL_27_01_001_0004": 2,
+            "PRCL_27_01_001_0005": 2
+          }
+        },
+        "simulated_ulpin": {
+          "data_type": "str",
+          "null_count": 0,
+          "null_percentage": 0.0,
+          "unique_values_count": 5250,
+          "top_frequencies": {
+            "2701001V3EFULB": 2,
+            "2701001SAZFP1Z": 2,
+            "27010018WEN8HH": 2,
+            "2701001G5UO788": 2,
+            "270100184C5NWK": 2
+          }
+        },
+        "financial_year": {
+          "data_type": "str",
+          "null_count": 0,
+          "null_percentage": 0.0,
+          "unique_values_count": 2,
+          "top_frequencies": {
+            "2023-2024": 5250,
+            "2024-2025": 5250
+          }
+        },
+        "taxable_value_inr": {
+          "data_type": "float64",
+          "null_count": 0,
+          "null_percentage": 0.0,
+          "unique_values_count": 10500,
+          "min": 22758.56,
+          "max": 1763801560.66,
+          "mean": 128564636.8921,
+          "std": 182265176.7283
+        },
+        "tax_amount_inr": {
+          "data_type": "float64",
+          "null_count": 0,
+          "null_percentage": 0.0,
+          "unique_values_count": 6951,
+          "min": 124.78,
+          "max": 250000.0,
+          "mean": 128629.4762,
+          "std": 99475.159
+        },
+        "penalty_inr": {
+          "data_type": "float64",
+          "null_count": 0,
+          "null_percentage": 0.0,
+          "unique_values_count": 575,
+          "min": 0.0,
+          "max": 30000.0,
+          "mean": 1239.2129,
+          "std": 5403.3689
+        },
+        "total_payable_inr": {
+          "data_type": "float64",
+          "null_count": 0,
+          "null_percentage": 0.0,
+          "unique_values_count": 6952,
+          "min": 124.78,
+          "max": 280000.0,
+          "mean": 129868.6892,
+          "std": 100587.6624
+        },
+        "payment_status": {
+          "data_type": "str",
+          "null_count": 0,
+          "null_percentage": 0.0,
+          "unique_values_count": 3,
+          "top_frequencies": {
+            "Paid": 8434,
+            "Unpaid": 1200,
+            "Overdue": 866
+          }
+        },
+        "payment_date": {
+          "data_type": "str",
+          "null_count": 2066,
+          "null_percentage": 19.68,
+          "unique_values_count": 336,
+          "top_frequencies": {
+            "nan": 2066,
+            "2023-10-13": 43,
+            "2023-05-08": 43,
+            "2023-10-16": 41,
+            "2023-10-17": 41
+          }
+        },
+        "tax_authority": {
+          "data_type": "str",
+          "null_count": 0,
+          "null_percentage": 0.0,
+          "unique_values_count": 90,
+          "top_frequencies": {
+            "Kolhapur Urban Development Authority / Municipal Council": 460,
+            "Nagpur Urban Development Authority / Municipal Council": 450,
+            "Amritsar Urban Development Authority / Municipal Council": 444,
+            "Surat Urban Development Authority / Municipal Council": 444,
+            "Rajkot Urban Development Authority / Municipal Council": 444
+          }
+        },
+        "data_status": {
+          "data_type": "str",
+          "null_count": 0,
+          "null_percentage": 0.0,
+          "unique_values_count": 1,
+          "top_frequencies": {
+            "SYNTHETIC": 10500
+          }
+        },
+        "provenance": {
+          "data_type": "str",
+          "null_count": 0,
+          "null_percentage": 0.0,
+          "unique_values_count": 1,
+          "top_frequencies": {
+            "Synthetic municipal / panchayat property tax assessment": 10500
+          }
+        }
+      }
+    },
+    "mortgages_encumbrances": {
+      "dataset_name": "mortgages_encumbrances",
+      "input_path": "D:\\Study And Work\\College\\Seventh Semester\\Capstone\\MyRole\\MODULE_1_FREEZE\\02_Synthetic_Departmental_Records\\Mortgages\\mortgages_encumbrances.csv",
+      "file_format": "csv",
+      "category": "tabular",
+      "file_size_bytes": 329244,
+      "file_size_kb": 321.53,
+      "record_count": 1250,
+      "column_count": 13,
+      "primary_id_column": "encumbrance_id",
+      "unique_id_count": 1250,
+      "id_duplicate_count": 0,
+      "exact_duplicate_rows": 0,
+      "total_null_cells": 856,
+      "overall_null_percentage": 5.268,
+      "geospatial_profile": null,
+      "columns": {
+        "encumbrance_id": {
+          "data_type": "str",
+          "null_count": 0,
+          "null_percentage": 0.0,
+          "unique_values_count": 1250,
+          "top_frequencies": {
+            "ENC_MH_000001": 1,
+            "ENC_PB_000002": 1,
+            "ENC_GJ_000003": 1,
+            "ENC_PB_000004": 1,
+            "ENC_PB_000005": 1
+          }
+        },
+        "parcel_id": {
+          "data_type": "str",
+          "null_count": 0,
+          "null_percentage": 0.0,
+          "unique_values_count": 1250,
+          "top_frequencies": {
+            "PRCL_27_05_001_0038": 1,
+            "PRCL_03_03_004_0041": 1,
+            "PRCL_24_01_003_0008": 1,
+            "PRCL_03_03_001_0063": 1,
+            "PRCL_03_04_002_0033": 1
+          }
+        },
+        "simulated_ulpin": {
+          "data_type": "str",
+          "null_count": 0,
+          "null_percentage": 0.0,
+          "unique_values_count": 1250,
+          "top_frequencies": {
+            "2705001MPRQKBK": 1,
+            "0303004Y4TK4SG": 1,
+            "2401003SPM9RL4": 1,
+            "0303001UCV7HBA": 1,
+            "0304002FJR3OZL": 1
+          }
+        },
+        "mortgage_id": {
+          "data_type": "str",
+          "null_count": 0,
+          "null_percentage": 0.0,
+          "unique_values_count": 1249,
+          "top_frequencies": {
+            "MTG-GJ-2020-93748": 2,
+            "MTG-MH-2021-93810": 1,
+            "MTG-PB-2022-98696": 1,
+            "MTG-GJ-2023-14165": 1,
+            "MTG-PB-2024-13478": 1
+          }
+        },
+        "lender_name": {
+          "data_type": "str",
+          "null_count": 0,
+          "null_percentage": 0.0,
+          "unique_values_count": 7,
+          "top_frequencies": {
+            "Central Land Development & Housing Finance Ltd.": 187,
+            "Bharat Rural Infrastructure Financial Services": 182,
+            "Punjab Rural Development Banking Corporation": 181,
+            "State Apex Agriculture & Rural Development Cooperative Bank": 180,
+            "National Agro-Refinance Commercial Bank Ltd.": 179
+          }
+        },
+        "loan_amount_inr": {
+          "data_type": "float64",
+          "null_count": 0,
+          "null_percentage": 0.0,
+          "unique_values_count": 1094,
+          "min": 252000.0,
+          "max": 24900000.0,
+          "mean": 3328011.2,
+          "std": 4598059.7177
+        },
+        "mortgage_date": {
+          "data_type": "str",
+          "null_count": 0,
+          "null_percentage": 0.0,
+          "unique_values_count": 904,
+          "top_frequencies": {
+            "2020-09-16": 5,
+            "2023-11-13": 5,
+            "2022-10-10": 4,
+            "2019-08-28": 4,
+            "2022-02-21": 4
+          }
+        },
+        "loan_status": {
+          "data_type": "str",
+          "null_count": 0,
+          "null_percentage": 0.0,
+          "unique_values_count": 2,
+          "top_frequencies": {
+            "Active / Servicing": 856,
+            "Closed / Discharged": 394
+          }
+        },
+        "release_date": {
+          "data_type": "str",
+          "null_count": 856,
+          "null_percentage": 68.48,
+          "unique_values_count": 345,
+          "top_frequencies": {
+            "nan": 856,
+            "2023-04-10": 3,
+            "2023-05-27": 3,
+            "2024-12-03": 3,
+            "2024-12-06": 3
+          }
+        },
+        "encumbrance_status": {
+          "data_type": "str",
+          "null_count": 0,
+          "null_percentage": 0.0,
+          "unique_values_count": 2,
+          "top_frequencies": {
+            "Active Encumbrance": 856,
+            "Released": 394
+          }
+        },
+        "charge_type": {
+          "data_type": "str",
+          "null_count": 0,
+          "null_percentage": 0.0,
+          "unique_values_count": 1,
+          "top_frequencies": {
+            "First Registered Equitable Mortgage": 1250
+          }
+        },
+        "data_status": {
+          "data_type": "str",
+          "null_count": 0,
+          "null_percentage": 0.0,
+          "unique_values_count": 1,
+          "top_frequencies": {
+            "SYNTHETIC": 1250
+          }
+        },
+        "provenance": {
+          "data_type": "str",
+          "null_count": 0,
+          "null_percentage": 0.0,
+          "unique_values_count": 1,
+          "top_frequencies": {
+            "Synthetic banking encumbrance register": 1250
+          }
+        }
+      }
+    },
+    "building_permits": {
+      "dataset_name": "building_permits",
+      "input_path": "D:\\Study And Work\\College\\Seventh Semester\\Capstone\\MyRole\\MODULE_1_FREEZE\\02_Synthetic_Departmental_Records\\Building_Permits\\building_permits.csv",
+      "file_format": "csv",
+      "category": "tabular",
+      "file_size_bytes": 257259,
+      "file_size_kb": 251.23,
+      "record_count": 950,
+      "column_count": 13,
+      "primary_id_column": "permit_id",
+      "unique_id_count": 950,
+      "id_duplicate_count": 0,
+      "exact_duplicate_rows": 0,
+      "total_null_cells": 95,
+      "overall_null_percentage": 0.769,
+      "geospatial_profile": null,
+      "columns": {
+        "permit_id": {
+          "data_type": "str",
+          "null_count": 0,
+          "null_percentage": 0.0,
+          "unique_values_count": 950,
+          "top_frequencies": {
+            "BP_PB_000001": 1,
+            "BP_PB_000002": 1,
+            "BP_PB_000003": 1,
+            "BP_MH_000004": 1,
+            "BP_GJ_000005": 1
+          }
+        },
+        "parcel_id": {
+          "data_type": "str",
+          "null_count": 0,
+          "null_percentage": 0.0,
+          "unique_values_count": 950,
+          "top_frequencies": {
+            "PRCL_03_04_003_0018": 1,
+            "PRCL_03_04_005_0030": 1,
+            "PRCL_03_03_001_0017": 1,
+            "PRCL_27_01_003_0023": 1,
+            "PRCL_24_05_001_0007": 1
+          }
+        },
+        "simulated_ulpin": {
+          "data_type": "str",
+          "null_count": 0,
+          "null_percentage": 0.0,
+          "unique_values_count": 950,
+          "top_frequencies": {
+            "0304003UKIOW7B": 1,
+            "0304005KLDWXEX": 1,
+            "0303001JWGIV9M": 1,
+            "2701003IWHXDNK": 1,
+            "24050012ZW2JNV": 1
+          }
+        },
+        "application_number": {
+          "data_type": "str",
+          "null_count": 0,
+          "null_percentage": 0.0,
+          "unique_values_count": 946,
+          "top_frequencies": {
+            "BP-APP-GJ-2021-2792": 2,
+            "BP-APP-GJ-2023-5381": 2,
+            "BP-APP-GJ-2022-9815": 2,
+            "BP-APP-GJ-2021-5763": 2,
+            "BP-APP-PB-2021-1410": 1
+          }
+        },
+        "permit_type": {
+          "data_type": "str",
+          "null_count": 0,
+          "null_percentage": 0.0,
+          "unique_values_count": 7,
+          "top_frequencies": {
+            "Farmhouse & Allied Agricultural Storage Shed": 378,
+            "Residential Apartment Building (G+4)": 113,
+            "Row Housing Scheme": 112,
+            "Individual Residential Villa (G+1)": 111,
+            "Commercial Complex & Office Units": 99
+          }
+        },
+        "proposed_construction_area_sq_m": {
+          "data_type": "float64",
+          "null_count": 0,
+          "null_percentage": 0.0,
+          "unique_values_count": 390,
+          "min": 120.35,
+          "max": 5000.0,
+          "mean": 1100.0956,
+          "std": 1294.0502
+        },
+        "building_height_m": {
+          "data_type": "float64",
+          "null_count": 0,
+          "null_percentage": 0.0,
+          "unique_values_count": 644,
+          "min": 4.51,
+          "max": 23.83,
+          "mean": 9.7612,
+          "std": 4.2272
+        },
+        "application_date": {
+          "data_type": "str",
+          "null_count": 0,
+          "null_percentage": 0.0,
+          "unique_values_count": 636,
+          "top_frequencies": {
+            "2023-01-28": 5,
+            "2024-08-19": 5,
+            "2021-09-02": 5,
+            "2021-03-02": 5,
+            "2022-05-14": 5
+          }
+        },
+        "approval_date": {
+          "data_type": "str",
+          "null_count": 95,
+          "null_percentage": 10.0,
+          "unique_values_count": 621,
+          "top_frequencies": {
+            "nan": 95,
+            "2023-05-25": 4,
+            "2021-07-06": 4,
+            "2024-09-21": 4,
+            "2023-06-03": 4
+          }
+        },
+        "approval_status": {
+          "data_type": "str",
+          "null_count": 0,
+          "null_percentage": 0.0,
+          "unique_values_count": 3,
+          "top_frequencies": {
+            "Approved": 855,
+            "Under_Review": 63,
+            "Rejected": 32
+          }
+        },
+        "authority_name": {
+          "data_type": "str",
+          "null_count": 0,
+          "null_percentage": 0.0,
+          "unique_values_count": 15,
+          "top_frequencies": {
+            "Pune Metropolitan Region Development Authority (PMRDA)": 83,
+            "Chhatrapati Sambhajinagar Urban Development Authority": 80,
+            "Bathinda Development Authority (BDA)": 78,
+            "Vadodara Urban Development Authority (VUDA)": 77,
+            "Rajkot Urban Development Authority (RUDA)": 68
+          }
+        },
+        "data_status": {
+          "data_type": "str",
+          "null_count": 0,
+          "null_percentage": 0.0,
+          "unique_values_count": 1,
+          "top_frequencies": {
+            "SYNTHETIC": 950
+          }
+        },
+        "provenance": {
+          "data_type": "str",
+          "null_count": 0,
+          "null_percentage": 0.0,
+          "unique_values_count": 1,
+          "top_frequencies": {
+            "Synthetic municipal / urban development authority building sanction": 950
+          }
+        }
+      }
+    },
+    "audit_history": {
+      "dataset_name": "audit_history",
+      "input_path": "D:\\Study And Work\\College\\Seventh Semester\\Capstone\\MyRole\\MODULE_1_FREEZE\\02_Synthetic_Departmental_Records\\Audit_History\\audit_history.csv",
+      "file_format": "csv",
+      "category": "tabular",
+      "file_size_bytes": 1159420,
+      "file_size_kb": 1132.25,
+      "record_count": 3500,
+      "column_count": 12,
+      "primary_id_column": "audit_id",
+      "unique_id_count": 3500,
+      "id_duplicate_count": 0,
+      "exact_duplicate_rows": 0,
+      "total_null_cells": 0,
+      "overall_null_percentage": 0.0,
+      "geospatial_profile": null,
+      "columns": {
+        "audit_id": {
+          "data_type": "str",
+          "null_count": 0,
+          "null_percentage": 0.0,
+          "unique_values_count": 3500,
+          "top_frequencies": {
+            "AUD_MH_0000001": 1,
+            "AUD_PB_0000002": 1,
+            "AUD_GJ_0000003": 1,
+            "AUD_PB_0000004": 1,
+            "AUD_PB_0000005": 1
+          }
+        },
+        "parcel_id": {
+          "data_type": "str",
+          "null_count": 0,
+          "null_percentage": 0.0,
+          "unique_values_count": 3500,
+          "top_frequencies": {
+            "PRCL_27_05_001_0038": 1,
+            "PRCL_03_03_004_0041": 1,
+            "PRCL_24_01_003_0008": 1,
+            "PRCL_03_03_001_0063": 1,
+            "PRCL_03_04_002_0033": 1
+          }
+        },
+        "simulated_ulpin": {
+          "data_type": "str",
+          "null_count": 0,
+          "null_percentage": 0.0,
+          "unique_values_count": 3500,
+          "top_frequencies": {
+            "2705001MPRQKBK": 1,
+            "0303004Y4TK4SG": 1,
+            "2401003SPM9RL4": 1,
+            "0303001UCV7HBA": 1,
+            "0304002FJR3OZL": 1
+          }
+        },
+        "operation_type": {
+          "data_type": "str",
+          "null_count": 0,
+          "null_percentage": 0.0,
+          "unique_values_count": 6,
+          "top_frequencies": {
+            "MUTATION_RECORDED": 608,
+            "RESTRICTION_NOTIFIED": 606,
+            "INSERT": 586,
+            "TAX_ASSESSED": 573,
+            "UPDATE": 573
+          }
+        },
+        "table_name": {
+          "data_type": "str",
+          "null_count": 0,
+          "null_percentage": 0.0,
+          "unique_values_count": 5,
+          "top_frequencies": {
+            "parcels": 1159,
+            "ownership_records": 608,
+            "land_restrictions": 606,
+            "property_tax": 573,
+            "mortgages_encumbrances": 554
+          }
+        },
+        "old_value": {
+          "data_type": "str",
+          "null_count": 0,
+          "null_percentage": 0.0,
+          "unique_values_count": 6,
+          "top_frequencies": {
+            "{'owner': 'Previous Titleholder', 'share': 100.0}": 608,
+            "{'legal_status': 'Clear'}": 606,
+            "N/A (Initial Record Creation)": 586,
+            "{'financial_year': '2022-2023'}": 573,
+            "{'land_type': 'Agricultural', 'land_use': 'Agricultural'}": 573
+          }
+        },
+        "new_value": {
+          "data_type": "str",
+          "null_count": 0,
+          "null_percentage": 0.0,
+          "unique_values_count": 6,
+          "top_frequencies": {
+            "{'owner': 'Registered Transferee', 'share': 100.0}": 608,
+            "{'restriction': 'Interim Injunction Order', 'status': 'Active'}": 606,
+            "{'status': 'Active', 'cadastre_ingestion': 'Phase-I'}": 586,
+            "{'financial_year': '2023-2024', 'revision': 'Annual Revision'}": 573,
+            "{'land_type': 'Non-Agricultural', 'land_use': 'Residential'}": 573
+          }
+        },
+        "modified_by": {
+          "data_type": "str",
+          "null_count": 0,
+          "null_percentage": 0.0,
+          "unique_values_count": 12,
+          "top_frequencies": {
+            "cir_inspector_surat": 319,
+            "sys_dlr_mahabhulekh": 312,
+            "patwari_patiala_east": 304,
+            "patwari_ldh_circle02": 299,
+            "talathi_pune_rev04": 298
+          }
+        },
+        "timestamp": {
+          "data_type": "str",
+          "null_count": 0,
+          "null_percentage": 0.0,
+          "unique_values_count": 3500,
+          "top_frequencies": {
+            "2021-01-14T13:15:14Z": 1,
+            "2021-12-14T17:05:37Z": 1,
+            "2021-02-18T12:14:32Z": 1,
+            "2022-11-30T17:26:14Z": 1,
+            "2023-01-05T11:44:27Z": 1
+          }
+        },
+        "change_reason": {
+          "data_type": "str",
+          "null_count": 0,
+          "null_percentage": 0.0,
+          "unique_values_count": 6,
+          "top_frequencies": {
+            "Mutation registered following certified Sale Deed registration": 608,
+            "Civil Court stay order communication entered into land registry": 606,
+            "Initial digital cadastral boundary capture via DGPS resurvey": 586,
+            "Annual statutory property tax reassessment and rate schedule update": 573,
+            "Non-Agricultural (NA) conversion order passed by District Collector": 573
+          }
+        },
+        "data_status": {
+          "data_type": "str",
+          "null_count": 0,
+          "null_percentage": 0.0,
+          "unique_values_count": 1,
+          "top_frequencies": {
+            "SYNTHETIC": 3500
+          }
+        },
+        "provenance": {
+          "data_type": "str",
+          "null_count": 0,
+          "null_percentage": 0.0,
+          "unique_values_count": 1,
+          "top_frequencies": {
+            "Synthetic immutable audit trail event": 3500
+          }
+        }
+      }
+    }
+  }
+}

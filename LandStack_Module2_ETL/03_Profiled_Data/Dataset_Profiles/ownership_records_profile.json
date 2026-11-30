@@ -1,0 +1,188 @@
+{
+  "dataset_name": "ownership_records",
+  "input_path": "D:\\Study And Work\\College\\Seventh Semester\\Capstone\\MyRole\\MODULE_1_FREEZE\\02_Synthetic_Departmental_Records\\Ownership\\ownership_records.csv",
+  "file_format": "csv",
+  "category": "tabular",
+  "file_size_bytes": 1702039,
+  "file_size_kb": 1662.15,
+  "record_count": 6748,
+  "column_count": 14,
+  "primary_id_column": "owner_id",
+  "unique_id_count": 6748,
+  "id_duplicate_count": 0,
+  "exact_duplicate_rows": 0,
+  "total_null_cells": 0,
+  "overall_null_percentage": 0.0,
+  "geospatial_profile": null,
+  "columns": {
+    "owner_id": {
+      "data_type": "str",
+      "null_count": 0,
+      "null_percentage": 0.0,
+      "unique_values_count": 6748,
+      "top_frequencies": {
+        "OWN_MH_000001": 1,
+        "OWN_MH_000002": 1,
+        "OWN_MH_000003": 1,
+        "OWN_MH_000004": 1,
+        "OWN_MH_000005": 1
+      }
+    },
+    "parcel_id": {
+      "data_type": "str",
+      "null_count": 0,
+      "null_percentage": 0.0,
+      "unique_values_count": 5250,
+      "top_frequencies": {
+        "PRCL_27_01_001_0007": 3,
+        "PRCL_27_01_001_0014": 3,
+        "PRCL_27_01_001_0018": 3,
+        "PRCL_27_01_001_0028": 3,
+        "PRCL_27_01_001_0043": 3
+      }
+    },
+    "simulated_ulpin": {
+      "data_type": "str",
+      "null_count": 0,
+      "null_percentage": 0.0,
+      "unique_values_count": 5250,
+      "top_frequencies": {
+        "2701001AF3T302": 3,
+        "2701001W07AFAD": 3,
+        "2701001WTFBIWM": 3,
+        "2701001DY1PP1Q": 3,
+        "270100165QEWM2": 3
+      }
+    },
+    "owner_name": {
+      "data_type": "str",
+      "null_count": 0,
+      "null_percentage": 0.0,
+      "unique_values_count": 655,
+      "top_frequencies": {
+        "Revenue & Forest Department, Government of Maharashtra": 93,
+        "Department of Agriculture & Farmers Welfare, Punjab": 90,
+        "Gujarat Industrial Development Corporation (GIDC)": 86,
+        "Sardar Vallabhbhai Rural Welfare Foundation": 44,
+        "Sardar Agro Processing LLP": 38
+      }
+    },
+    "ownership_type": {
+      "data_type": "str",
+      "null_count": 0,
+      "null_percentage": 0.0,
+      "unique_values_count": 5,
+      "top_frequencies": {
+        "Individual": 3389,
+        "Joint": 2799,
+        "Government": 269,
+        "Company": 151,
+        "Trust": 140
+      }
+    },
+    "ownership_percentage": {
+      "data_type": "float64",
+      "null_count": 0,
+      "null_percentage": 0.0,
+      "unique_values_count": 6,
+      "min": 33.33,
+      "max": 100.0,
+      "mean": 77.8008,
+      "std": 26.9183
+    },
+    "fictional_address": {
+      "data_type": "str",
+      "null_count": 0,
+      "null_percentage": 0.0,
+      "unique_values_count": 5806,
+      "top_frequencies": {
+        "Administrative Complex, Vadodara Collectorate, Gujarat": 24,
+        "Administrative Complex, Jalandhar Collectorate, Punjab": 23,
+        "Administrative Complex, Nashik Collectorate, Maharashtra": 22,
+        "Administrative Complex, Gandhinagar Collectorate, Gujarat": 22,
+        "Administrative Complex, Chhatrapati Sambhajinagar Collectorate, Maharashtra": 20
+      }
+    },
+    "state_id": {
+      "data_type": "str",
+      "null_count": 0,
+      "null_percentage": 0.0,
+      "unique_values_count": 3,
+      "top_frequencies": {
+        "MH": 2261,
+        "GJ": 2251,
+        "PB": 2236
+      }
+    },
+    "district_id": {
+      "data_type": "str",
+      "null_count": 0,
+      "null_percentage": 0.0,
+      "unique_values_count": 15,
+      "top_frequencies": {
+        "MH_PUN": 466,
+        "MH_KOL": 466,
+        "GJ_RJT": 462,
+        "PB_BTI": 458,
+        "GJ_SRT": 456
+      }
+    },
+    "village_id": {
+      "data_type": "str",
+      "null_count": 0,
+      "null_percentage": 0.0,
+      "unique_values_count": 75,
+      "top_frequencies": {
+        "VIL_GJ_AMD_005": 101,
+        "VIL_GJ_SRT_002": 98,
+        "VIL_PB_BTI_005": 97,
+        "VIL_MH_PUN_001": 96,
+        "VIL_MH_PUN_002": 96
+      }
+    },
+    "acquisition_date": {
+      "data_type": "str",
+      "null_count": 0,
+      "null_percentage": 0.0,
+      "unique_values_count": 3329,
+      "top_frequencies": {
+        "1975-04-01": 269,
+        "1998-08-15": 140,
+        "2017-05-13": 10,
+        "2020-01-21": 10,
+        "2016-02-10": 9
+      }
+    },
+    "ownership_status": {
+      "data_type": "str",
+      "null_count": 0,
+      "null_percentage": 0.0,
+      "unique_values_count": 1,
+      "top_frequencies": {
+        "Active": 6748
+      }
+    },
+    "data_status": {
+      "data_type": "str",
+      "null_count": 0,
+      "null_percentage": 0.0,
+      "unique_values_count": 1,
+      "top_frequencies": {
+        "SYNTHETIC": 6748
+      }
+    },
+    "provenance": {
+      "data_type": "str",
+      "null_count": 0,
+      "null_percentage": 0.0,
+      "unique_values_count": 5,
+      "top_frequencies": {
+        "Synthetic individual private land title record": 3389,
+        "Synthetic joint co-ownership fractional title": 2799,
+        "Synthetic government parcel title record": 269,
+        "Synthetic corporate ownership record": 151,
+        "Synthetic charitable trust ownership record": 140
+      }
+    }
+  }
+}

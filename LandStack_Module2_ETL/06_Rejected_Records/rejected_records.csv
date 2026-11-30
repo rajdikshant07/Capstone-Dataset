@@ -1,0 +1,2 @@
+dataset_name,record_id,error_category,error_description,validation_rule,processing_stage,timestamp,resolution_status,suggested_correction
+villages,VIL_GJ_RJT_004,HIERARCHY_CONTAINMENT_BREACH,Village Dhoraji not contained in District GJ_RJT,ADMINISTRATIVE_CONTAINMENT,09_validate_topology,2026-11-03T01:00:29.637370,FLAGGED_FOR_BOUNDARY_RECONCILIATION,Re-align outer boundary vertices of Rajkot district or Dhoraji village

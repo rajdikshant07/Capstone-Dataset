@@ -1,0 +1,155 @@
+{
+  "stage": "10_validate_referential_integrity",
+  "execution_timestamp": "2026-11-03T01:00:21.698125",
+  "elapsed_seconds": 1.01,
+  "total_foreign_key_relationships_tested": 14,
+  "total_child_records_audited": 52238,
+  "total_orphans_found": 0,
+  "overall_referential_integrity_pct": 100.0,
+  "foreign_key_checks": [
+    {
+      "parent_table": "states",
+      "child_table": "districts",
+      "foreign_key": "state_id",
+      "child_records": 15,
+      "orphaned_records": 0,
+      "integrity_percentage": 100.0,
+      "status": "PASSED"
+    },
+    {
+      "parent_table": "districts",
+      "child_table": "villages",
+      "foreign_key": "district_id",
+      "child_records": 75,
+      "orphaned_records": 0,
+      "integrity_percentage": 100.0,
+      "status": "PASSED"
+    },
+    {
+      "parent_table": "villages",
+      "child_table": "parcels",
+      "foreign_key": "village_id",
+      "child_records": 5250,
+      "orphaned_records": 0,
+      "integrity_percentage": 100.0,
+      "status": "PASSED"
+    },
+    {
+      "parent_table": "parcels",
+      "child_table": "ulpin_records",
+      "foreign_key": "simulated_ulpin <-> ulpin",
+      "child_records": 5250,
+      "orphaned_records": 0,
+      "integrity_percentage": 100.0,
+      "status": "PASSED"
+    },
+    {
+      "parent_table": "parcels",
+      "child_table": "survey_numbers",
+      "foreign_key": "parcel_id",
+      "child_records": 5250,
+      "orphaned_records": 0,
+      "integrity_percentage": 100.0,
+      "status": "PASSED"
+    },
+    {
+      "parent_table": "parcels",
+      "child_table": "land_use",
+      "foreign_key": "parcel_id",
+      "child_records": 5250,
+      "orphaned_records": 0,
+      "integrity_percentage": 100.0,
+      "status": "PASSED"
+    },
+    {
+      "parent_table": "parcels",
+      "child_table": "ownership_records",
+      "foreign_key": "parcel_id",
+      "child_records": 6748,
+      "orphaned_records": 0,
+      "integrity_percentage": 100.0,
+      "status": "PASSED"
+    },
+    {
+      "parent_table": "parcels",
+      "child_table": "ror_records",
+      "foreign_key": "parcel_id",
+      "child_records": 5250,
+      "orphaned_records": 0,
+      "integrity_percentage": 100.0,
+      "status": "PASSED"
+    },
+    {
+      "parent_table": "parcels",
+      "child_table": "property_registration",
+      "foreign_key": "parcel_id",
+      "child_records": 2500,
+      "orphaned_records": 0,
+      "integrity_percentage": 100.0,
+      "status": "PASSED"
+    },
+    {
+      "parent_table": "parcels",
+      "child_table": "property_tax",
+      "foreign_key": "parcel_id",
+      "child_records": 10500,
+      "orphaned_records": 0,
+      "integrity_percentage": 100.0,
+      "status": "PASSED"
+    },
+    {
+      "parent_table": "parcels",
+      "child_table": "mortgages_encumbrances",
+      "foreign_key": "parcel_id",
+      "child_records": 1250,
+      "orphaned_records": 0,
+      "integrity_percentage": 100.0,
+      "status": "PASSED"
+    },
+    {
+      "parent_table": "parcels",
+      "child_table": "building_permits",
+      "foreign_key": "parcel_id",
+      "child_records": 950,
+      "orphaned_records": 0,
+      "integrity_percentage": 100.0,
+      "status": "PASSED"
+    },
+    {
+      "parent_table": "parcels",
+      "child_table": "land_restrictions",
+      "foreign_key": "parcel_id",
+      "child_records": 450,
+      "orphaned_records": 0,
+      "integrity_percentage": 100.0,
+      "status": "PASSED"
+    },
+    {
+      "parent_table": "parcels",
+      "child_table": "audit_history",
+      "foreign_key": "parcel_id",
+      "child_records": 3500,
+      "orphaned_records": 0,
+      "integrity_percentage": 100.0,
+      "status": "PASSED"
+    }
+  ],
+  "business_rules": {
+    "joint_ownership_sums_100pct": {
+      "total_parcels": 5250,
+      "passed": 5250,
+      "compliance_pct": 100.0
+    },
+    "mortgage_release_date_after_start": {
+      "total_closed_mortgages": 394,
+      "passed": 394,
+      "compliance_pct": 100.0
+    },
+    "non_negative_tax_amounts": {
+      "total_tax_records": 10500,
+      "passed": 10500,
+      "compliance_pct": 100.0
+    }
+  },
+  "overall_status": "PASSED"
+}

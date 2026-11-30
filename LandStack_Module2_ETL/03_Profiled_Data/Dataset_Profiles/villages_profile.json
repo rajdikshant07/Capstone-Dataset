@@ -1,0 +1,198 @@
+{
+  "dataset_name": "villages",
+  "input_path": "D:\\Study And Work\\College\\Seventh Semester\\Capstone\\MyRole\\MODULE_1_FREEZE\\01_Data_Acquisition\\Administrative_Geography\\villages.geojson",
+  "file_format": "geojson",
+  "category": "geospatial",
+  "file_size_bytes": 92026,
+  "file_size_kb": 89.87,
+  "record_count": 75,
+  "column_count": 16,
+  "primary_id_column": "village_id",
+  "unique_id_count": 75,
+  "id_duplicate_count": 0,
+  "exact_duplicate_rows": 0,
+  "total_null_cells": 0,
+  "overall_null_percentage": 0.0,
+  "geospatial_profile": {
+    "crs": "EPSG:4326",
+    "geometry_types": [
+      "Polygon"
+    ],
+    "valid_geometries_count": 75,
+    "invalid_geometries_count": 0,
+    "total_bounds": {
+      "min_lon": 70.6042,
+      "min_lat": 16.549,
+      "max_lon": 79.1962,
+      "max_lat": 31.8
+    }
+  },
+  "columns": {
+    "village_id": {
+      "data_type": "str",
+      "null_count": 0,
+      "null_percentage": 0.0,
+      "unique_values_count": 75,
+      "top_frequencies": {
+        "VIL_MH_PUN_001": 1,
+        "VIL_MH_PUN_002": 1,
+        "VIL_MH_PUN_003": 1,
+        "VIL_MH_PUN_004": 1,
+        "VIL_MH_PUN_005": 1
+      }
+    },
+    "village_code": {
+      "data_type": "str",
+      "null_count": 0,
+      "null_percentage": 0.0,
+      "unique_values_count": 5,
+      "top_frequencies": {
+        "001": 15,
+        "002": 15,
+        "003": 15,
+        "004": 15,
+        "005": 15
+      }
+    },
+    "village_name": {
+      "data_type": "str",
+      "null_count": 0,
+      "null_percentage": 0.0,
+      "unique_values_count": 75,
+      "top_frequencies": {
+        "Wagholi": 1,
+        "Manchar": 1,
+        "Hinjawadi": 1,
+        "Shirur": 1,
+        "Baramati": 1
+      }
+    },
+    "district_id": {
+      "data_type": "str",
+      "null_count": 0,
+      "null_percentage": 0.0,
+      "unique_values_count": 15,
+      "top_frequencies": {
+        "MH_PUN": 5,
+        "MH_NAG": 5,
+        "MH_NSK": 5,
+        "MH_CSN": 5,
+        "MH_KOL": 5
+      }
+    },
+    "district_name": {
+      "data_type": "str",
+      "null_count": 0,
+      "null_percentage": 0.0,
+      "unique_values_count": 15,
+      "top_frequencies": {
+        "Pune": 5,
+        "Nagpur": 5,
+        "Nashik": 5,
+        "Chhatrapati Sambhajinagar": 5,
+        "Kolhapur": 5
+      }
+    },
+    "state_id": {
+      "data_type": "str",
+      "null_count": 0,
+      "null_percentage": 0.0,
+      "unique_values_count": 3,
+      "top_frequencies": {
+        "MH": 25,
+        "PB": 25,
+        "GJ": 25
+      }
+    },
+    "state_name": {
+      "data_type": "str",
+      "null_count": 0,
+      "null_percentage": 0.0,
+      "unique_values_count": 3,
+      "top_frequencies": {
+        "Maharashtra": 25,
+        "Punjab": 25,
+        "Gujarat": 25
+      }
+    },
+    "village_type": {
+      "data_type": "str",
+      "null_count": 0,
+      "null_percentage": 0.0,
+      "unique_values_count": 3,
+      "top_frequencies": {
+        "Rural": 39,
+        "Peri-Urban": 30,
+        "Urban": 6
+      }
+    },
+    "population_category": {
+      "data_type": "str",
+      "null_count": 0,
+      "null_percentage": 0.0,
+      "unique_values_count": 3,
+      "top_frequencies": {
+        "Medium": 34,
+        "High": 21,
+        "Small": 20
+      }
+    },
+    "target_parcel_count": {
+      "data_type": "int32",
+      "null_count": 0,
+      "null_percentage": 0.0,
+      "unique_values_count": 1,
+      "min": 70.0,
+      "max": 70.0,
+      "mean": 70.0,
+      "std": 0.0
+    },
+    "centroid_latitude": {
+      "data_type": "float64",
+      "null_count": 0,
+      "null_percentage": 0.0,
+      "unique_values_count": 75,
+      "min": 16.565,
+      "max": 31.784,
+      "mean": 24.1686,
+      "std": 5.0293
+    },
+    "centroid_longitude": {
+      "data_type": "float64",
+      "null_count": 0,
+      "null_percentage": 0.0,
+      "unique_values_count": 75,
+      "min": 70.6222,
+      "max": 79.1782,
+      "mean": 74.4135,
+      "std": 1.9268
+    },
+    "boundary_type": {
+      "data_type": "str",
+      "null_count": 0,
+      "null_percentage": 0.0,
+      "unique_values_count": 1,
+      "top_frequencies": {
+        "SYNTHETIC_CADASTRAL_ZONE": 75
+      }
+    },
+    "data_status": {
+      "data_type": "str",
+      "null_count": 0,
+      "null_percentage": 0.0,
+      "unique_values_count": 1,
+      "top_frequencies": {
+        "SYNTHETIC": 75
+      }
+    },
+    "provenance": {
+      "data_type": "str",
+      "null_count": 0,
+      "null_percentage": 0.0,
+      "unique_values_count": 1,
+      "top_frequencies": {
+        "Generated synthetic village zone for Land Stack demonstration": 75
+      }
+    }
+  }
+}

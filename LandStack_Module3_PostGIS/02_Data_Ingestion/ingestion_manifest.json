@@ -1,0 +1,139 @@
+{
+  "database_name": "landstack_db",
+  "schema": "landstack",
+  "generated_timestamp": "2026-11-30T22:28:56.889648",
+  "total_tables": 18,
+  "total_records": 53621,
+  "dump_file": "D:\\Study And Work\\College\\Seventh Semester\\Capstone\\MyRole\\LandStack_Module3_PostGIS\\02_Data_Ingestion\\postgis_data_dump.sql",
+  "dump_file_size_bytes": 20200525,
+  "dump_file_size_mb": 19.26,
+  "execution_time_seconds": 45.98,
+  "tables": [
+    {
+      "table_name": "states",
+      "record_count": 3,
+      "is_geospatial": true,
+      "geometry_type": "Polygon",
+      "generation_time_seconds": 0.76
+    },
+    {
+      "table_name": "districts",
+      "record_count": 15,
+      "is_geospatial": true,
+      "geometry_type": "Polygon",
+      "generation_time_seconds": 0.02
+    },
+    {
+      "table_name": "villages",
+      "record_count": 75,
+      "is_geospatial": true,
+      "geometry_type": "Polygon",
+      "generation_time_seconds": 0.05
+    },
+    {
+      "table_name": "parcels",
+      "record_count": 5250,
+      "is_geospatial": true,
+      "geometry_type": "Polygon",
+      "generation_time_seconds": 3.56
+    },
+    {
+      "table_name": "ulpin_records",
+      "record_count": 5250,
+      "is_geospatial": false,
+      "geometry_type": null,
+      "generation_time_seconds": 1.78
+    },
+    {
+      "table_name": "survey_numbers",
+      "record_count": 5250,
+      "is_geospatial": false,
+      "geometry_type": null,
+      "generation_time_seconds": 1.53
+    },
+    {
+      "table_name": "land_use",
+      "record_count": 5250,
+      "is_geospatial": true,
+      "geometry_type": "Polygon",
+      "generation_time_seconds": 7.49
+    },
+    {
+      "table_name": "roads",
+      "record_count": 375,
+      "is_geospatial": true,
+      "geometry_type": "LineString",
+      "generation_time_seconds": 0.53
+    },
+    {
+      "table_name": "water_bodies",
+      "record_count": 105,
+      "is_geospatial": true,
+      "geometry_type": "Geometry",
+      "generation_time_seconds": 0.17
+    },
+    {
+      "table_name": "utilities",
+      "record_count": 900,
+      "is_geospatial": true,
+      "geometry_type": "Geometry",
+      "generation_time_seconds": 1.06
+    },
+    {
+      "table_name": "land_restrictions",
+      "record_count": 450,
+      "is_geospatial": true,
+      "geometry_type": "Polygon",
+      "generation_time_seconds": 0.63
+    },
+    {
+      "table_name": "ownership_records",
+      "record_count": 6748,
+      "is_geospatial": false,
+      "geometry_type": null,
+      "generation_time_seconds": 6.61
+    },
+    {
+      "table_name": "ror_records",
+      "record_count": 5250,
+      "is_geospatial": false,
+      "geometry_type": null,
+      "generation_time_seconds": 5.61
+    },
+    {
+      "table_name": "property_registration",
+      "record_count": 2500,
+      "is_geospatial": false,
+      "geometry_type": null,
+      "generation_time_seconds": 2.5
+    },
+    {
+      "table_name": "property_tax",
+      "record_count": 10500,
+      "is_geospatial": false,
+      "geometry_type": null,
+      "generation_time_seconds": 9.06
+    },
+    {
+      "table_name": "mortgages_encumbrances",
+      "record_count": 1250,
+      "is_geospatial": false,
+      "geometry_type": null,
+      "generation_time_seconds": 1.02
+    },
+    {
+      "table_name": "building_permits",
+      "record_count": 950,
+      "is_geospatial": false,
+      "geometry_type": null,
+      "generation_time_seconds": 0.86
+    },
+    {
+      "table_name": "audit_history",
+      "record_count": 3500,
+      "is_geospatial": false,
+      "geometry_type": null,
+      "generation_time_seconds": 2.72
+    }
+  ]
+}

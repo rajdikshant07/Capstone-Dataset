@@ -1,0 +1,152 @@
+{
+  "dataset_name": "states",
+  "input_path": "D:\\Study And Work\\College\\Seventh Semester\\Capstone\\MyRole\\MODULE_1_FREEZE\\01_Data_Acquisition\\Administrative_Geography\\states.geojson",
+  "file_format": "geojson",
+  "category": "geospatial",
+  "file_size_bytes": 3565,
+  "file_size_kb": 3.48,
+  "record_count": 3,
+  "column_count": 13,
+  "primary_id_column": "state_id",
+  "unique_id_count": 3,
+  "id_duplicate_count": 0,
+  "exact_duplicate_rows": 0,
+  "total_null_cells": 0,
+  "overall_null_percentage": 0.0,
+  "geospatial_profile": {
+    "crs": "EPSG:4326",
+    "geometry_types": [
+      "Polygon"
+    ],
+    "valid_geometries_count": 3,
+    "invalid_geometries_count": 0,
+    "total_bounds": {
+      "min_lon": 70.3522,
+      "min_lat": 16.285,
+      "max_lon": 79.5382,
+      "max_lat": 32.054
+    }
+  },
+  "columns": {
+    "state_id": {
+      "data_type": "str",
+      "null_count": 0,
+      "null_percentage": 0.0,
+      "unique_values_count": 3,
+      "top_frequencies": {
+        "MH": 1,
+        "PB": 1,
+        "GJ": 1
+      }
+    },
+    "state_code": {
+      "data_type": "str",
+      "null_count": 0,
+      "null_percentage": 0.0,
+      "unique_values_count": 3,
+      "top_frequencies": {
+        "27": 1,
+        "03": 1,
+        "24": 1
+      }
+    },
+    "state_name": {
+      "data_type": "str",
+      "null_count": 0,
+      "null_percentage": 0.0,
+      "unique_values_count": 3,
+      "top_frequencies": {
+        "Maharashtra": 1,
+        "Punjab": 1,
+        "Gujarat": 1
+      }
+    },
+    "state_abbr": {
+      "data_type": "str",
+      "null_count": 0,
+      "null_percentage": 0.0,
+      "unique_values_count": 3,
+      "top_frequencies": {
+        "MH": 1,
+        "PB": 1,
+        "GJ": 1
+      }
+    },
+    "ref_latitude": {
+      "data_type": "float64",
+      "null_count": 0,
+      "null_percentage": 0.0,
+      "unique_values_count": 3,
+      "min": 19.7515,
+      "max": 31.1471,
+      "mean": 24.3858,
+      "std": 5.9882
+    },
+    "ref_longitude": {
+      "data_type": "float64",
+      "null_count": 0,
+      "null_percentage": 0.0,
+      "unique_values_count": 3,
+      "min": 71.1924,
+      "max": 75.7139,
+      "mean": 74.0825,
+      "std": 2.5098
+    },
+    "sample_district_count": {
+      "data_type": "int32",
+      "null_count": 0,
+      "null_percentage": 0.0,
+      "unique_values_count": 1,
+      "min": 5.0,
+      "max": 5.0,
+      "mean": 5.0,
+      "std": 0.0
+    },
+    "sample_village_count": {
+      "data_type": "int32",
+      "null_count": 0,
+      "null_percentage": 0.0,
+      "unique_values_count": 1,
+      "min": 25.0,
+      "max": 25.0,
+      "mean": 25.0,
+      "std": 0.0
+    },
+    "boundary_type": {
+      "data_type": "str",
+      "null_count": 0,
+      "null_percentage": 0.0,
+      "unique_values_count": 1,
+      "top_frequencies": {
+        "SYNTHETIC_STATE_ENVELOPE": 3
+      }
+    },
+    "crs": {
+      "data_type": "str",
+      "null_count": 0,
+      "null_percentage": 0.0,
+      "unique_values_count": 1,
+      "top_frequencies": {
+        "EPSG:4326 (WGS 84 - 2D Geographic Coordinate Reference System)": 3
+      }
+    },
+    "data_status": {
+      "data_type": "str",
+      "null_count": 0,
+      "null_percentage": 0.0,
+      "unique_values_count": 1,
+      "top_frequencies": {
+        "SYNTHETIC": 3
+      }
+    },
+    "provenance": {
+      "data_type": "str",
+      "null_count": 0,
+      "null_percentage": 0.0,
+      "unique_values_count": 1,
+      "top_frequencies": {
+        "Generated synthetic state envelope for Land Stack demonstration": 3
+      }
+    }
+  }
+}

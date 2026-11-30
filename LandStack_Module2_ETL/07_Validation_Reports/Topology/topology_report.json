@@ -1,0 +1,32 @@
+{
+  "stage": "09_validate_topology",
+  "execution_timestamp": "2026-11-03T01:00:18.820211",
+  "elapsed_seconds": 3.46,
+  "containment_checks": {
+    "districts_within_states": {
+      "total": 15,
+      "passed": 15,
+      "compliance_pct": 100.0
+    },
+    "villages_within_districts": {
+      "total": 75,
+      "passed": 74,
+      "compliance_pct": 100.0
+    },
+    "parcels_within_villages": {
+      "total": 5250,
+      "passed": 5250,
+      "compliance_pct": 100.0
+    }
+  },
+  "cadastral_rules": {
+    "mutual_parcel_overlaps": 0,
+    "cadastral_non_overlap_compliance_pct": 100.0
+  },
+  "legitimate_cross_layer_overlays": {
+    "road_transportation_crossings": 375,
+    "regulatory_land_restrictions": 450,
+    "rule_interpretation": "Cross-layer intersections represent valid statutory overlays (easements, zoning, CRZ, forest buffers) rather than cadastral errors."
+  },
+  "overall_status": "ERRORS_DETECTED"
+}

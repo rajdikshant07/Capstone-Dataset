@@ -1,0 +1,181 @@
+{
+  "dataset_name": "ulpin_records",
+  "input_path": "D:\\Study And Work\\College\\Seventh Semester\\Capstone\\MyRole\\MODULE_1_FREEZE\\03_ULPIN_Simulation\\ulpin_records.csv",
+  "file_format": "csv",
+  "category": "tabular",
+  "file_size_bytes": 1416549,
+  "file_size_kb": 1383.35,
+  "record_count": 5250,
+  "column_count": 15,
+  "primary_id_column": "ulpin",
+  "unique_id_count": 5250,
+  "id_duplicate_count": 0,
+  "exact_duplicate_rows": 0,
+  "total_null_cells": 0,
+  "overall_null_percentage": 0.0,
+  "geospatial_profile": null,
+  "columns": {
+    "ulpin": {
+      "data_type": "str",
+      "null_count": 0,
+      "null_percentage": 0.0,
+      "unique_values_count": 5250,
+      "top_frequencies": {
+        "2701001V3EFULB": 1,
+        "2701001SAZFP1Z": 1,
+        "27010018WEN8HH": 1,
+        "2701001G5UO788": 1,
+        "270100184C5NWK": 1
+      }
+    },
+    "parcel_id": {
+      "data_type": "str",
+      "null_count": 0,
+      "null_percentage": 0.0,
+      "unique_values_count": 5250,
+      "top_frequencies": {
+        "PRCL_27_01_001_0001": 1,
+        "PRCL_27_01_001_0002": 1,
+        "PRCL_27_01_001_0003": 1,
+        "PRCL_27_01_001_0004": 1,
+        "PRCL_27_01_001_0005": 1
+      }
+    },
+    "state_id": {
+      "data_type": "str",
+      "null_count": 0,
+      "null_percentage": 0.0,
+      "unique_values_count": 3,
+      "top_frequencies": {
+        "MH": 1750,
+        "PB": 1750,
+        "GJ": 1750
+      }
+    },
+    "state_code": {
+      "data_type": "int64",
+      "null_count": 0,
+      "null_percentage": 0.0,
+      "unique_values_count": 3,
+      "min": 3.0,
+      "max": 27.0,
+      "mean": 18.0,
+      "std": 10.6781
+    },
+    "district_id": {
+      "data_type": "str",
+      "null_count": 0,
+      "null_percentage": 0.0,
+      "unique_values_count": 15,
+      "top_frequencies": {
+        "MH_PUN": 350,
+        "MH_NAG": 350,
+        "MH_NSK": 350,
+        "MH_CSN": 350,
+        "MH_KOL": 350
+      }
+    },
+    "district_code": {
+      "data_type": "int64",
+      "null_count": 0,
+      "null_percentage": 0.0,
+      "unique_values_count": 5,
+      "min": 1.0,
+      "max": 5.0,
+      "mean": 3.0,
+      "std": 1.4143
+    },
+    "village_id": {
+      "data_type": "str",
+      "null_count": 0,
+      "null_percentage": 0.0,
+      "unique_values_count": 75,
+      "top_frequencies": {
+        "VIL_MH_PUN_001": 70,
+        "VIL_MH_PUN_002": 70,
+        "VIL_MH_PUN_003": 70,
+        "VIL_MH_PUN_004": 70,
+        "VIL_MH_PUN_005": 70
+      }
+    },
+    "village_code": {
+      "data_type": "int64",
+      "null_count": 0,
+      "null_percentage": 0.0,
+      "unique_values_count": 5,
+      "min": 1.0,
+      "max": 5.0,
+      "mean": 3.0,
+      "std": 1.4143
+    },
+    "centroid_latitude": {
+      "data_type": "float64",
+      "null_count": 0,
+      "null_percentage": 0.0,
+      "unique_values_count": 5238,
+      "min": 16.556699,
+      "max": 31.792423,
+      "mean": 24.1686,
+      "std": 4.9962
+    },
+    "centroid_longitude": {
+      "data_type": "float64",
+      "null_count": 0,
+      "null_percentage": 0.0,
+      "unique_values_count": 5231,
+      "min": 70.6129,
+      "max": 79.186686,
+      "mean": 74.4135,
+      "std": 1.9141
+    },
+    "generation_method": {
+      "data_type": "str",
+      "null_count": 0,
+      "null_percentage": 0.0,
+      "unique_values_count": 1,
+      "top_frequencies": {
+        "DETERMINISTIC_GEO_BASE36_SIMULATION": 5250
+      }
+    },
+    "generation_timestamp": {
+      "data_type": "str",
+      "null_count": 0,
+      "null_percentage": 0.0,
+      "unique_values_count": 706,
+      "top_frequencies": {
+        "2026-11-02T19:01:52.497852+00:00": 13,
+        "2026-11-02T19:01:52.397590+00:00": 12,
+        "2026-11-02T19:01:52.798569+00:00": 12,
+        "2026-11-02T19:01:52.262632+00:00": 9,
+        "2026-11-02T19:01:52.275644+00:00": 9
+      }
+    },
+    "uniqueness_status": {
+      "data_type": "str",
+      "null_count": 0,
+      "null_percentage": 0.0,
+      "unique_values_count": 1,
+      "top_frequencies": {
+        "GUARANTEED_UNIQUE": 5250
+      }
+    },
+    "data_status": {
+      "data_type": "str",
+      "null_count": 0,
+      "null_percentage": 0.0,
+      "unique_values_count": 1,
+      "top_frequencies": {
+        "SIMULATED": 5250
+      }
+    },
+    "disclaimer": {
+      "data_type": "str",
+      "null_count": 0,
+      "null_percentage": 0.0,
+      "unique_values_count": 1,
+      "top_frequencies": {
+        "Simulated 14-char identifier for DPI demonstration; not official GoI Bhu-Aadhaar.": 5250
+      }
+    }
+  }
+}

@@ -1,0 +1,151 @@
+{
+  "stage": "04_duplicate_detection",
+  "execution_timestamp": "2026-11-03T01:00:00.534525",
+  "elapsed_seconds": 1.65,
+  "summary": {
+    "states": {
+      "record_count": 3,
+      "exact_duplicates": 0,
+      "identifier_duplicates": 0,
+      "spatial_duplicates": 0,
+      "uniqueness_percentage": 100.0,
+      "status": "PASSED"
+    },
+    "districts": {
+      "record_count": 15,
+      "exact_duplicates": 0,
+      "identifier_duplicates": 0,
+      "spatial_duplicates": 0,
+      "uniqueness_percentage": 100.0,
+      "status": "PASSED"
+    },
+    "villages": {
+      "record_count": 75,
+      "exact_duplicates": 0,
+      "identifier_duplicates": 0,
+      "spatial_duplicates": 0,
+      "uniqueness_percentage": 100.0,
+      "status": "PASSED"
+    },
+    "parcels": {
+      "record_count": 5250,
+      "exact_duplicates": 0,
+      "identifier_duplicates": 0,
+      "spatial_duplicates": 0,
+      "uniqueness_percentage": 100.0,
+      "status": "PASSED"
+    },
+    "land_use": {
+      "record_count": 5250,
+      "exact_duplicates": 0,
+      "identifier_duplicates": 0,
+      "spatial_duplicates": 0,
+      "uniqueness_percentage": 100.0,
+      "status": "PASSED"
+    },
+    "roads": {
+      "record_count": 375,
+      "exact_duplicates": 0,
+      "identifier_duplicates": 0,
+      "spatial_duplicates": 0,
+      "uniqueness_percentage": 100.0,
+      "status": "PASSED"
+    },
+    "water_bodies": {
+      "record_count": 105,
+      "exact_duplicates": 0,
+      "identifier_duplicates": 0,
+      "spatial_duplicates": 0,
+      "uniqueness_percentage": 100.0,
+      "status": "PASSED"
+    },
+    "utilities": {
+      "record_count": 900,
+      "exact_duplicates": 0,
+      "identifier_duplicates": 0,
+      "spatial_duplicates": 0,
+      "uniqueness_percentage": 100.0,
+      "status": "PASSED"
+    },
+    "land_restrictions": {
+      "record_count": 450,
+      "exact_duplicates": 0,
+      "identifier_duplicates": 0,
+      "spatial_duplicates": 0,
+      "uniqueness_percentage": 100.0,
+      "status": "PASSED"
+    },
+    "survey_numbers": {
+      "record_count": 5250,
+      "exact_duplicates": 0,
+      "identifier_duplicates": 0,
+      "spatial_duplicates": 0,
+      "uniqueness_percentage": 100.0,
+      "status": "PASSED"
+    },
+    "ulpin_records": {
+      "record_count": 5250,
+      "exact_duplicates": 0,
+      "identifier_duplicates": 0,
+      "spatial_duplicates": 0,
+      "uniqueness_percentage": 100.0,
+      "status": "PASSED"
+    },
+    "ownership_records": {
+      "record_count": 6748,
+      "exact_duplicates": 0,
+      "identifier_duplicates": 0,
+      "spatial_duplicates": 0,
+      "uniqueness_percentage": 100.0,
+      "status": "PASSED"
+    },
+    "ror_records": {
+      "record_count": 5250,
+      "exact_duplicates": 0,
+      "identifier_duplicates": 0,
+      "spatial_duplicates": 0,
+      "uniqueness_percentage": 100.0,
+      "status": "PASSED"
+    },
+    "property_registration": {
+      "record_count": 2500,
+      "exact_duplicates": 0,
+      "identifier_duplicates": 0,
+      "spatial_duplicates": 0,
+      "uniqueness_percentage": 100.0,
+      "status": "PASSED"
+    },
+    "property_tax": {
+      "record_count": 10500,
+      "exact_duplicates": 0,
+      "identifier_duplicates": 0,
+      "spatial_duplicates": 0,
+      "uniqueness_percentage": 100.0,
+      "status": "PASSED"
+    },
+    "mortgages_encumbrances": {
+      "record_count": 1250,
+      "exact_duplicates": 0,
+      "identifier_duplicates": 0,
+      "spatial_duplicates": 0,
+      "uniqueness_percentage": 100.0,
+      "status": "PASSED"
+    },
+    "building_permits": {
+      "record_count": 950,
+      "exact_duplicates": 0,
+      "identifier_duplicates": 0,
+      "spatial_duplicates": 0,
+      "uniqueness_percentage": 100.0,
+      "status": "PASSED"
+    },
+    "audit_history": {
+      "record_count": 3500,
+      "exact_duplicates": 0,
+      "identifier_duplicates": 0,
+      "spatial_duplicates": 0,
+      "uniqueness_percentage": 100.0,
+      "status": "PASSED"
+    }
+  }
+}

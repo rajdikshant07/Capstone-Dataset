@@ -1,0 +1,167 @@
+{
+  "dataset_name": "mortgages_encumbrances",
+  "input_path": "D:\\Study And Work\\College\\Seventh Semester\\Capstone\\MyRole\\MODULE_1_FREEZE\\02_Synthetic_Departmental_Records\\Mortgages\\mortgages_encumbrances.csv",
+  "file_format": "csv",
+  "category": "tabular",
+  "file_size_bytes": 329244,
+  "file_size_kb": 321.53,
+  "record_count": 1250,
+  "column_count": 13,
+  "primary_id_column": "encumbrance_id",
+  "unique_id_count": 1250,
+  "id_duplicate_count": 0,
+  "exact_duplicate_rows": 0,
+  "total_null_cells": 856,
+  "overall_null_percentage": 5.268,
+  "geospatial_profile": null,
+  "columns": {
+    "encumbrance_id": {
+      "data_type": "str",
+      "null_count": 0,
+      "null_percentage": 0.0,
+      "unique_values_count": 1250,
+      "top_frequencies": {
+        "ENC_MH_000001": 1,
+        "ENC_PB_000002": 1,
+        "ENC_GJ_000003": 1,
+        "ENC_PB_000004": 1,
+        "ENC_PB_000005": 1
+      }
+    },
+    "parcel_id": {
+      "data_type": "str",
+      "null_count": 0,
+      "null_percentage": 0.0,
+      "unique_values_count": 1250,
+      "top_frequencies": {
+        "PRCL_27_05_001_0038": 1,
+        "PRCL_03_03_004_0041": 1,
+        "PRCL_24_01_003_0008": 1,
+        "PRCL_03_03_001_0063": 1,
+        "PRCL_03_04_002_0033": 1
+      }
+    },
+    "simulated_ulpin": {
+      "data_type": "str",
+      "null_count": 0,
+      "null_percentage": 0.0,
+      "unique_values_count": 1250,
+      "top_frequencies": {
+        "2705001MPRQKBK": 1,
+        "0303004Y4TK4SG": 1,
+        "2401003SPM9RL4": 1,
+        "0303001UCV7HBA": 1,
+        "0304002FJR3OZL": 1
+      }
+    },
+    "mortgage_id": {
+      "data_type": "str",
+      "null_count": 0,
+      "null_percentage": 0.0,
+      "unique_values_count": 1249,
+      "top_frequencies": {
+        "MTG-GJ-2020-93748": 2,
+        "MTG-MH-2021-93810": 1,
+        "MTG-PB-2022-98696": 1,
+        "MTG-GJ-2023-14165": 1,
+        "MTG-PB-2024-13478": 1
+      }
+    },
+    "lender_name": {
+      "data_type": "str",
+      "null_count": 0,
+      "null_percentage": 0.0,
+      "unique_values_count": 7,
+      "top_frequencies": {
+        "Central Land Development & Housing Finance Ltd.": 187,
+        "Bharat Rural Infrastructure Financial Services": 182,
+        "Punjab Rural Development Banking Corporation": 181,
+        "State Apex Agriculture & Rural Development Cooperative Bank": 180,
+        "National Agro-Refinance Commercial Bank Ltd.": 179
+      }
+    },
+    "loan_amount_inr": {
+      "data_type": "float64",
+      "null_count": 0,
+      "null_percentage": 0.0,
+      "unique_values_count": 1094,
+      "min": 252000.0,
+      "max": 24900000.0,
+      "mean": 3328011.2,
+      "std": 4598059.7177
+    },
+    "mortgage_date": {
+      "data_type": "str",
+      "null_count": 0,
+      "null_percentage": 0.0,
+      "unique_values_count": 904,
+      "top_frequencies": {
+        "2020-09-16": 5,
+        "2023-11-13": 5,
+        "2022-10-10": 4,
+        "2019-08-28": 4,
+        "2022-02-21": 4
+      }
+    },
+    "loan_status": {
+      "data_type": "str",
+      "null_count": 0,
+      "null_percentage": 0.0,
+      "unique_values_count": 2,
+      "top_frequencies": {
+        "Active / Servicing": 856,
+        "Closed / Discharged": 394
+      }
+    },
+    "release_date": {
+      "data_type": "str",
+      "null_count": 856,
+      "null_percentage": 68.48,
+      "unique_values_count": 345,
+      "top_frequencies": {
+        "nan": 856,
+        "2023-04-10": 3,
+        "2023-05-27": 3,
+        "2024-12-03": 3,
+        "2024-12-06": 3
+      }
+    },
+    "encumbrance_status": {
+      "data_type": "str",
+      "null_count": 0,
+      "null_percentage": 0.0,
+      "unique_values_count": 2,
+      "top_frequencies": {
+        "Active Encumbrance": 856,
+        "Released": 394
+      }
+    },
+    "charge_type": {
+      "data_type": "str",
+      "null_count": 0,
+      "null_percentage": 0.0,
+      "unique_values_count": 1,
+      "top_frequencies": {
+        "First Registered Equitable Mortgage": 1250
+      }
+    },
+    "data_status": {
+      "data_type": "str",
+      "null_count": 0,
+      "null_percentage": 0.0,
+      "unique_values_count": 1,
+      "top_frequencies": {
+        "SYNTHETIC": 1250
+      }
+    },
+    "provenance": {
+      "data_type": "str",
+      "null_count": 0,
+      "null_percentage": 0.0,
+      "unique_values_count": 1,
+      "top_frequencies": {
+        "Synthetic banking encumbrance register": 1250
+      }
+    }
+  }
+}

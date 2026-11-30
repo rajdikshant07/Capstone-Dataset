@@ -1,0 +1,2 @@
+layer,feature_id,error_category,description,severity
+villages,VIL_GJ_RJT_004,HIERARCHY_CONTAINMENT_BREACH,Village Dhoraji not contained in District GJ_RJT,CRITICAL

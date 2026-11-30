@@ -1,0 +1,210 @@
+{
+  "dataset_name": "roads",
+  "input_path": "D:\\Study And Work\\College\\Seventh Semester\\Capstone\\MyRole\\MODULE_1_FREEZE\\01_Data_Acquisition\\Roads\\roads.geojson",
+  "file_format": "geojson",
+  "category": "geospatial",
+  "file_size_bytes": 387612,
+  "file_size_kb": 378.53,
+  "record_count": 375,
+  "column_count": 16,
+  "primary_id_column": "road_id",
+  "unique_id_count": 375,
+  "id_duplicate_count": 0,
+  "exact_duplicate_rows": 0,
+  "total_null_cells": 0,
+  "overall_null_percentage": 0.0,
+  "geospatial_profile": {
+    "crs": "EPSG:4326",
+    "geometry_types": [
+      "LineString"
+    ],
+    "valid_geometries_count": 375,
+    "invalid_geometries_count": 0,
+    "total_bounds": {
+      "min_lon": 70.5822,
+      "min_lat": 16.5594,
+      "max_lon": 79.3282,
+      "max_lat": 31.7896
+    }
+  },
+  "columns": {
+    "road_id": {
+      "data_type": "str",
+      "null_count": 0,
+      "null_percentage": 0.0,
+      "unique_values_count": 375,
+      "top_frequencies": {
+        "RD_MH_00001": 1,
+        "RD_MH_00002": 1,
+        "RD_MH_00003": 1,
+        "RD_MH_00004": 1,
+        "RD_MH_00005": 1
+      }
+    },
+    "road_name": {
+      "data_type": "str",
+      "null_count": 0,
+      "null_percentage": 0.0,
+      "unique_values_count": 375,
+      "top_frequencies": {
+        "Maharashtra Arterial Highway Corridor Pune": 1,
+        "Pune-Wagholi District Link": 1,
+        "Wagholi Cadastral Access Sector 1": 1,
+        "Wagholi Cadastral Access Sector 2": 1,
+        "Wagholi Cadastral Access Sector 3": 1
+      }
+    },
+    "state_id": {
+      "data_type": "str",
+      "null_count": 0,
+      "null_percentage": 0.0,
+      "unique_values_count": 3,
+      "top_frequencies": {
+        "MH": 125,
+        "PB": 125,
+        "GJ": 125
+      }
+    },
+    "state_name": {
+      "data_type": "str",
+      "null_count": 0,
+      "null_percentage": 0.0,
+      "unique_values_count": 3,
+      "top_frequencies": {
+        "Maharashtra": 125,
+        "Punjab": 125,
+        "Gujarat": 125
+      }
+    },
+    "district_id": {
+      "data_type": "str",
+      "null_count": 0,
+      "null_percentage": 0.0,
+      "unique_values_count": 15,
+      "top_frequencies": {
+        "MH_PUN": 25,
+        "MH_NAG": 25,
+        "MH_NSK": 25,
+        "MH_CSN": 25,
+        "MH_KOL": 25
+      }
+    },
+    "district_name": {
+      "data_type": "str",
+      "null_count": 0,
+      "null_percentage": 0.0,
+      "unique_values_count": 15,
+      "top_frequencies": {
+        "Pune": 25,
+        "Nagpur": 25,
+        "Nashik": 25,
+        "Chhatrapati Sambhajinagar": 25,
+        "Kolhapur": 25
+      }
+    },
+    "village_id": {
+      "data_type": "str",
+      "null_count": 0,
+      "null_percentage": 0.0,
+      "unique_values_count": 136,
+      "top_frequencies": {
+        "REGIONAL_CORRIDOR": 15,
+        "VIL_MH_PUN_001": 4,
+        "VIL_MH_PUN_002": 4,
+        "VIL_MH_PUN_003": 4,
+        "VIL_MH_PUN_004": 4
+      }
+    },
+    "village_name": {
+      "data_type": "str",
+      "null_count": 0,
+      "null_percentage": 0.0,
+      "unique_values_count": 136,
+      "top_frequencies": {
+        "Multiple Jurisdictions": 15,
+        "Wagholi": 4,
+        "Manchar": 4,
+        "Hinjawadi": 4,
+        "Shirur": 4
+      }
+    },
+    "road_category": {
+      "data_type": "str",
+      "null_count": 0,
+      "null_percentage": 0.0,
+      "unique_values_count": 4,
+      "top_frequencies": {
+        "Village Road": 210,
+        "District Road": 75,
+        "Local Road": 75,
+        "State Highway": 15
+      }
+    },
+    "road_surface": {
+      "data_type": "str",
+      "null_count": 0,
+      "null_percentage": 0.0,
+      "unique_values_count": 4,
+      "top_frequencies": {
+        "Bituminous (Asphalt)": 150,
+        "Concrete": 75,
+        "Bituminous": 75,
+        "WBM (Gravel/Earthen)": 75
+      }
+    },
+    "road_width_m": {
+      "data_type": "float64",
+      "null_count": 0,
+      "null_percentage": 0.0,
+      "unique_values_count": 4,
+      "min": 3.75,
+      "max": 14.0,
+      "mean": 5.54,
+      "std": 2.2196
+    },
+    "road_length_m": {
+      "data_type": "float64",
+      "null_count": 0,
+      "null_percentage": 0.0,
+      "unique_values_count": 375,
+      "min": 2625.62,
+      "max": 107718.91,
+      "mean": 18716.4078,
+      "std": 24737.0181
+    },
+    "connectivity_info": {
+      "data_type": "str",
+      "null_count": 0,
+      "null_percentage": 0.0,
+      "unique_values_count": 225,
+      "top_frequencies": {
+        "Serves interior farm parcels and abadi of Wagholi": 3,
+        "Serves interior farm parcels and abadi of Manchar": 3,
+        "Serves interior farm parcels and abadi of Hinjawadi": 3,
+        "Serves interior farm parcels and abadi of Shirur": 3,
+        "Serves interior farm parcels and abadi of Baramati": 3
+      }
+    },
+    "data_status": {
+      "data_type": "str",
+      "null_count": 0,
+      "null_percentage": 0.0,
+      "unique_values_count": 1,
+      "top_frequencies": {
+        "SYNTHETIC": 375
+      }
+    },
+    "provenance": {
+      "data_type": "str",
+      "null_count": 0,
+      "null_percentage": 0.0,
+      "unique_values_count": 4,
+      "top_frequencies": {
+        "Synthetic village internal access network": 225,
+        "Synthetic district link road for Land Stack simulation": 75,
+        "Synthetic inter-village link": 60,
+        "Synthetic road centerline alignment for demonstration": 15
+      }
+    }
+  }
+}

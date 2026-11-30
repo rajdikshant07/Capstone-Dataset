@@ -1,0 +1,981 @@
+{
+  "stage": "05_standardise_attributes",
+  "execution_timestamp": "2026-11-03T01:00:03.550980",
+  "elapsed_seconds": 1.02,
+  "state_unit_conversions": {
+    "Maharashtra": {
+      "primary_unit": "Hectare-Are",
+      "conversion_to_sq_m": 10000.0,
+      "are_to_sq_m": 100.0
+    },
+    "Punjab": {
+      "primary_unit": "Kanal-Marla",
+      "kanal_to_sq_m": 505.857,
+      "marla_to_sq_m": 25.2929
+    },
+    "Gujarat": {
+      "primary_unit": "Hectare-Sq.m-Vigha",
+      "vigha_to_sq_m": 2378.0,
+      "hectare_to_sq_m": 10000.0
+    }
+  },
+  "standard_categories": {
+    "land_use": [
+      "Agricultural",
+      "Residential",
+      "Commercial",
+      "Industrial",
+      "Government",
+      "Forest",
+      "Mixed Use",
+      "Vacant Land"
+    ],
+    "states": [
+      "Maharashtra",
+      "Punjab",
+      "Gujarat"
+    ]
+  },
+  "dataset_mappings": {
+    "states": {
+      "original_columns": [
+        "state_id",
+        "state_code",
+        "state_name",
+        "state_abbr",
+        "ref_latitude",
+        "ref_longitude",
+        "sample_district_count",
+        "sample_village_count",
+        "boundary_type",
+        "crs",
+        "data_status",
+        "provenance",
+        "geometry"
+      ],
+      "standardised_columns": [
+        "state_id",
+        "state_code",
+        "state_name",
+        "state_abbr",
+        "ref_latitude",
+        "ref_longitude",
+        "sample_district_count",
+        "sample_village_count",
+        "boundary_type",
+        "crs",
+        "data_status",
+        "provenance",
+        "geometry"
+      ],
+      "renamed_column_count": 0,
+      "type_conversions": [
+        "state_id -> string"
+      ],
+      "identifier_strings_enforced": [
+        "state_id"
+      ],
+      "date_columns_iso8601": []
+    },
+    "districts": {
+      "original_columns": [
+        "district_id",
+        "district_code",
+        "district_name",
+        "state_id",
+        "state_name",
+        "headquarters",
+        "latitude",
+        "longitude",
+        "sample_village_count",
+        "boundary_type",
+        "data_status",
+        "provenance",
+        "geometry"
+      ],
+      "standardised_columns": [
+        "district_id",
+        "district_code",
+        "district_name",
+        "state_id",
+        "state_name",
+        "headquarters",
+        "latitude",
+        "longitude",
+        "sample_village_count",
+        "boundary_type",
+        "data_status",
+        "provenance",
+        "geometry"
+      ],
+      "renamed_column_count": 0,
+      "type_conversions": [
+        "district_id -> string",
+        "state_id -> string"
+      ],
+      "identifier_strings_enforced": [
+        "district_id",
+        "state_id"
+      ],
+      "date_columns_iso8601": []
+    },
+    "villages": {
+      "original_columns": [
+        "village_id",
+        "village_code",
+        "village_name",
+        "district_id",
+        "district_name",
+        "state_id",
+        "state_name",
+        "village_type",
+        "population_category",
+        "target_parcel_count",
+        "centroid_latitude",
+        "centroid_longitude",
+        "boundary_type",
+        "data_status",
+        "provenance",
+        "geometry"
+      ],
+      "standardised_columns": [
+        "village_id",
+        "village_code",
+        "village_name",
+        "district_id",
+        "district_name",
+        "state_id",
+        "state_name",
+        "village_type",
+        "population_category",
+        "target_parcel_count",
+        "centroid_latitude",
+        "centroid_longitude",
+        "boundary_type",
+        "data_status",
+        "provenance",
+        "geometry"
+      ],
+      "renamed_column_count": 0,
+      "type_conversions": [
+        "village_id -> string",
+        "district_id -> string",
+        "state_id -> string"
+      ],
+      "identifier_strings_enforced": [
+        "village_id",
+        "district_id",
+        "state_id"
+      ],
+      "date_columns_iso8601": []
+    },
+    "parcels": {
+      "original_columns": [
+        "parcel_id",
+        "state_id",
+        "state_name",
+        "district_id",
+        "district_name",
+        "village_id",
+        "village_name",
+        "survey_number",
+        "sub_survey_number",
+        "parcel_number",
+        "land_type",
+        "land_use_category",
+        "area_sq_m",
+        "area_hectares",
+        "perimeter_m",
+        "centroid_latitude",
+        "centroid_longitude",
+        "simulated_ulpin",
+        "record_status",
+        "created_at",
+        "updated_at",
+        "data_status",
+        "geometry"
+      ],
+      "standardised_columns": [
+        "parcel_id",
+        "state_id",
+        "state_name",
+        "district_id",
+        "district_name",
+        "village_id",
+        "village_name",
+        "survey_number",
+        "sub_survey_number",
+        "parcel_number",
+        "land_type",
+        "land_use_category",
+        "area_sq_m",
+        "area_hectares",
+        "perimeter_m",
+        "centroid_latitude",
+        "centroid_longitude",
+        "simulated_ulpin",
+        "record_status",
+        "created_at",
+        "updated_at",
+        "data_status",
+        "geometry"
+      ],
+      "renamed_column_count": 0,
+      "type_conversions": [
+        "parcel_id -> string",
+        "state_id -> string",
+        "district_id -> string",
+        "village_id -> string",
+        "survey_number -> string",
+        "simulated_ulpin -> string"
+      ],
+      "identifier_strings_enforced": [
+        "parcel_id",
+        "state_id",
+        "district_id",
+        "village_id",
+        "survey_number",
+        "simulated_ulpin"
+      ],
+      "date_columns_iso8601": [
+        "created_at",
+        "updated_at"
+      ]
+    },
+    "land_use": {
+      "original_columns": [
+        "land_use_id",
+        "parcel_id",
+        "simulated_ulpin",
+        "state_id",
+        "state_name",
+        "district_id",
+        "district_name",
+        "village_id",
+        "village_name",
+        "land_use_category",
+        "land_use_subcategory",
+        "parcel_category",
+        "classification_year",
+        "classification_source",
+        "confidence_score",
+        "area_sq_m",
+        "area_hectares",
+        "data_status",
+        "provenance",
+        "geometry"
+      ],
+      "standardised_columns": [
+        "land_use_id",
+        "parcel_id",
+        "simulated_ulpin",
+        "state_id",
+        "state_name",
+        "district_id",
+        "district_name",
+        "village_id",
+        "village_name",
+        "land_use_category",
+        "land_use_subcategory",
+        "parcel_category",
+        "classification_year",
+        "classification_source",
+        "confidence_score",
+        "area_sq_m",
+        "area_hectares",
+        "data_status",
+        "provenance",
+        "geometry"
+      ],
+      "renamed_column_count": 0,
+      "type_conversions": [
+        "land_use_id -> string",
+        "parcel_id -> string",
+        "simulated_ulpin -> string",
+        "state_id -> string",
+        "district_id -> string",
+        "village_id -> string"
+      ],
+      "identifier_strings_enforced": [
+        "land_use_id",
+        "parcel_id",
+        "simulated_ulpin",
+        "state_id",
+        "district_id",
+        "village_id"
+      ],
+      "date_columns_iso8601": []
+    },
+    "roads": {
+      "original_columns": [
+        "road_id",
+        "road_name",
+        "state_id",
+        "state_name",
+        "district_id",
+        "district_name",
+        "village_id",
+        "village_name",
+        "road_category",
+        "road_surface",
+        "road_width_m",
+        "road_length_m",
+        "connectivity_info",
+        "data_status",
+        "provenance",
+        "geometry"
+      ],
+      "standardised_columns": [
+        "road_id",
+        "road_name",
+        "state_id",
+        "state_name",
+        "district_id",
+        "district_name",
+        "village_id",
+        "village_name",
+        "road_category",
+        "road_surface",
+        "road_width_m",
+        "road_length_m",
+        "connectivity_info",
+        "data_status",
+        "provenance",
+        "geometry"
+      ],
+      "renamed_column_count": 0,
+      "type_conversions": [
+        "road_id -> string",
+        "state_id -> string",
+        "district_id -> string",
+        "village_id -> string"
+      ],
+      "identifier_strings_enforced": [
+        "road_id",
+        "state_id",
+        "district_id",
+        "village_id"
+      ],
+      "date_columns_iso8601": []
+    },
+    "water_bodies": {
+      "original_columns": [
+        "waterbody_id",
+        "waterbody_name",
+        "state_id",
+        "state_name",
+        "district_id",
+        "district_name",
+        "village_id",
+        "village_name",
+        "waterbody_type",
+        "geometry_type",
+        "perennial_status",
+        "approx_area_sq_m",
+        "approx_length_m",
+        "data_status",
+        "provenance",
+        "geometry"
+      ],
+      "standardised_columns": [
+        "waterbody_id",
+        "waterbody_name",
+        "state_id",
+        "state_name",
+        "district_id",
+        "district_name",
+        "village_id",
+        "village_name",
+        "waterbody_type",
+        "geometry_type",
+        "perennial_status",
+        "approx_area_sq_m",
+        "approx_length_m",
+        "data_status",
+        "provenance",
+        "geometry"
+      ],
+      "renamed_column_count": 0,
+      "type_conversions": [
+        "waterbody_id -> string",
+        "state_id -> string",
+        "district_id -> string",
+        "village_id -> string"
+      ],
+      "identifier_strings_enforced": [
+        "waterbody_id",
+        "state_id",
+        "district_id",
+        "village_id"
+      ],
+      "date_columns_iso8601": []
+    },
+    "utilities": {
+      "original_columns": [
+        "utility_id",
+        "utility_type",
+        "parcel_id",
+        "simulated_ulpin",
+        "village_id",
+        "village_name",
+        "district_id",
+        "state_id",
+        "installation_year",
+        "operational_status",
+        "capacity_spec",
+        "data_status",
+        "provenance",
+        "geometry"
+      ],
+      "standardised_columns": [
+        "utility_id",
+        "utility_type",
+        "parcel_id",
+        "simulated_ulpin",
+        "village_id",
+        "village_name",
+        "district_id",
+        "state_id",
+        "installation_year",
+        "operational_status",
+        "capacity_spec",
+        "data_status",
+        "provenance",
+        "geometry"
+      ],
+      "renamed_column_count": 0,
+      "type_conversions": [
+        "utility_id -> string",
+        "parcel_id -> string",
+        "simulated_ulpin -> string",
+        "village_id -> string",
+        "district_id -> string",
+        "state_id -> string"
+      ],
+      "identifier_strings_enforced": [
+        "utility_id",
+        "parcel_id",
+        "simulated_ulpin",
+        "village_id",
+        "district_id",
+        "state_id"
+      ],
+      "date_columns_iso8601": []
+    },
+    "land_restrictions": {
+      "original_columns": [
+        "restriction_id",
+        "parcel_id",
+        "simulated_ulpin",
+        "state_id",
+        "district_id",
+        "village_id",
+        "restriction_type",
+        "description",
+        "effective_date",
+        "expiry_date",
+        "status",
+        "issuing_authority",
+        "data_status",
+        "provenance",
+        "geometry"
+      ],
+      "standardised_columns": [
+        "restriction_id",
+        "parcel_id",
+        "simulated_ulpin",
+        "state_id",
+        "district_id",
+        "village_id",
+        "restriction_type",
+        "description",
+        "effective_date",
+        "expiry_date",
+        "status",
+        "issuing_authority",
+        "data_status",
+        "provenance",
+        "geometry"
+      ],
+      "renamed_column_count": 0,
+      "type_conversions": [
+        "restriction_id -> string",
+        "parcel_id -> string",
+        "simulated_ulpin -> string",
+        "state_id -> string",
+        "district_id -> string",
+        "village_id -> string"
+      ],
+      "identifier_strings_enforced": [
+        "restriction_id",
+        "parcel_id",
+        "simulated_ulpin",
+        "state_id",
+        "district_id",
+        "village_id"
+      ],
+      "date_columns_iso8601": [
+        "effective_date",
+        "expiry_date"
+      ]
+    },
+    "survey_numbers": {
+      "original_columns": [
+        "survey_id",
+        "survey_number",
+        "sub_survey_number",
+        "full_survey_reference",
+        "parcel_id",
+        "simulated_ulpin",
+        "village_id",
+        "district_id",
+        "state_id",
+        "survey_year",
+        "survey_type",
+        "survey_status",
+        "data_status",
+        "provenance"
+      ],
+      "standardised_columns": [
+        "survey_id",
+        "survey_number",
+        "sub_survey_number",
+        "full_survey_reference",
+        "parcel_id",
+        "simulated_ulpin",
+        "village_id",
+        "district_id",
+        "state_id",
+        "survey_year",
+        "survey_type",
+        "survey_status",
+        "data_status",
+        "provenance"
+      ],
+      "renamed_column_count": 0,
+      "type_conversions": [
+        "survey_id -> string",
+        "survey_number -> string",
+        "parcel_id -> string",
+        "simulated_ulpin -> string",
+        "village_id -> string",
+        "district_id -> string",
+        "state_id -> string"
+      ],
+      "identifier_strings_enforced": [
+        "survey_id",
+        "survey_number",
+        "parcel_id",
+        "simulated_ulpin",
+        "village_id",
+        "district_id",
+        "state_id"
+      ],
+      "date_columns_iso8601": []
+    },
+    "ulpin_records": {
+      "original_columns": [
+        "ulpin",
+        "parcel_id",
+        "state_id",
+        "state_code",
+        "district_id",
+        "district_code",
+        "village_id",
+        "village_code",
+        "centroid_latitude",
+        "centroid_longitude",
+        "generation_method",
+        "generation_timestamp",
+        "uniqueness_status",
+        "data_status",
+        "disclaimer"
+      ],
+      "standardised_columns": [
+        "ulpin",
+        "parcel_id",
+        "state_id",
+        "state_code",
+        "district_id",
+        "district_code",
+        "village_id",
+        "village_code",
+        "centroid_latitude",
+        "centroid_longitude",
+        "generation_method",
+        "generation_timestamp",
+        "uniqueness_status",
+        "data_status",
+        "disclaimer"
+      ],
+      "renamed_column_count": 0,
+      "type_conversions": [
+        "ulpin -> string",
+        "parcel_id -> string",
+        "state_id -> string",
+        "district_id -> string",
+        "village_id -> string"
+      ],
+      "identifier_strings_enforced": [
+        "ulpin",
+        "parcel_id",
+        "state_id",
+        "district_id",
+        "village_id"
+      ],
+      "date_columns_iso8601": []
+    },
+    "ownership_records": {
+      "original_columns": [
+        "owner_id",
+        "parcel_id",
+        "simulated_ulpin",
+        "owner_name",
+        "ownership_type",
+        "ownership_percentage",
+        "fictional_address",
+        "state_id",
+        "district_id",
+        "village_id",
+        "acquisition_date",
+        "ownership_status",
+        "data_status",
+        "provenance"
+      ],
+      "standardised_columns": [
+        "owner_id",
+        "parcel_id",
+        "simulated_ulpin",
+        "owner_name",
+        "ownership_type",
+        "ownership_percentage",
+        "fictional_address",
+        "state_id",
+        "district_id",
+        "village_id",
+        "acquisition_date",
+        "ownership_status",
+        "data_status",
+        "provenance"
+      ],
+      "renamed_column_count": 0,
+      "type_conversions": [
+        "owner_id -> string",
+        "parcel_id -> string",
+        "simulated_ulpin -> string",
+        "state_id -> string",
+        "district_id -> string",
+        "village_id -> string"
+      ],
+      "identifier_strings_enforced": [
+        "owner_id",
+        "parcel_id",
+        "simulated_ulpin",
+        "state_id",
+        "district_id",
+        "village_id"
+      ],
+      "date_columns_iso8601": [
+        "acquisition_date"
+      ]
+    },
+    "ror_records": {
+      "original_columns": [
+        "ror_id",
+        "parcel_id",
+        "simulated_ulpin",
+        "survey_number",
+        "sub_survey_number",
+        "primary_owner_id",
+        "land_classification",
+        "cultivation_details",
+        "irrigation_status",
+        "tenure_type",
+        "state_ror_extract_type",
+        "state_specific_metadata",
+        "record_year",
+        "record_status",
+        "data_status",
+        "provenance"
+      ],
+      "standardised_columns": [
+        "ror_id",
+        "parcel_id",
+        "simulated_ulpin",
+        "survey_number",
+        "sub_survey_number",
+        "primary_owner_id",
+        "land_classification",
+        "cultivation_details",
+        "irrigation_status",
+        "tenure_type",
+        "state_ror_extract_type",
+        "state_specific_metadata",
+        "record_year",
+        "record_status",
+        "data_status",
+        "provenance"
+      ],
+      "renamed_column_count": 0,
+      "type_conversions": [
+        "ror_id -> string",
+        "parcel_id -> string",
+        "simulated_ulpin -> string",
+        "survey_number -> string",
+        "primary_owner_id -> string"
+      ],
+      "identifier_strings_enforced": [
+        "ror_id",
+        "parcel_id",
+        "simulated_ulpin",
+        "survey_number",
+        "primary_owner_id"
+      ],
+      "date_columns_iso8601": []
+    },
+    "property_registration": {
+      "original_columns": [
+        "registration_id",
+        "parcel_id",
+        "simulated_ulpin",
+        "deed_number",
+        "deed_type",
+        "seller_owner_id",
+        "buyer_owner_id",
+        "registration_date",
+        "transaction_value_inr",
+        "stamp_duty_inr",
+        "registration_fee_inr",
+        "sub_registrar_office",
+        "registration_status",
+        "data_status",
+        "provenance"
+      ],
+      "standardised_columns": [
+        "registration_id",
+        "parcel_id",
+        "simulated_ulpin",
+        "deed_number",
+        "deed_type",
+        "seller_owner_id",
+        "buyer_owner_id",
+        "registration_date",
+        "transaction_value_inr",
+        "stamp_duty_inr",
+        "registration_fee_inr",
+        "sub_registrar_office",
+        "registration_status",
+        "data_status",
+        "provenance"
+      ],
+      "renamed_column_count": 0,
+      "type_conversions": [
+        "registration_id -> string",
+        "parcel_id -> string",
+        "simulated_ulpin -> string",
+        "deed_number -> string",
+        "seller_owner_id -> string",
+        "buyer_owner_id -> string"
+      ],
+      "identifier_strings_enforced": [
+        "registration_id",
+        "parcel_id",
+        "simulated_ulpin",
+        "deed_number",
+        "seller_owner_id",
+        "buyer_owner_id"
+      ],
+      "date_columns_iso8601": [
+        "registration_date"
+      ]
+    },
+    "property_tax": {
+      "original_columns": [
+        "tax_id",
+        "parcel_id",
+        "simulated_ulpin",
+        "financial_year",
+        "taxable_value_inr",
+        "tax_amount_inr",
+        "penalty_inr",
+        "total_payable_inr",
+        "payment_status",
+        "payment_date",
+        "tax_authority",
+        "data_status",
+        "provenance"
+      ],
+      "standardised_columns": [
+        "tax_id",
+        "parcel_id",
+        "simulated_ulpin",
+        "financial_year",
+        "taxable_value_inr",
+        "tax_amount_inr",
+        "penalty_inr",
+        "total_payable_inr",
+        "payment_status",
+        "payment_date",
+        "tax_authority",
+        "data_status",
+        "provenance"
+      ],
+      "renamed_column_count": 0,
+      "type_conversions": [
+        "tax_id -> string",
+        "parcel_id -> string",
+        "simulated_ulpin -> string"
+      ],
+      "identifier_strings_enforced": [
+        "tax_id",
+        "parcel_id",
+        "simulated_ulpin"
+      ],
+      "date_columns_iso8601": [
+        "payment_date"
+      ]
+    },
+    "mortgages_encumbrances": {
+      "original_columns": [
+        "encumbrance_id",
+        "parcel_id",
+        "simulated_ulpin",
+        "mortgage_id",
+        "lender_name",
+        "loan_amount_inr",
+        "mortgage_date",
+        "loan_status",
+        "release_date",
+        "encumbrance_status",
+        "charge_type",
+        "data_status",
+        "provenance"
+      ],
+      "standardised_columns": [
+        "encumbrance_id",
+        "parcel_id",
+        "simulated_ulpin",
+        "mortgage_id",
+        "lender_name",
+        "loan_amount_inr",
+        "mortgage_date",
+        "loan_status",
+        "release_date",
+        "encumbrance_status",
+        "charge_type",
+        "data_status",
+        "provenance"
+      ],
+      "renamed_column_count": 0,
+      "type_conversions": [
+        "encumbrance_id -> string",
+        "parcel_id -> string",
+        "simulated_ulpin -> string",
+        "mortgage_id -> string"
+      ],
+      "identifier_strings_enforced": [
+        "encumbrance_id",
+        "parcel_id",
+        "simulated_ulpin",
+        "mortgage_id"
+      ],
+      "date_columns_iso8601": [
+        "mortgage_date",
+        "release_date"
+      ]
+    },
+    "building_permits": {
+      "original_columns": [
+        "permit_id",
+        "parcel_id",
+        "simulated_ulpin",
+        "application_number",
+        "permit_type",
+        "proposed_construction_area_sq_m",
+        "building_height_m",
+        "application_date",
+        "approval_date",
+        "approval_status",
+        "authority_name",
+        "data_status",
+        "provenance"
+      ],
+      "standardised_columns": [
+        "permit_id",
+        "parcel_id",
+        "simulated_ulpin",
+        "application_number",
+        "permit_type",
+        "proposed_construction_area_sq_m",
+        "building_height_m",
+        "application_date",
+        "approval_date",
+        "approval_status",
+        "authority_name",
+        "data_status",
+        "provenance"
+      ],
+      "renamed_column_count": 0,
+      "type_conversions": [
+        "permit_id -> string",
+        "parcel_id -> string",
+        "simulated_ulpin -> string",
+        "application_number -> string"
+      ],
+      "identifier_strings_enforced": [
+        "permit_id",
+        "parcel_id",
+        "simulated_ulpin",
+        "application_number"
+      ],
+      "date_columns_iso8601": [
+        "application_date",
+        "approval_date"
+      ]
+    },
+    "audit_history": {
+      "original_columns": [
+        "audit_id",
+        "parcel_id",
+        "simulated_ulpin",
+        "operation_type",
+        "table_name",
+        "old_value",
+        "new_value",
+        "modified_by",
+        "timestamp",
+        "change_reason",
+        "data_status",
+        "provenance"
+      ],
+      "standardised_columns": [
+        "audit_id",
+        "parcel_id",
+        "simulated_ulpin",
+        "operation_type",
+        "table_name",
+        "old_value",
+        "new_value",
+        "modified_by",
+        "timestamp",
+        "change_reason",
+        "data_status",
+        "provenance"
+      ],
+      "renamed_column_count": 0,
+      "type_conversions": [
+        "audit_id -> string",
+        "parcel_id -> string",
+        "simulated_ulpin -> string"
+      ],
+      "identifier_strings_enforced": [
+        "audit_id",
+        "parcel_id",
+        "simulated_ulpin"
+      ],
+      "date_columns_iso8601": [
+        "timestamp"
+      ]
+    }
+  }
+}

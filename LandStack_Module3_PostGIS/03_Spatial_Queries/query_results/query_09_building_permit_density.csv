@@ -1,0 +1,26 @@
+village_id,village_name,district_name,state_name,total_parcels,total_village_hectares,total_approved_permits,total_built_up_area_sq_m,built_density_sq_m_per_hectare
+VIL_MH_PUN_001,Wagholi,Pune,Maharashtra,70,420.6375,0.0,0.0,0.0
+VIL_MH_PUN_002,Manchar,Pune,Maharashtra,70,420.4564,0.0,0.0,0.0
+VIL_MH_PUN_003,Hinjawadi,Pune,Maharashtra,70,420.5771,0.0,0.0,0.0
+VIL_MH_PUN_004,Shirur,Pune,Maharashtra,70,420.4806,0.0,0.0,0.0
+VIL_MH_PUN_005,Baramati,Pune,Maharashtra,70,421.1038,0.0,0.0,0.0
+VIL_MH_NAG_001,Kalmeshwar,Nagpur,Maharashtra,70,413.76370000000003,0.0,0.0,0.0
+VIL_MH_NAG_002,Saoner,Nagpur,Maharashtra,70,413.6264,0.0,0.0,0.0
+VIL_MH_NAG_003,Hingna,Nagpur,Maharashtra,70,414.17379999999997,0.0,0.0,0.0
+VIL_MH_NAG_004,Kamptee,Nagpur,Maharashtra,70,413.8183,0.0,0.0,0.0
+VIL_MH_NAG_005,Umred,Nagpur,Maharashtra,70,414.3093,0.0,0.0,0.0
+VIL_MH_NSK_001,Ozar,Nashik,Maharashtra,70,416.9065,0.0,0.0,0.0
+VIL_MH_NSK_002,Sinnar,Nashik,Maharashtra,70,417.26890000000003,0.0,0.0,0.0
+VIL_MH_NSK_003,Dindori,Nashik,Maharashtra,70,416.7514,0.0,0.0,0.0
+VIL_MH_NSK_004,Niphad,Nashik,Maharashtra,70,416.9327,0.0,0.0,0.0
+VIL_MH_NSK_005,Igatpuri,Nashik,Maharashtra,70,417.3717,0.0,0.0,0.0
+VIL_MH_CSN_001,Paithan,Chhatrapati Sambhajinagar,Maharashtra,70,417.6826,0.0,0.0,0.0
+VIL_MH_CSN_002,Gangapur,Chhatrapati Sambhajinagar,Maharashtra,70,417.4523,0.0,0.0,0.0
+VIL_MH_CSN_003,Vaijapur,Chhatrapati Sambhajinagar,Maharashtra,70,417.246,0.0,0.0,0.0
+VIL_MH_CSN_004,Khuldabad,Chhatrapati Sambhajinagar,Maharashtra,70,417.1687,0.0,0.0,0.0
+VIL_MH_CSN_005,Kannad,Chhatrapati Sambhajinagar,Maharashtra,70,416.9874,0.0,0.0,0.0
+VIL_MH_KOL_001,Panhala,Kolhapur,Maharashtra,70,424.7428,0.0,0.0,0.0
+VIL_MH_KOL_002,Karveer,Kolhapur,Maharashtra,70,424.8522,0.0,0.0,0.0
+VIL_MH_KOL_003,Hatkanangle,Kolhapur,Maharashtra,70,424.787,0.0,0.0,0.0
+VIL_MH_KOL_004,Shirol,Kolhapur,Maharashtra,70,424.8082,0.0,0.0,0.0
+VIL_MH_KOL_005,Radhanagari,Kolhapur,Maharashtra,70,425.1983,0.0,0.0,0.0

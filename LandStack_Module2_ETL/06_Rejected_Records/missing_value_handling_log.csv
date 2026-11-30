@@ -1,0 +1,4 @@
+dataset_name,column_name,null_count,null_percentage,rule_applied,handling_action,explanation,timestamp
+property_tax,payment_date,2066,19.68,CONDITIONAL_NULL_PERMISSIBLE,PRESERVED_AS_CANONICAL_NULL,"Field 'payment_date' is conditionally null when 'payment_status' is in ['Pending', 'Overdue'] (Status verification: DISCREPANCY).",2026-11-03T00:59:56.401811
+mortgages_encumbrances,release_date,856,68.48,CONDITIONAL_NULL_PERMISSIBLE,PRESERVED_AS_CANONICAL_NULL,Field 'release_date' is conditionally null when 'encumbrance_status' is in ['Active'] (Status verification: DISCREPANCY).,2026-11-03T00:59:56.413812
+building_permits,approval_date,95,10.0,CONDITIONAL_NULL_PERMISSIBLE,PRESERVED_AS_CANONICAL_NULL,Field 'approval_date' is conditionally null when 'approval_status' is in ['Pending Review'] (Status verification: DISCREPANCY).,2026-11-03T00:59:56.421820

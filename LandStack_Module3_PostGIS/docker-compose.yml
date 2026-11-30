@@ -1,0 +1,78 @@
+version: '3.8'
+
+services:
+  # =========================================================================
+  # 1. PostgreSQL 16 with PostGIS 3.4 Spatial Database
+  # =========================================================================
+  postgis:
+    image: postgis/postgis:16-3.4
+    container_name: landstack_postgis
+    restart: unless-stopped
+    ports:
+      - "${POSTGRES_PORT:-5432}:5432"
+    environment:
+      POSTGRES_DB: ${POSTGRES_DB:-landstack_db}
+      POSTGRES_USER: ${POSTGRES_USER:-postgres}
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:-postgres123}
+      PGDATA: /var/lib/postgresql/data/pgdata
+    volumes:
+      - landstack_pgdata:/var/lib/postgresql/data
+      - ./01_Database_Schema:/docker-entrypoint-initdb.d:ro
+      - ./02_Data_Ingestion:/landstack_ingestion:ro
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U ${POSTGRES_USER:-postgres} -d ${POSTGRES_DB:-landstack_db}"]
+      interval: 10s
+      timeout: 5s
+      retries: 5
+    networks:
+      - landstack_net
+
+  # =========================================================================
+  # 2. pg_tileserv: Microservice Vector Tile Server (Mapbox Vector Tiles - MVT)
+  # =========================================================================
+  pg_tileserv:
+    image: pramsey/pg_tileserv:latest
+    container_name: landstack_tileserv
+    restart: unless-stopped
+    ports:
+      - "${TILESERV_PORT:-7800}:7800"
+    environment:
+      DATABASE_URL: postgresql://${POSTGRES_USER:-postgres}:${POSTGRES_PASSWORD:-postgres123}@postgis:5432/${POSTGRES_DB:-landstack_db}
+      PGLISTEN: 0.0.0.0:7800
+      PGBUFFERCACHE: 1000
+    depends_on:
+      postgis:
+        condition: service_healthy
+    networks:
+      - landstack_net
+
+  # =========================================================================
+  # 3. pgAdmin 4: Database Administration Web Interface
+  # =========================================================================
+  pgadmin:
+    image: dpage/pgadmin4:latest
+    container_name: landstack_pgadmin
+    restart: unless-stopped
+    ports:
+      - "${PGADMIN_PORT:-5050}:80"
+    environment:
+      PGADMIN_DEFAULT_EMAIL: ${PGADMIN_EMAIL:-admin@landstack.gov.in}
+      PGADMIN_DEFAULT_PASSWORD: ${PGADMIN_PASSWORD:-Admin@LandStack2026}
+      PGADMIN_CONFIG_SERVER_MODE: 'False'
+    depends_on:
+      - postgis
+    volumes:
+      - landstack_pgadmin_data:/var/lib/pgadmin
+    networks:
+      - landstack_net
+
+volumes:
+  landstack_pgdata:
+    name: landstack_pgdata
+  landstack_pgadmin_data:
+    name: landstack_pgadmin_data
+
+networks:
+  landstack_net:
+    name: landstack_network
+    driver: bridge

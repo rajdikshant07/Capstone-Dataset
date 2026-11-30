@@ -1,0 +1,121 @@
+state_name,district_name,land_use_category,total_parcels,total_area_hectares,avg_parcel_size_hectares,min_parcel_size_hectares,max_parcel_size_hectares
+Gujarat,Ahmedabad,Agricultural,110,1071.288,9.739,0.461,38.004
+Gujarat,Ahmedabad,Commercial,33,48.985,1.484,0.174,5.565
+Gujarat,Ahmedabad,Forest,20,248.146,12.407,2.419,26.876
+Gujarat,Ahmedabad,Government,18,68.942,3.83,0.666,9.035
+Gujarat,Ahmedabad,Industrial,14,64.851,4.632,1.401,11.574
+Gujarat,Ahmedabad,Mixed Use,23,35.593,1.548,0.33,3.576
+Gujarat,Ahmedabad,Residential,109,345.859,3.173,0.093,12.013
+Gujarat,Ahmedabad,Vacant Land,23,160.001,6.957,1.949,15.182
+Gujarat,Gandhinagar,Agricultural,121,1145.409,9.466,1.346,29.286
+Gujarat,Gandhinagar,Commercial,22,33.737,1.534,0.08,5.908
+Gujarat,Gandhinagar,Forest,15,164.894,10.993,3.107,20.878
+Gujarat,Gandhinagar,Government,22,64.202,2.918,0.472,10.583
+Gujarat,Gandhinagar,Industrial,11,61.927,5.63,1.134,9.443
+Gujarat,Gandhinagar,Mixed Use,23,38.541,1.676,0.252,4.812
+Gujarat,Gandhinagar,Residential,114,373.514,3.276,0.213,14.487
+Gujarat,Gandhinagar,Vacant Land,22,157.53,7.16,0.838,26.763
+Gujarat,Rajkot,Agricultural,108,1060.426,9.819,1.337,26.276
+Gujarat,Rajkot,Commercial,24,29.124,1.213,0.267,4.108
+Gujarat,Rajkot,Forest,20,216.211,10.811,1.91,25.808
+Gujarat,Rajkot,Government,10,41.372,4.137,0.414,12.472
+Gujarat,Rajkot,Industrial,16,93.239,5.827,2.288,9.853
+Gujarat,Rajkot,Mixed Use,36,54.05,1.501,0.434,3.237
+Gujarat,Rajkot,Residential,120,443.171,3.693,0.115,11.988
+Gujarat,Rajkot,Vacant Land,16,118.294,7.393,2.54,21.402
+Gujarat,Surat,Agricultural,117,1109.682,9.484,0.946,29.993
+Gujarat,Surat,Commercial,40,52.676,1.317,0.072,3.175
+Gujarat,Surat,Forest,11,146.66,13.333,8.285,17.897
+Gujarat,Surat,Government,12,29.184,2.432,0.295,6.094
+Gujarat,Surat,Industrial,13,69.974,5.383,1.768,11.614
+Gujarat,Surat,Mixed Use,22,32.345,1.47,0.161,3.373
+Gujarat,Surat,Residential,116,452.531,3.901,0.104,13.855
+Gujarat,Surat,Vacant Land,19,175.594,9.242,2.479,23.969
+Gujarat,Vadodara,Agricultural,117,1060.549,9.065,0.678,38.994
+Gujarat,Vadodara,Commercial,33,38.389,1.163,0.314,3.463
+Gujarat,Vadodara,Forest,17,228.676,13.452,2.642,31.028
+Gujarat,Vadodara,Government,24,105.022,4.376,0.142,11.479
+Gujarat,Vadodara,Industrial,16,76.558,4.785,2.168,10.3
+Gujarat,Vadodara,Mixed Use,29,36.121,1.246,0.274,3.266
+Gujarat,Vadodara,Residential,94,333.568,3.549,0.255,14.486
+Gujarat,Vadodara,Vacant Land,20,175.24,8.762,1.716,32.333
+Maharashtra,Chhatrapati Sambhajinagar,Agricultural,112,1103.184,9.85,1.074,27.428
+Maharashtra,Chhatrapati Sambhajinagar,Commercial,31,43.956,1.418,0.088,4.603
+Maharashtra,Chhatrapati Sambhajinagar,Forest,18,162.873,9.048,0.742,22.622
+Maharashtra,Chhatrapati Sambhajinagar,Government,20,98.861,4.943,0.554,13.834
+Maharashtra,Chhatrapati Sambhajinagar,Industrial,22,119.787,5.445,2.763,12.38
+Maharashtra,Chhatrapati Sambhajinagar,Mixed Use,32,48.978,1.531,0.348,3.805
+Maharashtra,Chhatrapati Sambhajinagar,Residential,97,330.637,3.409,0.117,13.801
+Maharashtra,Chhatrapati Sambhajinagar,Vacant Land,18,178.261,9.903,0.949,27.309
+Maharashtra,Kolhapur,Agricultural,113,1193.284,10.56,0.021,33.995
+Maharashtra,Kolhapur,Commercial,25,40.588,1.624,0.459,4.76
+Maharashtra,Kolhapur,Forest,7,113.6,16.229,4.618,47.058
+Maharashtra,Kolhapur,Government,19,86.887,4.573,0.553,7.938
+Maharashtra,Kolhapur,Industrial,19,113.901,5.995,1.985,13.366
+Maharashtra,Kolhapur,Mixed Use,29,44.529,1.535,0.224,5.658
+Maharashtra,Kolhapur,Residential,117,396.632,3.39,0.226,17.419
+Maharashtra,Kolhapur,Vacant Land,21,134.969,6.427,1.216,14.693
+Maharashtra,Nagpur,Agricultural,114,1173.262,10.292,1.472,26.872
+Maharashtra,Nagpur,Commercial,40,63.126,1.578,0.074,4.886
+Maharashtra,Nagpur,Forest,11,131.213,11.928,6.285,27.514
+Maharashtra,Nagpur,Government,17,75.853,4.462,0.9,10.307
+Maharashtra,Nagpur,Industrial,17,89.288,5.252,1.604,10.808
+Maharashtra,Nagpur,Mixed Use,24,26.687,1.112,0.152,6.246
+Maharashtra,Nagpur,Residential,102,358.068,3.51,0.051,11.014
+Maharashtra,Nagpur,Vacant Land,25,152.194,6.088,1.332,11.694
+Maharashtra,Nashik,Agricultural,120,1205.222,10.044,0.688,30.926
+Maharashtra,Nashik,Commercial,23,33.179,1.443,0.119,4.854
+Maharashtra,Nashik,Forest,16,191.555,11.972,1.986,35.496
+Maharashtra,Nashik,Government,22,78.254,3.557,0.274,7.514
+Maharashtra,Nashik,Industrial,23,136.912,5.953,0.64,12.315
+Maharashtra,Nashik,Mixed Use,31,44.2,1.426,0.278,3.824
+Maharashtra,Nashik,Residential,101,306.23,3.032,0.159,10.307
+Maharashtra,Nashik,Vacant Land,14,89.679,6.406,2.028,13.461
+Maharashtra,Pune,Agricultural,127,1212.05,9.544,0.75,33.556
+Maharashtra,Pune,Commercial,39,50.306,1.29,0.032,5.49
+Maharashtra,Pune,Forest,9,118.332,13.148,2.479,28.481
+Maharashtra,Pune,Government,15,82.238,5.483,0.248,12.643
+Maharashtra,Pune,Industrial,17,77.035,4.531,1.005,8.742
+Maharashtra,Pune,Mixed Use,20,24.562,1.228,0.371,3.055
+Maharashtra,Pune,Residential,104,364.509,3.505,0.095,17.941
+Maharashtra,Pune,Vacant Land,19,174.224,9.17,2.86,21.666
+Punjab,Amritsar,Agricultural,110,960.24,8.729,1.685,25.396
+Punjab,Amritsar,Commercial,33,34.969,1.06,0.264,3.609
+Punjab,Amritsar,Forest,18,159.147,8.841,1.985,22.972
+Punjab,Amritsar,Government,18,80.73,4.485,0.55,10.174
+Punjab,Amritsar,Industrial,18,82.613,4.59,0.59,8.409
+Punjab,Amritsar,Mixed Use,28,37.759,1.349,0.234,4.306
+Punjab,Amritsar,Residential,101,316.942,3.138,0.201,11.197
+Punjab,Amritsar,Vacant Land,24,220.751,9.198,0.965,30.557
+Punjab,Bathinda,Agricultural,116,1068.898,9.215,0.525,31.765
+Punjab,Bathinda,Commercial,30,37.274,1.242,0.307,4.347
+Punjab,Bathinda,Forest,13,138.295,10.638,2.049,20.444
+Punjab,Bathinda,Government,16,41.283,2.58,0.7,6.797
+Punjab,Bathinda,Industrial,29,144.277,4.975,1.627,11.633
+Punjab,Bathinda,Mixed Use,23,31.673,1.377,0.422,4.144
+Punjab,Bathinda,Residential,110,351.959,3.2,0.144,21.377
+Punjab,Bathinda,Vacant Land,13,107.93,8.302,0.898,21.765
+Punjab,Jalandhar,Agricultural,122,1111.692,9.112,1.15,30.628
+Punjab,Jalandhar,Commercial,37,52.285,1.413,0.215,5.845
+Punjab,Jalandhar,Forest,13,107.464,8.266,2.282,24.157
+Punjab,Jalandhar,Government,23,63.387,2.756,0.456,16.051
+Punjab,Jalandhar,Industrial,10,45.849,4.585,1.389,7.233
+Punjab,Jalandhar,Mixed Use,20,23.496,1.175,0.305,3.472
+Punjab,Jalandhar,Residential,104,357.837,3.441,0.296,12.208
+Punjab,Jalandhar,Vacant Land,21,139.28,6.632,1.27,18.189
+Punjab,Ludhiana,Agricultural,124,1102.48,8.891,0.554,29.652
+Punjab,Ludhiana,Commercial,27,34.102,1.263,0.145,5.255
+Punjab,Ludhiana,Forest,10,134.144,13.414,1.964,28.621
+Punjab,Ludhiana,Government,15,49.295,3.286,0.176,8.266
+Punjab,Ludhiana,Industrial,11,59.492,5.408,2.076,15.223
+Punjab,Ludhiana,Mixed Use,24,34.727,1.447,0.348,4.413
+Punjab,Ludhiana,Residential,119,333.239,2.8,0.124,12.763
+Punjab,Ludhiana,Vacant Land,20,161.715,8.086,1.333,22.533
+Punjab,Patiala,Agricultural,118,1092.507,9.259,0.304,38.45
+Punjab,Patiala,Commercial,27,42.301,1.567,0.13,4.057
+Punjab,Patiala,Forest,18,164.992,9.166,0.33,20.757
+Punjab,Patiala,Government,18,73.379,4.077,0.88,14.375
+Punjab,Patiala,Industrial,13,68.877,5.298,0.791,10.332
+Punjab,Patiala,Mixed Use,26,31.69,1.219,0.176,3.214
+Punjab,Patiala,Residential,115,347.234,3.019,0.119,11.195
+Punjab,Patiala,Vacant Land,15,98.18,6.545,2.002,16.182

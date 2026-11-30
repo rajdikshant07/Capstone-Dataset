@@ -1,0 +1,15 @@
+parent_table,child_table,foreign_key,child_records,orphaned_records,integrity_percentage,status
+states,districts,state_id,15,0,100.0,PASSED
+districts,villages,district_id,75,0,100.0,PASSED
+villages,parcels,village_id,5250,0,100.0,PASSED
+parcels,ulpin_records,simulated_ulpin <-> ulpin,5250,0,100.0,PASSED
+parcels,survey_numbers,parcel_id,5250,0,100.0,PASSED
+parcels,land_use,parcel_id,5250,0,100.0,PASSED
+parcels,ownership_records,parcel_id,6748,0,100.0,PASSED
+parcels,ror_records,parcel_id,5250,0,100.0,PASSED
+parcels,property_registration,parcel_id,2500,0,100.0,PASSED
+parcels,property_tax,parcel_id,10500,0,100.0,PASSED
+parcels,mortgages_encumbrances,parcel_id,1250,0,100.0,PASSED
+parcels,building_permits,parcel_id,950,0,100.0,PASSED
+parcels,land_restrictions,parcel_id,450,0,100.0,PASSED
+parcels,audit_history,parcel_id,3500,0,100.0,PASSED

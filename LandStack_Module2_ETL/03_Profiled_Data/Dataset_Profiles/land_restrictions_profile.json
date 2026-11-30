@@ -1,0 +1,203 @@
+{
+  "dataset_name": "land_restrictions",
+  "input_path": "D:\\Study And Work\\College\\Seventh Semester\\Capstone\\MyRole\\MODULE_1_FREEZE\\02_Synthetic_Departmental_Records\\Land_Restrictions\\land_restrictions.geojson",
+  "file_format": "geojson",
+  "category": "geospatial",
+  "file_size_bytes": 719740,
+  "file_size_kb": 702.87,
+  "record_count": 450,
+  "column_count": 15,
+  "primary_id_column": "restriction_id",
+  "unique_id_count": 450,
+  "id_duplicate_count": 0,
+  "exact_duplicate_rows": 0,
+  "total_null_cells": 0,
+  "overall_null_percentage": 0.0,
+  "geospatial_profile": {
+    "crs": "EPSG:4326",
+    "geometry_types": [
+      "Polygon"
+    ],
+    "valid_geometries_count": 450,
+    "invalid_geometries_count": 0,
+    "total_bounds": {
+      "min_lon": 70.6122,
+      "min_lat": 16.557559,
+      "max_lon": 79.182172,
+      "max_lat": 31.792207
+    }
+  },
+  "columns": {
+    "restriction_id": {
+      "data_type": "str",
+      "null_count": 0,
+      "null_percentage": 0.0,
+      "unique_values_count": 450,
+      "top_frequencies": {
+        "RES_GJ_00001": 1,
+        "RES_MH_00002": 1,
+        "RES_MH_00003": 1,
+        "RES_PB_00004": 1,
+        "RES_PB_00005": 1
+      }
+    },
+    "parcel_id": {
+      "data_type": "str",
+      "null_count": 0,
+      "null_percentage": 0.0,
+      "unique_values_count": 450,
+      "top_frequencies": {
+        "PRCL_24_05_005_0059": 1,
+        "PRCL_27_03_004_0003": 1,
+        "PRCL_27_01_003_0065": 1,
+        "PRCL_03_02_003_0014": 1,
+        "PRCL_03_01_004_0047": 1
+      }
+    },
+    "simulated_ulpin": {
+      "data_type": "str",
+      "null_count": 0,
+      "null_percentage": 0.0,
+      "unique_values_count": 450,
+      "top_frequencies": {
+        "24050059DXWX26": 1,
+        "2703004TWTJH11": 1,
+        "2701003HM3JUEZ": 1,
+        "0302003I9C9RCJ": 1,
+        "0301004GMU4869": 1
+      }
+    },
+    "state_id": {
+      "data_type": "str",
+      "null_count": 0,
+      "null_percentage": 0.0,
+      "unique_values_count": 3,
+      "top_frequencies": {
+        "MH": 159,
+        "PB": 153,
+        "GJ": 138
+      }
+    },
+    "district_id": {
+      "data_type": "str",
+      "null_count": 0,
+      "null_percentage": 0.0,
+      "unique_values_count": 15,
+      "top_frequencies": {
+        "PB_ASR": 41,
+        "MH_NAG": 39,
+        "MH_NSK": 36,
+        "PB_LDH": 33,
+        "GJ_RJT": 32
+      }
+    },
+    "village_id": {
+      "data_type": "str",
+      "null_count": 0,
+      "null_percentage": 0.0,
+      "unique_values_count": 75,
+      "top_frequencies": {
+        "VIL_MH_NAG_004": 12,
+        "VIL_MH_CSN_004": 10,
+        "VIL_PB_LDH_003": 9,
+        "VIL_PB_ASR_002": 9,
+        "VIL_MH_NSK_002": 9
+      }
+    },
+    "restriction_type": {
+      "data_type": "str",
+      "null_count": 0,
+      "null_percentage": 0.0,
+      "unique_values_count": 6,
+      "top_frequencies": {
+        "Court-related restriction": 95,
+        "Development restriction": 86,
+        "Government acquisition": 76,
+        "Heritage restriction": 68,
+        "Forest restriction": 66
+      }
+    },
+    "description": {
+      "data_type": "str",
+      "null_count": 0,
+      "null_percentage": 0.0,
+      "unique_values_count": 96,
+      "top_frequencies": {
+        "Green Belt reservation in Regional Development Plan 2031 (No construction permitted)": 86,
+        "Preliminary notification under Section 11 of Right to Fair Compensation in Land Acquisition Act (RFCTLARR)": 76,
+        "100m prohibited perimeter around protected archaeological monument": 68,
+        "Boundary buffer notification under Indian Forest Act Section 35 (Soil Conservation Reserve)": 66,
+        "Prohibited non-forest industrial activity within 500m eco-sensitive buffer": 59
+      }
+    },
+    "effective_date": {
+      "data_type": "datetime64[ms]",
+      "null_count": 0,
+      "null_percentage": 0.0,
+      "unique_values_count": 389,
+      "top_frequencies": {
+        "2022-12-07 00:00:00": 4,
+        "2022-08-22 00:00:00": 4,
+        "2022-04-27 00:00:00": 3,
+        "2023-08-02 00:00:00": 3,
+        "2023-05-06 00:00:00": 3
+      }
+    },
+    "expiry_date": {
+      "data_type": "str",
+      "null_count": 0,
+      "null_percentage": 0.0,
+      "unique_values_count": 77,
+      "top_frequencies": {
+        "Indefinite / Subject to Court/Govt Order": 374,
+        "2026-12-05": 1,
+        "2025-04-13": 1,
+        "2026-07-25": 1,
+        "2023-08-07": 1
+      }
+    },
+    "status": {
+      "data_type": "str",
+      "null_count": 0,
+      "null_percentage": 0.0,
+      "unique_values_count": 4,
+      "top_frequencies": {
+        "Active": 387,
+        "Expired": 25,
+        "Under_Review": 24,
+        "Discharged": 14
+      }
+    },
+    "issuing_authority": {
+      "data_type": "str",
+      "null_count": 0,
+      "null_percentage": 0.0,
+      "unique_values_count": 18,
+      "top_frequencies": {
+        "Court of Civil Judge Senior Division, Gujarat": 38,
+        "Special Land Acquisition Officer (NHAI Road Widening Cell), Maharashtra": 37,
+        "Metropolitan Region Town Planning Authority, Maharashtra": 32,
+        "Metropolitan Region Town Planning Authority, Punjab": 29,
+        "Court of Civil Judge Senior Division, Punjab": 29
+      }
+    },
+    "data_status": {
+      "data_type": "str",
+      "null_count": 0,
+      "null_percentage": 0.0,
+      "unique_values_count": 1,
+      "top_frequencies": {
+        "SYNTHETIC": 450
+      }
+    },
+    "provenance": {
+      "data_type": "str",
+      "null_count": 0,
+      "null_percentage": 0.0,
+      "unique_values_count": 1,
+      "top_frequencies": {
+        "Synthetic statutory / legal restriction register for demonstration": 450
+      }
+    }
+  }
+}

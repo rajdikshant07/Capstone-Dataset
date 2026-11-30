@@ -1,0 +1,34 @@
+# =============================================================================
+# Land Stack: Integrated GIS-Based Digital Public Infrastructure for Land Governance
+# Module 3 / Phase 3: PostgreSQL 16 + PostGIS 3.4 Spatial Database
+# Configuration: pg_tileserv Vector Tile Microservice
+# =============================================================================
+
+# Service Network Binding
+[Http]
+Host = "0.0.0.0"
+Port = 7800
+BaseUrl = "http://localhost:7800"
+CORS = true
+CorsOrigin = "*"
+
+# Database Connection Pool
+[Database]
+DbConnection = "postgresql://postgres:postgres123@localhost:5432/landstack_db"
+DbPoolMinConns = 4
+DbPoolMaxConns = 16
+DbPoolMaxConnLifeTime = "1h"
+DbPoolMaxConnIdleTime = "30m"
+
+# Tile Caching & Generation Parameters
+[TileService]
+Title = "Land Stack Geospatial DPI Vector Tile Server"
+Description = "Serves high-performance dynamic Mapbox Vector Tiles (MVT) for India Cadastre, Infrastructure, and Regulatory Overlays"
+DefaultResolution = 4096
+DefaultBuffer = 256
+MaxTileCacheItems = 10000
+MaxTileCacheSeconds = 3600
+
+# Security and Schema Isolation
+DefaultSchema = "landstack"
+WatchChildren = true

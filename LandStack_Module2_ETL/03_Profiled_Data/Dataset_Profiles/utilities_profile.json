@@ -1,0 +1,189 @@
+{
+  "dataset_name": "utilities",
+  "input_path": "D:\\Study And Work\\College\\Seventh Semester\\Capstone\\MyRole\\MODULE_1_FREEZE\\01_Data_Acquisition\\Utilities\\utilities.geojson",
+  "file_format": "geojson",
+  "category": "geospatial",
+  "file_size_bytes": 768815,
+  "file_size_kb": 750.8,
+  "record_count": 900,
+  "column_count": 14,
+  "primary_id_column": "utility_id",
+  "unique_id_count": 900,
+  "id_duplicate_count": 0,
+  "exact_duplicate_rows": 0,
+  "total_null_cells": 0,
+  "overall_null_percentage": 0.0,
+  "geospatial_profile": {
+    "crs": "EPSG:4326",
+    "geometry_types": [
+      "LineString",
+      "Point"
+    ],
+    "valid_geometries_count": 900,
+    "invalid_geometries_count": 0,
+    "total_bounds": {
+      "min_lon": 70.613432,
+      "min_lat": 16.556942,
+      "max_lon": 79.185741,
+      "max_lat": 31.791308
+    }
+  },
+  "columns": {
+    "utility_id": {
+      "data_type": "str",
+      "null_count": 0,
+      "null_percentage": 0.0,
+      "unique_values_count": 900,
+      "top_frequencies": {
+        "UTL_GJ_000001": 1,
+        "UTL_GJ_000002": 1,
+        "UTL_GJ_000003": 1,
+        "UTL_GJ_000004": 1,
+        "UTL_GJ_000005": 1
+      }
+    },
+    "utility_type": {
+      "data_type": "str",
+      "null_count": 0,
+      "null_percentage": 0.0,
+      "unique_values_count": 5,
+      "top_frequencies": {
+        "Electricity Pole / Transformer": 600,
+        "Electricity Distribution Line (11kV)": 75,
+        "Water Supply Pipeline": 75,
+        "Drainage Pipeline": 75,
+        "Telecom Infrastructure": 75
+      }
+    },
+    "parcel_id": {
+      "data_type": "str",
+      "null_count": 0,
+      "null_percentage": 0.0,
+      "unique_values_count": 654,
+      "top_frequencies": {
+        "MULTIPLE_PARCEL_RIGHT_OF_WAY": 75,
+        "PUBLIC_ROAD_RIGHT_OF_WAY": 75,
+        "ROAD_MARGIN_RESERVE": 75,
+        "PRCL_24_01_002_0001": 2,
+        "PRCL_24_03_001_0001": 2
+      }
+    },
+    "simulated_ulpin": {
+      "data_type": "str",
+      "null_count": 0,
+      "null_percentage": 0.0,
+      "unique_values_count": 654,
+      "top_frequencies": {
+        "CORRIDOR_OVERLAY": 75,
+        "UTILITY_CORRIDOR": 75,
+        "DRAINAGE_NETWORK": 75,
+        "2401002QI3HHGE": 2,
+        "240300144EZVKY": 2
+      }
+    },
+    "village_id": {
+      "data_type": "str",
+      "null_count": 0,
+      "null_percentage": 0.0,
+      "unique_values_count": 75,
+      "top_frequencies": {
+        "VIL_GJ_AMD_001": 12,
+        "VIL_GJ_AMD_002": 12,
+        "VIL_GJ_AMD_003": 12,
+        "VIL_GJ_AMD_004": 12,
+        "VIL_GJ_AMD_005": 12
+      }
+    },
+    "village_name": {
+      "data_type": "str",
+      "null_count": 0,
+      "null_percentage": 0.0,
+      "unique_values_count": 75,
+      "top_frequencies": {
+        "Sanand": 12,
+        "Dholka": 12,
+        "Viramgam": 12,
+        "Bavla": 12,
+        "Daskroi": 12
+      }
+    },
+    "district_id": {
+      "data_type": "str",
+      "null_count": 0,
+      "null_percentage": 0.0,
+      "unique_values_count": 15,
+      "top_frequencies": {
+        "GJ_AMD": 60,
+        "GJ_BRD": 60,
+        "GJ_GND": 60,
+        "GJ_RJT": 60,
+        "GJ_SRT": 60
+      }
+    },
+    "state_id": {
+      "data_type": "str",
+      "null_count": 0,
+      "null_percentage": 0.0,
+      "unique_values_count": 3,
+      "top_frequencies": {
+        "GJ": 300,
+        "MH": 300,
+        "PB": 300
+      }
+    },
+    "installation_year": {
+      "data_type": "int32",
+      "null_count": 0,
+      "null_percentage": 0.0,
+      "unique_values_count": 10,
+      "min": 2012.0,
+      "max": 2023.0,
+      "mean": 2018.39,
+      "std": 2.6802
+    },
+    "operational_status": {
+      "data_type": "str",
+      "null_count": 0,
+      "null_percentage": 0.0,
+      "unique_values_count": 1,
+      "top_frequencies": {
+        "Operational": 900
+      }
+    },
+    "capacity_spec": {
+      "data_type": "str",
+      "null_count": 0,
+      "null_percentage": 0.0,
+      "unique_values_count": 5,
+      "top_frequencies": {
+        "100 kVA Distribution Transformer Substation": 600,
+        "11 kV High Tension 3-Phase Overhead Cable": 75,
+        "200mm DI Potable Main Distribution": 75,
+        "450mm RCC Gravity Storm/Sullage Drain": 75,
+        "40m Ground-Based Telecom Tower (4G/5G Shared RAN)": 75
+      }
+    },
+    "data_status": {
+      "data_type": "str",
+      "null_count": 0,
+      "null_percentage": 0.0,
+      "unique_values_count": 1,
+      "top_frequencies": {
+        "SYNTHETIC": 900
+      }
+    },
+    "provenance": {
+      "data_type": "str",
+      "null_count": 0,
+      "null_percentage": 0.0,
+      "unique_values_count": 5,
+      "top_frequencies": {
+        "Synthetic local distribution asset": 600,
+        "Synthetic utility transmission corridor": 75,
+        "Synthetic rural water pipeline network": 75,
+        "Synthetic drainage line": 75,
+        "Synthetic telecommunication mast asset": 75
+      }
+    }
+  }
+}

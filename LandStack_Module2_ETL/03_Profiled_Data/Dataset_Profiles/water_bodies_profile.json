@@ -1,0 +1,207 @@
+{
+  "dataset_name": "water_bodies",
+  "input_path": "D:\\Study And Work\\College\\Seventh Semester\\Capstone\\MyRole\\MODULE_1_FREEZE\\01_Data_Acquisition\\Water_Bodies\\water_bodies.geojson",
+  "file_format": "geojson",
+  "category": "geospatial",
+  "file_size_bytes": 253296,
+  "file_size_kb": 247.36,
+  "record_count": 105,
+  "column_count": 16,
+  "primary_id_column": "waterbody_id",
+  "unique_id_count": 105,
+  "id_duplicate_count": 0,
+  "exact_duplicate_rows": 0,
+  "total_null_cells": 0,
+  "overall_null_percentage": 0.0,
+  "geospatial_profile": {
+    "crs": "EPSG:4326",
+    "geometry_types": [
+      "Polygon",
+      "LineString"
+    ],
+    "valid_geometries_count": 105,
+    "invalid_geometries_count": 0,
+    "total_bounds": {
+      "min_lon": 70.600801,
+      "min_lat": 16.525,
+      "max_lon": 79.3096,
+      "max_lat": 31.785399
+    }
+  },
+  "columns": {
+    "waterbody_id": {
+      "data_type": "str",
+      "null_count": 0,
+      "null_percentage": 0.0,
+      "unique_values_count": 105,
+      "top_frequencies": {
+        "WB_MH_00001": 1,
+        "WB_MH_00002": 1,
+        "WB_MH_00003": 1,
+        "WB_MH_00004": 1,
+        "WB_MH_00005": 1
+      }
+    },
+    "waterbody_name": {
+      "data_type": "str",
+      "null_count": 0,
+      "null_percentage": 0.0,
+      "unique_values_count": 105,
+      "top_frequencies": {
+        "Pune Main Drainage River": 1,
+        "Pune Left Bank Irrigation Canal": 1,
+        "Wagholi Gram Panchayat Lake": 1,
+        "Manchar Gram Panchayat Lake": 1,
+        "Hinjawadi Gram Panchayat Lake": 1
+      }
+    },
+    "state_id": {
+      "data_type": "str",
+      "null_count": 0,
+      "null_percentage": 0.0,
+      "unique_values_count": 3,
+      "top_frequencies": {
+        "MH": 35,
+        "PB": 35,
+        "GJ": 35
+      }
+    },
+    "state_name": {
+      "data_type": "str",
+      "null_count": 0,
+      "null_percentage": 0.0,
+      "unique_values_count": 3,
+      "top_frequencies": {
+        "Maharashtra": 35,
+        "Punjab": 35,
+        "Gujarat": 35
+      }
+    },
+    "district_id": {
+      "data_type": "str",
+      "null_count": 0,
+      "null_percentage": 0.0,
+      "unique_values_count": 15,
+      "top_frequencies": {
+        "MH_PUN": 7,
+        "MH_NAG": 7,
+        "MH_NSK": 7,
+        "MH_CSN": 7,
+        "MH_KOL": 7
+      }
+    },
+    "district_name": {
+      "data_type": "str",
+      "null_count": 0,
+      "null_percentage": 0.0,
+      "unique_values_count": 15,
+      "top_frequencies": {
+        "Pune": 7,
+        "Nagpur": 7,
+        "Nashik": 7,
+        "Chhatrapati Sambhajinagar": 7,
+        "Kolhapur": 7
+      }
+    },
+    "village_id": {
+      "data_type": "str",
+      "null_count": 0,
+      "null_percentage": 0.0,
+      "unique_values_count": 77,
+      "top_frequencies": {
+        "REGIONAL_BASIN": 15,
+        "DISTRICT_CANAL_NETWORK": 15,
+        "VIL_MH_PUN_001": 1,
+        "VIL_MH_PUN_002": 1,
+        "VIL_MH_PUN_003": 1
+      }
+    },
+    "village_name": {
+      "data_type": "str",
+      "null_count": 0,
+      "null_percentage": 0.0,
+      "unique_values_count": 76,
+      "top_frequencies": {
+        "Multiple Jurisdictions": 30,
+        "Wagholi": 1,
+        "Manchar": 1,
+        "Hinjawadi": 1,
+        "Shirur": 1
+      }
+    },
+    "waterbody_type": {
+      "data_type": "str",
+      "null_count": 0,
+      "null_percentage": 0.0,
+      "unique_values_count": 5,
+      "top_frequencies": {
+        "Lake": 29,
+        "Reservoir": 26,
+        "Pond": 20,
+        "River": 15,
+        "Canal": 15
+      }
+    },
+    "geometry_type": {
+      "data_type": "str",
+      "null_count": 0,
+      "null_percentage": 0.0,
+      "unique_values_count": 2,
+      "top_frequencies": {
+        "Polygon": 90,
+        "LineString": 15
+      }
+    },
+    "perennial_status": {
+      "data_type": "str",
+      "null_count": 0,
+      "null_percentage": 0.0,
+      "unique_values_count": 3,
+      "top_frequencies": {
+        "Semi-Perennial": 75,
+        "Perennial": 15,
+        "Seasonal / Controlled Flow": 15
+      }
+    },
+    "approx_area_sq_m": {
+      "data_type": "float64",
+      "null_count": 0,
+      "null_percentage": 0.0,
+      "unique_values_count": 105,
+      "min": 52048.59,
+      "max": 16660627.72,
+      "mean": 2418555.789,
+      "std": 5509702.5671
+    },
+    "approx_length_m": {
+      "data_type": "float64",
+      "null_count": 0,
+      "null_percentage": 0.0,
+      "unique_values_count": 105,
+      "min": 852.01,
+      "max": 93855.42,
+      "mean": 21327.7864,
+      "std": 33836.3227
+    },
+    "data_status": {
+      "data_type": "str",
+      "null_count": 0,
+      "null_percentage": 0.0,
+      "unique_values_count": 1,
+      "top_frequencies": {
+        "SYNTHETIC": 105
+      }
+    },
+    "provenance": {
+      "data_type": "str",
+      "null_count": 0,
+      "null_percentage": 0.0,
+      "unique_values_count": 3,
+      "top_frequencies": {
+        "Synthetic village water tank for spatial overlay": 75,
+        "Synthetic river channel envelope for spatial buffer queries": 15,
+        "Synthetic irrigation canal network centerline": 15
+      }
+    }
+  }
+}

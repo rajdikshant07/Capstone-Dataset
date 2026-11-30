@@ -1,0 +1,447 @@
+[
+  {
+    "relative_path": "FREEZE_NOTES.md",
+    "size_bytes": 1773,
+    "sha256": "db321323dcbe5c8310bc2bd5e6c41118663ea88f96029f9d9dff3d20dbe47b8e"
+  },
+  {
+    "relative_path": "MODULE_1_FINAL_AUDIT.md",
+    "size_bytes": 8312,
+    "sha256": "39e882172aff733c8e7853794b8d314bdf69a7271f5ed1bc73a213597d457c97"
+  },
+  {
+    "relative_path": "README.md",
+    "size_bytes": 13412,
+    "sha256": "2acc029010a93bba446aaf860ae4e180b312eeaeb5d76db6227514ebab66423b"
+  },
+  {
+    "relative_path": "config.py",
+    "size_bytes": 23653,
+    "sha256": "d0668365794bceb5fce058ec4533785865f9843cafa6288edb2de25df5ca11ff"
+  },
+  {
+    "relative_path": "requirements.txt",
+    "size_bytes": 303,
+    "sha256": "2e6d3e375ca4cd8443638bc1a6a1e51993e8a9be60f04ceadb40feb11f9ece2f"
+  },
+  {
+    "relative_path": "run_all.py",
+    "size_bytes": 5852,
+    "sha256": "1b111a1f76fc8679cc341cecd6b3d319ebd595ec17b34d8d9beb3472fb907c12"
+  },
+  {
+    "relative_path": "01_Data_Acquisition\\Administrative_Geography\\districts.csv",
+    "size_bytes": 2412,
+    "sha256": "c7612073d492be424b48d60b3abd27a87121f9b139d21bc62923e42516c63252"
+  },
+  {
+    "relative_path": "01_Data_Acquisition\\Administrative_Geography\\districts.geojson",
+    "size_bytes": 16298,
+    "sha256": "6afb8a818457c70f6978239ba1fddb1fa4db29902940c93d5d5525d02655e4c1"
+  },
+  {
+    "relative_path": "01_Data_Acquisition\\Administrative_Geography\\states.csv",
+    "size_bytes": 760,
+    "sha256": "7c9d92d88c47cfd3cd7582a6ff4dfc54a5de89f74601546488cae714d5f62270"
+  },
+  {
+    "relative_path": "01_Data_Acquisition\\Administrative_Geography\\states.geojson",
+    "size_bytes": 3565,
+    "sha256": "93c2e8bdf9717584254f788abffbb4095bda7843096306a956ae45621623a530"
+  },
+  {
+    "relative_path": "01_Data_Acquisition\\Administrative_Geography\\villages.csv",
+    "size_bytes": 14187,
+    "sha256": "12a389752338dd57d64c56ca8c2ac2659329e21e78b2b44064cead00653c40fb"
+  },
+  {
+    "relative_path": "01_Data_Acquisition\\Administrative_Geography\\villages.geojson",
+    "size_bytes": 92026,
+    "sha256": "cef87c13a8fe6112fa7ef14ac2ff4d0725fd9096b591f52c9d4087927d4bf90d"
+  },
+  {
+    "relative_path": "01_Data_Acquisition\\Land_Use\\land_use.csv",
+    "size_bytes": 1865367,
+    "sha256": "43649393c45d8bb94ec056597d9687532d46fa6bb51f63100698ce245d13c5fd"
+  },
+  {
+    "relative_path": "01_Data_Acquisition\\Land_Use\\land_use.geojson",
+    "size_bytes": 5694136,
+    "sha256": "0e3c706baa97c510e2ee4f32b6b1148511ff8be34343da0b82fba7992762dcd1"
+  },
+  {
+    "relative_path": "01_Data_Acquisition\\Land_Use\\land_use_metadata.json",
+    "size_bytes": 1090,
+    "sha256": "9dea5ea85f84adcf07ffb5a4dd236660deb058eb5211fff75330d1185e545a90"
+  },
+  {
+    "relative_path": "01_Data_Acquisition\\Parcel_Data\\parcel_attributes.csv",
+    "size_bytes": 1130994,
+    "sha256": "501e5cfa507aa7b6569c0d84437edd4831e1d6cbbe70ebaae368f266f56947ef"
+  },
+  {
+    "relative_path": "01_Data_Acquisition\\Parcel_Data\\parcel_geometry_metadata.csv",
+    "size_bytes": 971915,
+    "sha256": "676478ec4c3d4ec47b44ee3358e4612281cb8e22750ee125d70d633ac8a84f60"
+  },
+  {
+    "relative_path": "01_Data_Acquisition\\Parcel_Data\\parcels.csv",
+    "size_bytes": 2491711,
+    "sha256": "187d62f49e8c709c5419cfa04ef733c2ce0c66a5b49ed9cda368cf7f636c8ef9"
+  },
+  {
+    "relative_path": "01_Data_Acquisition\\Parcel_Data\\parcels.geojson",
+    "size_bytes": 5148872,
+    "sha256": "3bb897706215759123580274bfe53b1dfc943d7cb8a87b8dde5bcf5e0de30101"
+  },
+  {
+    "relative_path": "01_Data_Acquisition\\Roads\\roads.csv",
+    "size_bytes": 92958,
+    "sha256": "832b6b8a9814ae6452a39f86c2d73ce42310e2b216a532694642d8a1a53f1166"
+  },
+  {
+    "relative_path": "01_Data_Acquisition\\Roads\\roads.geojson",
+    "size_bytes": 387612,
+    "sha256": "0e3e16ca11a5f32f5db7044f9894af1f32bb6a3b0aa83f3a068ef167c7e4dfce"
+  },
+  {
+    "relative_path": "01_Data_Acquisition\\Source_Documentation\\dataset_source_log.csv",
+    "size_bytes": 5283,
+    "sha256": "541efa08f6acc584d6c9011958aa626dfeb1d91df647b397851f4918e6543f16"
+  },
+  {
+    "relative_path": "01_Data_Acquisition\\Source_Documentation\\dataset_source_log.xlsx",
+    "size_bytes": 7206,
+    "sha256": "66ea034de32f8a68f0f0aafbdc6064ee1491c6bdee6c8920198ff076c0a6adca"
+  },
+  {
+    "relative_path": "01_Data_Acquisition\\Source_Documentation\\public_data_sources_reference.md",
+    "size_bytes": 5656,
+    "sha256": "8cd6652fe9934d1d7b4d9584fbcaa7d7e9ba6de08cc9abb16cdf77be82d5153b"
+  },
+  {
+    "relative_path": "01_Data_Acquisition\\Survey_Records\\state_survey_config.json",
+    "size_bytes": 664,
+    "sha256": "2d2991222a4b40e84a90d44679248d106716db9951cd794c58d9f77fab68377c"
+  },
+  {
+    "relative_path": "01_Data_Acquisition\\Survey_Records\\survey_numbers.csv",
+    "size_bytes": 1110453,
+    "sha256": "eda5d893f62979891738c310ed13d271b87265a367628de4c5d41b71dda8787c"
+  },
+  {
+    "relative_path": "01_Data_Acquisition\\Utilities\\utilities.csv",
+    "size_bytes": 197171,
+    "sha256": "def14084f2e07f2deb4a4072e5c787198beb65c6d9f3e98518b61d5fe31a6bf2"
+  },
+  {
+    "relative_path": "01_Data_Acquisition\\Utilities\\utilities.geojson",
+    "size_bytes": 768815,
+    "sha256": "2e7d7e450047992b0358eb7a0cb0b1d413890c481684ce37ed52e5c935c93ec4"
+  },
+  {
+    "relative_path": "01_Data_Acquisition\\Water_Bodies\\water_bodies.csv",
+    "size_bytes": 22165,
+    "sha256": "faa221b8e4e8e52d1ea3098eaf66f6a17c2cce3a10440a3a720cdf6d03262db5"
+  },
+  {
+    "relative_path": "01_Data_Acquisition\\Water_Bodies\\water_bodies.geojson",
+    "size_bytes": 253296,
+    "sha256": "380add66a590a4eafd2f4dde734293eee92d39b531c44ef1f9afb973569f0962"
+  },
+  {
+    "relative_path": "02_Synthetic_Departmental_Records\\Audit_History\\audit_history.csv",
+    "size_bytes": 1159420,
+    "sha256": "4adce42c5b8503713d967d9bcd3455cffab58d2abbef5eaeb23f10b3db0ab3f9"
+  },
+  {
+    "relative_path": "02_Synthetic_Departmental_Records\\Building_Permits\\building_permits.csv",
+    "size_bytes": 257259,
+    "sha256": "24669d2e499515bdaad6f08aa67a726bc104ebe0e638a76c8b3caabb8dcd8a38"
+  },
+  {
+    "relative_path": "02_Synthetic_Departmental_Records\\Land_Restrictions\\land_restrictions.csv",
+    "size_bytes": 165839,
+    "sha256": "8de7b06fdcc78b179c8ac6497991bc7f174d65c632a06f41eb0a024243673c95"
+  },
+  {
+    "relative_path": "02_Synthetic_Departmental_Records\\Land_Restrictions\\land_restrictions.geojson",
+    "size_bytes": 719740,
+    "sha256": "fa9b906b67cd55eeb53a3049b292e8a413386ca550d08afb6dbfe04356a0da6a"
+  },
+  {
+    "relative_path": "02_Synthetic_Departmental_Records\\Mortgages\\mortgages_encumbrances.csv",
+    "size_bytes": 329244,
+    "sha256": "8c2188d8e5a23ec5b24ecc3645ad07d92177ce6f44b8711cdcce141b74119fd1"
+  },
+  {
+    "relative_path": "02_Synthetic_Departmental_Records\\Ownership\\ownership_records.csv",
+    "size_bytes": 1702039,
+    "sha256": "d7b4e049ef9e5a396fc73603d3c6ab02d238a24abf02c73b2f2ee8cd0d003efb"
+  },
+  {
+    "relative_path": "02_Synthetic_Departmental_Records\\Property_Tax\\property_tax.csv",
+    "size_bytes": 2385522,
+    "sha256": "74c676b891c9ce1bfb0a5724ec0403f2b4497cecf6ac867cf7ec5bf2678e3eea"
+  },
+  {
+    "relative_path": "02_Synthetic_Departmental_Records\\Registration\\property_registration.csv",
+    "size_bytes": 634392,
+    "sha256": "00ee1c0fe476e6f954c7598972147511f1f32d560c42720d145c0be08f737c60"
+  },
+  {
+    "relative_path": "02_Synthetic_Departmental_Records\\RoR\\ror_records.csv",
+    "size_bytes": 1951050,
+    "sha256": "28bb7bbadd5985f30680b4d6b7aa6ba559fa268f5f48d7d8f2d2acba792f783c"
+  },
+  {
+    "relative_path": "03_ULPIN_Simulation\\ulpin_generator.py",
+    "size_bytes": 4410,
+    "sha256": "504dfe5c9d3b228df264cde6a6aaad10140f5023f8e6e274173566ad1b62d969"
+  },
+  {
+    "relative_path": "03_ULPIN_Simulation\\ulpin_records.csv",
+    "size_bytes": 1416549,
+    "sha256": "ee029f6166e90eb544058e599b0e17d8aa1dfe9fb1fea5e480fe0655551ebeba"
+  },
+  {
+    "relative_path": "03_ULPIN_Simulation\\ulpin_validation_report.json",
+    "size_bytes": 568,
+    "sha256": "63c2908038b3d749f789bfd65e7e3401d7cce95ea9a9cecce339e8adc2983de8"
+  },
+  {
+    "relative_path": "04_State_Mapping_Template\\field_mapping_rules.json",
+    "size_bytes": 14077,
+    "sha256": "009806b880339df6b99509637b2ed825622fd5becd5e942b438c5de2600721f6"
+  },
+  {
+    "relative_path": "04_State_Mapping_Template\\state_mapping_template.csv",
+    "size_bytes": 6745,
+    "sha256": "78ada5b58c53b30cd3d672f1de1d22a3a2dcfbb70d6bd56560673cee036df209"
+  },
+  {
+    "relative_path": "04_State_Mapping_Template\\state_mapping_template.xlsx",
+    "size_bytes": 8330,
+    "sha256": "546ecb5906a92abbe596ebacc482a06ea6529cddc4927806bc23f6011ac442c3"
+  },
+  {
+    "relative_path": "04_State_Mapping_Template\\state_schema_variations.md",
+    "size_bytes": 3964,
+    "sha256": "c184e41cb811c10ae9f0dadf0775496c153a583f23c7a4c006d5fc0224eb3c5e"
+  },
+  {
+    "relative_path": "05_Dataset_Inventory\\data_dictionary.csv",
+    "size_bytes": 5914,
+    "sha256": "4324cf546ef8632de6f7476da51b60f6f14567a0bef65b69f5ffd015c0aaf46e"
+  },
+  {
+    "relative_path": "05_Dataset_Inventory\\file_inventory.csv",
+    "size_bytes": 11792,
+    "sha256": "767a36337e300e6610daae015725cc91716bb397f972346879c769ec10554e86"
+  },
+  {
+    "relative_path": "05_Dataset_Inventory\\module1_dataset_inventory.xlsx",
+    "size_bytes": 567157,
+    "sha256": "b28ee3aab6d9732623e62941078128ed7651314bfe6b845bb14eaac34d9550a6"
+  },
+  {
+    "relative_path": "06_Initial_Data_Exploration\\data_exploration_report.md",
+    "size_bytes": 5639,
+    "sha256": "8e7c182b40f44d9c408cc064b01677f38d7e1d96b580522061a2f1a1a7437ec6"
+  },
+  {
+    "relative_path": "06_Initial_Data_Exploration\\dataset_summary.json",
+    "size_bytes": 2945,
+    "sha256": "4315ef94af61ca6e41a7d661460018a230298402d26cb1ed21a3dbbe1f360d70"
+  },
+  {
+    "relative_path": "06_Initial_Data_Exploration\\initial_data_exploration.py",
+    "size_bytes": 20568,
+    "sha256": "0486e7b9f8518f7ff72037f1a7ce4272262b394d47289dcfef76d34e772f1e98"
+  },
+  {
+    "relative_path": "06_Initial_Data_Exploration\\initial_exploration_report.xlsx",
+    "size_bytes": 8411,
+    "sha256": "03606708c8e1d22b66281a32350f2ef5d24a03f475fa1337c58bd735cf3ade7b"
+  },
+  {
+    "relative_path": "06_Initial_Data_Exploration\\charts\\departmental_records_distribution.png",
+    "size_bytes": 142652,
+    "sha256": "8e2482165f253c0aebd9c2e62e086b85bb5c9d833ff004b413360e6125f4b13d"
+  },
+  {
+    "relative_path": "06_Initial_Data_Exploration\\charts\\land_use_distribution.png",
+    "size_bytes": 140657,
+    "sha256": "b604f81b86044497790fb864219e306b990eb43723b98a877db28f95a48d655b"
+  },
+  {
+    "relative_path": "06_Initial_Data_Exploration\\charts\\ownership_distribution.png",
+    "size_bytes": 117834,
+    "sha256": "a7d86fad3f4350301ef13a2fef662c347000486a08a0501c16874875122651bf"
+  },
+  {
+    "relative_path": "06_Initial_Data_Exploration\\charts\\parcel_area_distribution.png",
+    "size_bytes": 84020,
+    "sha256": "4ce87dd6c416746e4b73a1817ad539f9bd5c4d8c4e510a663526fcce2259f5df"
+  },
+  {
+    "relative_path": "06_Initial_Data_Exploration\\charts\\parcels_by_district.png",
+    "size_bytes": 164717,
+    "sha256": "3ded2215d22f6d2105c68b980e99722729734237d3f082433239d44b8038daf2"
+  },
+  {
+    "relative_path": "06_Initial_Data_Exploration\\charts\\parcels_by_state.png",
+    "size_bytes": 78415,
+    "sha256": "ce9239f0060e7de0ff1b2c81ed689260c7c54dd9d9249d1b1f97cc14c4449385"
+  },
+  {
+    "relative_path": "07_Data_Quality\\data_quality_checks.py",
+    "size_bytes": 10885,
+    "sha256": "e6944a5b6d30ab483f6d270595d23a8e8547bdb07febbd665997e9d36ee3e078"
+  },
+  {
+    "relative_path": "07_Data_Quality\\data_quality_report.json",
+    "size_bytes": 779,
+    "sha256": "14e51c725828145b82874b9057013ee09e238d6dd7b1b4ce53ab86e7ff8dfc69"
+  },
+  {
+    "relative_path": "07_Data_Quality\\data_quality_report.xlsx",
+    "size_bytes": 6467,
+    "sha256": "3e2551dcfcc62d32769ab496bfa033bb394a250bc3d26fa3540f313ab43629eb"
+  },
+  {
+    "relative_path": "07_Data_Quality\\validation_errors.csv",
+    "size_bytes": 158,
+    "sha256": "c6fff1e72d8fcdc2158d3f83d828bf764910f312ac69037be792b4a8d6c12608"
+  },
+  {
+    "relative_path": "08_Generation_Scripts\\individual_generation_scripts\\01_generate_administrative.py",
+    "size_bytes": 6778,
+    "sha256": "50413f0a414b5967b612ddd367d8d538653e85b52c5a4fbb7013f1e2d54a6829"
+  },
+  {
+    "relative_path": "08_Generation_Scripts\\individual_generation_scripts\\02_generate_parcels.py",
+    "size_bytes": 14425,
+    "sha256": "8871d94eb3884ec5a9f2c26711218caa31d8225c43740290f8f7ba761e43faed"
+  },
+  {
+    "relative_path": "08_Generation_Scripts\\individual_generation_scripts\\03_generate_survey_numbers.py",
+    "size_bytes": 3396,
+    "sha256": "cc3b8378cad37ceea242756bd3563927c9bb20d62ea0ba9abd3951d2512390c4"
+  },
+  {
+    "relative_path": "08_Generation_Scripts\\individual_generation_scripts\\04_generate_ulpin.py",
+    "size_bytes": 3274,
+    "sha256": "ca2f0e4179184ac41bb9713912c1def32062e096c66848240271cbaa34859736"
+  },
+  {
+    "relative_path": "08_Generation_Scripts\\individual_generation_scripts\\05_generate_land_use.py",
+    "size_bytes": 5675,
+    "sha256": "01ccb205daffb55b89f4f4a2c4c18f129102d9363c82be2dafdc93fdf5b30e7b"
+  },
+  {
+    "relative_path": "08_Generation_Scripts\\individual_generation_scripts\\06_generate_roads.py",
+    "size_bytes": 9027,
+    "sha256": "5d4668906da0765a22027607154f8b3f25a34b438346be20e8559d9bceddd705"
+  },
+  {
+    "relative_path": "08_Generation_Scripts\\individual_generation_scripts\\07_generate_water_bodies.py",
+    "size_bytes": 7751,
+    "sha256": "5c3d0dfe7f232985e08498d1f5bd3d72b5fff5430f15db07f03f2ab621ec7bc3"
+  },
+  {
+    "relative_path": "08_Generation_Scripts\\individual_generation_scripts\\08_generate_utilities.py",
+    "size_bytes": 8182,
+    "sha256": "6ed84eb69e0d22e5b2d184dc52a86b4852763c97db978a6a055946ad9407eb67"
+  },
+  {
+    "relative_path": "08_Generation_Scripts\\individual_generation_scripts\\09_generate_ownership.py",
+    "size_bytes": 10093,
+    "sha256": "85e79df75578b48bd037189828516b8c36516d025f6425561b3369969f679464"
+  },
+  {
+    "relative_path": "08_Generation_Scripts\\individual_generation_scripts\\10_generate_ror.py",
+    "size_bytes": 6271,
+    "sha256": "a7eccaf280c66d9dd2acfd35bef860a300f739311da19be01ffc4f032857dd28"
+  },
+  {
+    "relative_path": "08_Generation_Scripts\\individual_generation_scripts\\11_generate_registration.py",
+    "size_bytes": 4941,
+    "sha256": "6edf756f25e1ed153535e07447e7926efe5714b7e1c032d245f6280256a245a8"
+  },
+  {
+    "relative_path": "08_Generation_Scripts\\individual_generation_scripts\\12_generate_property_tax.py",
+    "size_bytes": 4728,
+    "sha256": "84c63d1b645e8c59fe767c8e2070d16ba9aa265e4bf5edee8c33b565c6fcb759"
+  },
+  {
+    "relative_path": "08_Generation_Scripts\\individual_generation_scripts\\13_generate_mortgages.py",
+    "size_bytes": 3889,
+    "sha256": "ed2dddd76ef704eb5ab3307327522647771ae069e158c820c549479daa08e132"
+  },
+  {
+    "relative_path": "08_Generation_Scripts\\individual_generation_scripts\\14_generate_building_permits.py",
+    "size_bytes": 5296,
+    "sha256": "84318fb618ab9f8e79287b105143bfd568399006d31a5c5dda5ffc7aaac791e7"
+  },
+  {
+    "relative_path": "08_Generation_Scripts\\individual_generation_scripts\\15_generate_land_restrictions.py",
+    "size_bytes": 5509,
+    "sha256": "94d083099607ead38e859ac3415f09df59e7f8f7f5911abe65a63b54df1ad10a"
+  },
+  {
+    "relative_path": "08_Generation_Scripts\\individual_generation_scripts\\16_generate_audit_history.py",
+    "size_bytes": 4781,
+    "sha256": "dfeed3a83af2a36c9cfda93c38b396db18047b2455e1c66e4935891b67d404d0"
+  },
+  {
+    "relative_path": "08_Generation_Scripts\\individual_generation_scripts\\17_generate_state_mapping.py",
+    "size_bytes": 20241,
+    "sha256": "7a8f39f5a797ba3d1310c8cc5e8e781dc9491fd5e2484d88d9f6568568674087"
+  },
+  {
+    "relative_path": "08_Generation_Scripts\\individual_generation_scripts\\18_generate_source_log.py",
+    "size_bytes": 17090,
+    "sha256": "03ea347c1fd6341b0cb9ab63ae9aa38b45d3d120057d2d360855a03ff3f2bbba"
+  },
+  {
+    "relative_path": "08_Generation_Scripts\\individual_generation_scripts\\19_generate_dataset_inventory.py",
+    "size_bytes": 25668,
+    "sha256": "eedc18a6442605e5b9db786ac0c1a66e0b6e652ab2fd2fac1ed30741bc5df97c"
+  },
+  {
+    "relative_path": "08_Generation_Scripts\\individual_generation_scripts\\19_run_initial_exploration.py",
+    "size_bytes": 388,
+    "sha256": "3e5057bf6d29603c8399ae9423be7d17181e6a566487428d495c315d8487afcb"
+  },
+  {
+    "relative_path": "08_Generation_Scripts\\individual_generation_scripts\\20_run_data_quality_checks.py",
+    "size_bytes": 370,
+    "sha256": "a6eb3b489632de64f837129811e999e7345103e43dd6248bd54a317f8496d992"
+  },
+  {
+    "relative_path": "08_Generation_Scripts\\logs\\generation_pipeline.log",
+    "size_bytes": 5090,
+    "sha256": "157e1f1fa7966a892c133f5fb3519c977e598aebf1b66544b3ba5ddb7560759f"
+  },
+  {
+    "relative_path": "docs\\Dataset_Data_Dictionary.md",
+    "size_bytes": 14477,
+    "sha256": "09767bab53396971fb125372493473f78bb97a9c8839cc5329777c68a8a0adcd"
+  },
+  {
+    "relative_path": "docs\\Dataset_Provenance_Report.md",
+    "size_bytes": 5089,
+    "sha256": "baa62b98d97237688c79dba3d370e825a111ce8b318f7a3ebae5770c3769a3d3"
+  },
+  {
+    "relative_path": "docs\\Module1_Completion_Report.md",
+    "size_bytes": 7806,
+    "sha256": "645802d464e076459318c19996ca8c1ddf95cfd7d018d37f29e7ab05286e7566"
+  },
+  {
+    "relative_path": "docs\\Module1_Technical_Documentation.md",
+    "size_bytes": 15345,
+    "sha256": "c6ece69b7a12e9d2c38972bdbd814cb849486c3c8bbeb1b13864210870621a88"
+  }
+]

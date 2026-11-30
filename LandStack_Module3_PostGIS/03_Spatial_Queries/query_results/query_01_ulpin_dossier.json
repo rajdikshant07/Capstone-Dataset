@@ -1,0 +1,159 @@
+{
+  "ulpin": "2701001V3EFULB",
+  "parcel_id": "PRCL_27_01_001_0001",
+  "location": {
+    "state": "Maharashtra",
+    "district": "Pune",
+    "village": "Wagholi",
+    "survey_number": "Gat No. 1",
+    "sub_survey_number": "2"
+  },
+  "dimensions": {
+    "recorded_area_sq_m": 3532.91,
+    "area_hectares": 0.3533,
+    "perimeter_m": 250.75,
+    "centroid": {
+      "lat": 18.565503,
+      "lon": 73.938913
+    }
+  },
+  "land_use": {
+    "land_use_id": "LU_MH_000001",
+    "parcel_id": "PRCL_27_01_001_0001",
+    "simulated_ulpin": "2701001V3EFULB",
+    "state_id": "MH",
+    "state_name": "Maharashtra",
+    "district_id": "MH_PUN",
+    "district_name": "Pune",
+    "village_id": "VIL_MH_PUN_001",
+    "village_name": "Wagholi",
+    "land_use_category": "Built-up Area",
+    "land_use_subcategory": "Commercial Retail & Market Yard",
+    "parcel_category": "Commercial",
+    "classification_year": 2024,
+    "classification_source": "Simulated Multi-Spectral Optical Satellite Classification (Sentinel-2 10m L2A Simulation)",
+    "confidence_score": 0.863,
+    "area_sq_m": 3532.91,
+    "area_hectares": 0.3533,
+    "data_status": "SYNTHETIC",
+    "provenance": "Simulated raster-to-cadastral zonal aggregation for Land Stack Module 1"
+  },
+  "owners": [
+    {
+      "owner_id": "OWN_MH_000001",
+      "parcel_id": "PRCL_27_01_001_0001",
+      "simulated_ulpin": "2701001V3EFULB",
+      "owner_name": "Ashok Shinde",
+      "ownership_type": "Joint",
+      "ownership_percentage": 50.0,
+      "fictional_address": "Plot 54, Near Shivaji Chowk, Wagholi, Pune, Maharashtra - 411001",
+      "state_id": "MH",
+      "district_id": "MH_PUN",
+      "village_id": "VIL_MH_PUN_001",
+      "acquisition_date": "2010-04-19",
+      "ownership_status": "Active",
+      "data_status": "SYNTHETIC",
+      "provenance": "Synthetic joint co-ownership fractional title"
+    },
+    {
+      "owner_id": "OWN_MH_000002",
+      "parcel_id": "PRCL_27_01_001_0001",
+      "simulated_ulpin": "2701001V3EFULB",
+      "owner_name": "Savita Shinde",
+      "ownership_type": "Joint",
+      "ownership_percentage": 50.0,
+      "fictional_address": "Plot 26, Near Shivaji Chowk, Wagholi, Pune, Maharashtra - 411001",
+      "state_id": "MH",
+      "district_id": "MH_PUN",
+      "village_id": "VIL_MH_PUN_001",
+      "acquisition_date": "2010-04-19",
+      "ownership_status": "Active",
+      "data_status": "SYNTHETIC",
+      "provenance": "Synthetic joint co-ownership fractional title"
+    }
+  ],
+  "ror_records": [
+    {
+      "ror_id": "ROR_MH_000001",
+      "parcel_id": "PRCL_27_01_001_0001",
+      "simulated_ulpin": "2701001V3EFULB",
+      "survey_number": "Gat No. 1",
+      "sub_survey_number": "2",
+      "primary_owner_id": "OWN_MH_000001",
+      "land_classification": "Non-Agricultural (Akarani Form 8A)",
+      "cultivation_details": "Non-Cultivable / Non-Agricultural (NA)",
+      "irrigation_status": "Municipal / Commercial Connection",
+      "tenure_type": "Occupant Class I (Bhogavatdar Varg-1)",
+      "state_ror_extract_type": "7/12 Extract (Saat-Baara)",
+      "state_specific_metadata": "Khata No: 755, Pot-Kharaba: 0.02 Ha, Mutation Entry (Ferfar): #1609",
+      "record_year": 2024,
+      "record_status": "Certified",
+      "data_status": "SYNTHETIC",
+      "provenance": "Synthetic computerized land record extract for Land Stack"
+    }
+  ],
+  "mortgages": [],
+  "property_tax": [
+    {
+      "tax_id": "TAX_MH_0000001",
+      "parcel_id": "PRCL_27_01_001_0001",
+      "simulated_ulpin": "2701001V3EFULB",
+      "financial_year": "2023-2024",
+      "taxable_value_inr": 29765412.7,
+      "tax_amount_inr": 178684.24,
+      "penalty_inr": 0.0,
+      "total_payable_inr": 178684.24,
+      "payment_status": "Paid",
+      "payment_date": "2023-07-09",
+      "tax_authority": "Pune Urban Development Authority / Municipal Council",
+      "data_status": "SYNTHETIC",
+      "provenance": "Synthetic municipal / panchayat property tax assessment"
+    },
+    {
+      "tax_id": "TAX_MH_0005251",
+      "parcel_id": "PRCL_27_01_001_0001",
+      "simulated_ulpin": "2701001V3EFULB",
+      "financial_year": "2024-2025",
+      "taxable_value_inr": 28806073.06,
+      "tax_amount_inr": 147016.53,
+      "penalty_inr": 0.0,
+      "total_payable_inr": 147016.53,
+      "payment_status": "Paid",
+      "payment_date": "2024-05-25",
+      "tax_authority": "Pune Urban Development Authority / Municipal Council",
+      "data_status": "SYNTHETIC",
+      "provenance": "Synthetic municipal / panchayat property tax assessment"
+    }
+  ],
+  "geojson_geometry": {
+    "type": "Polygon",
+    "coordinates": [
+      [
+        [
+          73.93856293648928,
+          18.565732344835805
+        ],
+        [
+          73.93860237748119,
+          18.56573324747163
+        ],
+        [
+          73.93940638510138,
+          18.565649273407598
+        ],
+        [
+          73.93912351748203,
+          18.565252915567314
+        ],
+        [
+          73.93853090399863,
+          18.565326472668797
+        ],
+        [
+          73.93856293648928,
+          18.565732344835805
+        ]
+      ]
+    ]
+  }
+}

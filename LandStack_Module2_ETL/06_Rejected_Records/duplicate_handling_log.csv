@@ -1,0 +1,19 @@
+dataset_name,record_count,exact_duplicates,identifier_duplicates,spatial_duplicates,action_taken,domain_relationship_rule,timestamp
+states,3,0,0,0,PRESERVED_AS_VALID,Strict 1:1 entity constraint enforced,2026-11-03T00:59:58.969555
+districts,15,0,0,0,PRESERVED_AS_VALID,Strict 1:1 entity constraint enforced,2026-11-03T00:59:58.979718
+villages,75,0,0,0,PRESERVED_AS_VALID,Strict 1:1 entity constraint enforced,2026-11-03T00:59:58.995823
+parcels,5250,0,0,0,PRESERVED_AS_VALID,Strict 1:1 entity constraint enforced,2026-11-03T00:59:59.526800
+land_use,5250,0,0,0,PRESERVED_AS_VALID,Strict 1:1 entity constraint enforced,2026-11-03T01:00:00.001911
+roads,375,0,0,0,PRESERVED_AS_VALID,Strict 1:1 entity constraint enforced,2026-11-03T01:00:00.045895
+water_bodies,105,0,0,0,PRESERVED_AS_VALID,Strict 1:1 entity constraint enforced,2026-11-03T01:00:00.071002
+utilities,900,0,0,0,PRESERVED_AS_VALID,Multiple utility lines or poles intersecting the same parcel are legitimate infrastructure.,2026-11-03T01:00:00.132818
+land_restrictions,450,0,0,0,PRESERVED_AS_VALID,Strict 1:1 entity constraint enforced,2026-11-03T01:00:00.189074
+survey_numbers,5250,0,0,0,PRESERVED_AS_VALID,Strict 1:1 entity constraint enforced,2026-11-03T01:00:00.225076
+ulpin_records,5250,0,0,0,PRESERVED_AS_VALID,Strict 1:1 entity constraint enforced,2026-11-03T01:00:00.262086
+ownership_records,6748,0,0,0,PRESERVED_AS_VALID,Multiple co-owners for joint property shares per parcel_id are legitimate.,2026-11-03T01:00:00.314789
+ror_records,5250,0,0,0,PRESERVED_AS_VALID,Strict 1:1 entity constraint enforced,2026-11-03T01:00:00.368798
+property_registration,2500,0,0,0,PRESERVED_AS_VALID,Historical conveyances / deed transactions per parcel are legitimate historical events.,2026-11-03T01:00:00.392313
+property_tax,10500,0,0,0,PRESERVED_AS_VALID,Multi-year assessments (2 financial years per parcel) are legitimate longitudinal records.,2026-11-03T01:00:00.470515
+mortgages_encumbrances,1250,0,0,0,PRESERVED_AS_VALID,Strict 1:1 entity constraint enforced,2026-11-03T01:00:00.487528
+building_permits,950,0,0,0,PRESERVED_AS_VALID,Multiple permit applications across project phases are legitimate.,2026-11-03T01:00:00.502526
+audit_history,3500,0,0,0,PRESERVED_AS_VALID,Sequential chronological audit events per parcel are legitimate mutation ledgers.,2026-11-03T01:00:00.534525

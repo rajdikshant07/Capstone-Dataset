@@ -1,0 +1,12 @@
+# Land Stack - Module 2: ETL, Data Cleaning, Geospatial Validation and Integration
+# Python Package Dependencies
+
+pandas>=2.0.0
+geopandas>=0.14.0
+shapely>=2.0.0
+pyproj>=3.6.0
+openpyxl>=3.1.0
+matplotlib>=3.7.0
+numpy>=1.24.0
+faker>=19.0.0
+pyogrio>=0.7.0

@@ -1,0 +1,187 @@
+{
+  "dataset_name": "survey_numbers",
+  "input_path": "D:\\Study And Work\\College\\Seventh Semester\\Capstone\\MyRole\\MODULE_1_FREEZE\\01_Data_Acquisition\\Survey_Records\\survey_numbers.csv",
+  "file_format": "csv",
+  "category": "tabular",
+  "file_size_bytes": 1110453,
+  "file_size_kb": 1084.43,
+  "record_count": 5250,
+  "column_count": 14,
+  "primary_id_column": "survey_id",
+  "unique_id_count": 5250,
+  "id_duplicate_count": 0,
+  "exact_duplicate_rows": 0,
+  "total_null_cells": 0,
+  "overall_null_percentage": 0.0,
+  "geospatial_profile": null,
+  "columns": {
+    "survey_id": {
+      "data_type": "str",
+      "null_count": 0,
+      "null_percentage": 0.0,
+      "unique_values_count": 5250,
+      "top_frequencies": {
+        "SRV_MH_000001": 1,
+        "SRV_MH_000002": 1,
+        "SRV_MH_000003": 1,
+        "SRV_MH_000004": 1,
+        "SRV_MH_000005": 1
+      }
+    },
+    "survey_number": {
+      "data_type": "str",
+      "null_count": 0,
+      "null_percentage": 0.0,
+      "unique_values_count": 68,
+      "top_frequencies": {
+        "Khasra No. 1": 200,
+        "Khasra No. 2": 200,
+        "Khasra No. 3": 200,
+        "Khasra No. 4": 200,
+        "Khasra No. 5": 200
+      }
+    },
+    "sub_survey_number": {
+      "data_type": "str",
+      "null_count": 0,
+      "null_percentage": 0.0,
+      "unique_values_count": 13,
+      "top_frequencies": {
+        "P2": 875,
+        "P1": 875,
+        "2": 600,
+        "3": 575,
+        "1": 575
+      }
+    },
+    "full_survey_reference": {
+      "data_type": "str",
+      "null_count": 0,
+      "null_percentage": 0.0,
+      "unique_values_count": 210,
+      "top_frequencies": {
+        "Gat No. 1/2": 25,
+        "Gat No. 1/3": 25,
+        "Gat No. 1/1": 25,
+        "Gat No. 2/2": 25,
+        "Gat No. 2/3": 25
+      }
+    },
+    "parcel_id": {
+      "data_type": "str",
+      "null_count": 0,
+      "null_percentage": 0.0,
+      "unique_values_count": 5250,
+      "top_frequencies": {
+        "PRCL_27_01_001_0001": 1,
+        "PRCL_27_01_001_0002": 1,
+        "PRCL_27_01_001_0003": 1,
+        "PRCL_27_01_001_0004": 1,
+        "PRCL_27_01_001_0005": 1
+      }
+    },
+    "simulated_ulpin": {
+      "data_type": "str",
+      "null_count": 0,
+      "null_percentage": 0.0,
+      "unique_values_count": 5250,
+      "top_frequencies": {
+        "2701001V3EFULB": 1,
+        "2701001SAZFP1Z": 1,
+        "27010018WEN8HH": 1,
+        "2701001G5UO788": 1,
+        "270100184C5NWK": 1
+      }
+    },
+    "village_id": {
+      "data_type": "str",
+      "null_count": 0,
+      "null_percentage": 0.0,
+      "unique_values_count": 75,
+      "top_frequencies": {
+        "VIL_MH_PUN_001": 70,
+        "VIL_MH_PUN_002": 70,
+        "VIL_MH_PUN_003": 70,
+        "VIL_MH_PUN_004": 70,
+        "VIL_MH_PUN_005": 70
+      }
+    },
+    "district_id": {
+      "data_type": "str",
+      "null_count": 0,
+      "null_percentage": 0.0,
+      "unique_values_count": 15,
+      "top_frequencies": {
+        "MH_PUN": 350,
+        "MH_NAG": 350,
+        "MH_NSK": 350,
+        "MH_CSN": 350,
+        "MH_KOL": 350
+      }
+    },
+    "state_id": {
+      "data_type": "str",
+      "null_count": 0,
+      "null_percentage": 0.0,
+      "unique_values_count": 3,
+      "top_frequencies": {
+        "MH": 1750,
+        "PB": 1750,
+        "GJ": 1750
+      }
+    },
+    "survey_year": {
+      "data_type": "int64",
+      "null_count": 0,
+      "null_percentage": 0.0,
+      "unique_values_count": 6,
+      "min": 2018.0,
+      "max": 2023.0,
+      "mean": 2020.5291,
+      "std": 1.7084
+    },
+    "survey_type": {
+      "data_type": "str",
+      "null_count": 0,
+      "null_percentage": 0.0,
+      "unique_values_count": 8,
+      "top_frequencies": {
+        "Settlement Survey Revision": 1057,
+        "Re-survey Project (DGPS)": 970,
+        "Consolidation Survey (Murabba Bandi)": 955,
+        "Cadastral Resurvey (ETS/DGPS)": 899,
+        "City Survey Cadastral Mapping": 441
+      }
+    },
+    "survey_status": {
+      "data_type": "str",
+      "null_count": 0,
+      "null_percentage": 0.0,
+      "unique_values_count": 4,
+      "top_frequencies": {
+        "Settled": 3665,
+        "Finalized": 1055,
+        "Promulgated": 386,
+        "Under Verification": 144
+      }
+    },
+    "data_status": {
+      "data_type": "str",
+      "null_count": 0,
+      "null_percentage": 0.0,
+      "unique_values_count": 1,
+      "top_frequencies": {
+        "SYNTHETIC": 5250
+      }
+    },
+    "provenance": {
+      "data_type": "str",
+      "null_count": 0,
+      "null_percentage": 0.0,
+      "unique_values_count": 1,
+      "top_frequencies": {
+        "Simulated cadastral survey reference for Land Stack": 5250
+      }
+    }
+  }
+}

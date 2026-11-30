@@ -1,0 +1,163 @@
+{
+  "dataset_name": "property_tax",
+  "input_path": "D:\\Study And Work\\College\\Seventh Semester\\Capstone\\MyRole\\MODULE_1_FREEZE\\02_Synthetic_Departmental_Records\\Property_Tax\\property_tax.csv",
+  "file_format": "csv",
+  "category": "tabular",
+  "file_size_bytes": 2385522,
+  "file_size_kb": 2329.61,
+  "record_count": 10500,
+  "column_count": 13,
+  "primary_id_column": "tax_id",
+  "unique_id_count": 10500,
+  "id_duplicate_count": 0,
+  "exact_duplicate_rows": 0,
+  "total_null_cells": 2066,
+  "overall_null_percentage": 1.514,
+  "geospatial_profile": null,
+  "columns": {
+    "tax_id": {
+      "data_type": "str",
+      "null_count": 0,
+      "null_percentage": 0.0,
+      "unique_values_count": 10500,
+      "top_frequencies": {
+        "TAX_MH_0000001": 1,
+        "TAX_MH_0000002": 1,
+        "TAX_MH_0000003": 1,
+        "TAX_MH_0000004": 1,
+        "TAX_MH_0000005": 1
+      }
+    },
+    "parcel_id": {
+      "data_type": "str",
+      "null_count": 0,
+      "null_percentage": 0.0,
+      "unique_values_count": 5250,
+      "top_frequencies": {
+        "PRCL_27_01_001_0001": 2,
+        "PRCL_27_01_001_0002": 2,
+        "PRCL_27_01_001_0003": 2,
+        "PRCL_27_01_001_0004": 2,
+        "PRCL_27_01_001_0005": 2
+      }
+    },
+    "simulated_ulpin": {
+      "data_type": "str",
+      "null_count": 0,
+      "null_percentage": 0.0,
+      "unique_values_count": 5250,
+      "top_frequencies": {
+        "2701001V3EFULB": 2,
+        "2701001SAZFP1Z": 2,
+        "27010018WEN8HH": 2,
+        "2701001G5UO788": 2,
+        "270100184C5NWK": 2
+      }
+    },
+    "financial_year": {
+      "data_type": "str",
+      "null_count": 0,
+      "null_percentage": 0.0,
+      "unique_values_count": 2,
+      "top_frequencies": {
+        "2023-2024": 5250,
+        "2024-2025": 5250
+      }
+    },
+    "taxable_value_inr": {
+      "data_type": "float64",
+      "null_count": 0,
+      "null_percentage": 0.0,
+      "unique_values_count": 10500,
+      "min": 22758.56,
+      "max": 1763801560.66,
+      "mean": 128564636.8921,
+      "std": 182265176.7283
+    },
+    "tax_amount_inr": {
+      "data_type": "float64",
+      "null_count": 0,
+      "null_percentage": 0.0,
+      "unique_values_count": 6951,
+      "min": 124.78,
+      "max": 250000.0,
+      "mean": 128629.4762,
+      "std": 99475.159
+    },
+    "penalty_inr": {
+      "data_type": "float64",
+      "null_count": 0,
+      "null_percentage": 0.0,
+      "unique_values_count": 575,
+      "min": 0.0,
+      "max": 30000.0,
+      "mean": 1239.2129,
+      "std": 5403.3689
+    },
+    "total_payable_inr": {
+      "data_type": "float64",
+      "null_count": 0,
+      "null_percentage": 0.0,
+      "unique_values_count": 6952,
+      "min": 124.78,
+      "max": 280000.0,
+      "mean": 129868.6892,
+      "std": 100587.6624
+    },
+    "payment_status": {
+      "data_type": "str",
+      "null_count": 0,
+      "null_percentage": 0.0,
+      "unique_values_count": 3,
+      "top_frequencies": {
+        "Paid": 8434,
+        "Unpaid": 1200,
+        "Overdue": 866
+      }
+    },
+    "payment_date": {
+      "data_type": "str",
+      "null_count": 2066,
+      "null_percentage": 19.68,
+      "unique_values_count": 336,
+      "top_frequencies": {
+        "nan": 2066,
+        "2023-10-13": 43,
+        "2023-05-08": 43,
+        "2023-10-16": 41,
+        "2023-10-17": 41
+      }
+    },
+    "tax_authority": {
+      "data_type": "str",
+      "null_count": 0,
+      "null_percentage": 0.0,
+      "unique_values_count": 90,
+      "top_frequencies": {
+        "Kolhapur Urban Development Authority / Municipal Council": 460,
+        "Nagpur Urban Development Authority / Municipal Council": 450,
+        "Amritsar Urban Development Authority / Municipal Council": 444,
+        "Surat Urban Development Authority / Municipal Council": 444,
+        "Rajkot Urban Development Authority / Municipal Council": 444
+      }
+    },
+    "data_status": {
+      "data_type": "str",
+      "null_count": 0,
+      "null_percentage": 0.0,
+      "unique_values_count": 1,
+      "top_frequencies": {
+        "SYNTHETIC": 10500
+      }
+    },
+    "provenance": {
+      "data_type": "str",
+      "null_count": 0,
+      "null_percentage": 0.0,
+      "unique_values_count": 1,
+      "top_frequencies": {
+        "Synthetic municipal / panchayat property tax assessment": 10500
+      }
+    }
+  }
+}

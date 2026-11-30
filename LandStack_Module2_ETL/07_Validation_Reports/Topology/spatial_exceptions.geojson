@@ -1,0 +1,43 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "layer": "villages",
+        "feature_id": "VIL_GJ_RJT_004",
+        "village_name": "Dhoraji",
+        "district_id": "GJ_RJT",
+        "error_category": "HIERARCHY_CONTAINMENT_BREACH",
+        "distance_to_district_deg": 0.014
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              70.64020000000001,
+              22.0379
+            ],
+            [
+              70.64020000000001,
+              22.069899999999997
+            ],
+            [
+              70.6042,
+              22.069899999999997
+            ],
+            [
+              70.6042,
+              22.0379
+            ],
+            [
+              70.64020000000001,
+              22.0379
+            ]
+          ]
+        ]
+      }
+    }
+  ]
+}

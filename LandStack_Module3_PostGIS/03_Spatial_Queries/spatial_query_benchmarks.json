@@ -1,0 +1,78 @@
+{
+  "suite_name": "Land Stack Production Spatial Queries",
+  "total_queries": 10,
+  "total_suite_runtime_seconds": 0.3,
+  "avg_query_latency_ms": 29.84,
+  "benchmarks": [
+    {
+      "query_id": "Q01",
+      "title": "Single-Window ULPIN Identity Search & 360\u00b0 Cadastre Dossier",
+      "records_returned": 1,
+      "execution_time_ms": 20.06,
+      "output_file": "query_01_ulpin_dossier.json"
+    },
+    {
+      "query_id": "Q02",
+      "title": "Utility Infrastructure Proximity Buffer Analysis (ST_DWithin 50m)",
+      "records_returned": 0,
+      "execution_time_ms": 25.05,
+      "output_file": "query_02_utility_buffer_proximity.csv"
+    },
+    {
+      "query_id": "Q03",
+      "title": "Statutory Restriction Overlay Intersection (ST_Intersects)",
+      "records_returned": 0,
+      "execution_time_ms": 28.58,
+      "output_file": "query_03_statutory_restriction_overlay.csv"
+    },
+    {
+      "query_id": "Q04",
+      "title": "Geodetic Ellipsoidal Area Discrepancy Detection (> 2% error)",
+      "records_returned": 0,
+      "execution_time_ms": 109.32,
+      "output_file": "query_04_area_discrepancy.csv"
+    },
+    {
+      "query_id": "Q05",
+      "title": "Multi-Jurisdictional District Land Use Aggregation",
+      "records_returned": 120,
+      "execution_time_ms": 18.57,
+      "output_file": "query_05_district_land_use.csv"
+    },
+    {
+      "query_id": "Q06",
+      "title": "Financial Due Diligence & Bank Mortgage Lien Clearance",
+      "records_returned": 0,
+      "execution_time_ms": 9.54,
+      "output_file": "query_06_bank_mortgage_clearance.csv"
+    },
+    {
+      "query_id": "Q07",
+      "title": "Road Access & Connectivity Analysis (Landlocked Parcels)",
+      "records_returned": 35,
+      "execution_time_ms": 18.1,
+      "output_file": "query_07_landlocked_parcels.csv"
+    },
+    {
+      "query_id": "Q08",
+      "title": "Village Cadastral Boundary Enclosure Validation (ST_Within)",
+      "records_returned": 50,
+      "execution_time_ms": 46.6,
+      "output_file": "query_08_village_enclosure_validation.csv"
+    },
+    {
+      "query_id": "Q09",
+      "title": "Spatial Density & Building Permit Absorption Analysis",
+      "records_returned": 25,
+      "execution_time_ms": 19.61,
+      "output_file": "query_09_building_permit_density.csv"
+    },
+    {
+      "query_id": "Q10",
+      "title": "Cadastral Mutation History & Temporal Audit Trail",
+      "records_returned": 10,
+      "execution_time_ms": 2.97,
+      "output_file": "query_10_mutation_audit_trail.json"
+    }
+  ]
+}

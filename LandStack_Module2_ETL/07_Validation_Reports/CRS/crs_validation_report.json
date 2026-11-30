@@ -1,0 +1,257 @@
+{
+  "stage": "08_transform_crs",
+  "execution_timestamp": "2026-11-03T01:00:13.643648",
+  "elapsed_seconds": 0.89,
+  "interchange_standard": "EPSG:4326",
+  "state_projected_crs_standards": {
+    "Maharashtra": {
+      "primary": "EPSG:32643",
+      "eastern": "EPSG:32644",
+      "description": "UTM Zone 43N / 44N for precise metric cadastral measurements in Maharashtra"
+    },
+    "Punjab": {
+      "primary": "EPSG:32643",
+      "description": "UTM Zone 43N for cadastral metrics in Punjab"
+    },
+    "Gujarat": {
+      "primary": "EPSG:32643",
+      "description": "UTM Zone 43N for cadastral metrics in Gujarat"
+    }
+  },
+  "datasets": {
+    "states": {
+      "source_crs": "EPSG:4326",
+      "is_epsg4326": true,
+      "bounding_box": [
+        70.3522,
+        16.285,
+        79.5382,
+        32.054
+      ],
+      "bounds_valid": true,
+      "state_utm_mapping": {
+        "Maharashtra": {
+          "primary": "EPSG:32643",
+          "eastern": "EPSG:32644",
+          "description": "UTM Zone 43N / 44N for precise metric cadastral measurements in Maharashtra"
+        },
+        "Punjab": {
+          "primary": "EPSG:32643",
+          "description": "UTM Zone 43N for cadastral metrics in Punjab"
+        },
+        "Gujarat": {
+          "primary": "EPSG:32643",
+          "description": "UTM Zone 43N for cadastral metrics in Gujarat"
+        }
+      }
+    },
+    "districts": {
+      "source_crs": "EPSG:4326",
+      "is_epsg4326": true,
+      "bounding_box": [
+        70.5522,
+        16.485,
+        79.3382,
+        31.854
+      ],
+      "bounds_valid": true,
+      "state_utm_mapping": {
+        "Maharashtra": {
+          "primary": "EPSG:32643",
+          "eastern": "EPSG:32644",
+          "description": "UTM Zone 43N / 44N for precise metric cadastral measurements in Maharashtra"
+        },
+        "Punjab": {
+          "primary": "EPSG:32643",
+          "description": "UTM Zone 43N for cadastral metrics in Punjab"
+        },
+        "Gujarat": {
+          "primary": "EPSG:32643",
+          "description": "UTM Zone 43N for cadastral metrics in Gujarat"
+        }
+      }
+    },
+    "villages": {
+      "source_crs": "EPSG:4326",
+      "is_epsg4326": true,
+      "bounding_box": [
+        70.6042,
+        16.549,
+        79.1962,
+        31.8
+      ],
+      "bounds_valid": true,
+      "state_utm_mapping": {
+        "Maharashtra": {
+          "primary": "EPSG:32643",
+          "eastern": "EPSG:32644",
+          "description": "UTM Zone 43N / 44N for precise metric cadastral measurements in Maharashtra"
+        },
+        "Punjab": {
+          "primary": "EPSG:32643",
+          "description": "UTM Zone 43N for cadastral metrics in Punjab"
+        },
+        "Gujarat": {
+          "primary": "EPSG:32643",
+          "description": "UTM Zone 43N for cadastral metrics in Gujarat"
+        }
+      }
+    },
+    "parcels": {
+      "source_crs": "EPSG:4326",
+      "is_epsg4326": true,
+      "bounding_box": [
+        70.6122,
+        16.556,
+        79.1882,
+        31.793
+      ],
+      "bounds_valid": true,
+      "state_utm_mapping": {
+        "Maharashtra": {
+          "primary": "EPSG:32643",
+          "eastern": "EPSG:32644",
+          "description": "UTM Zone 43N / 44N for precise metric cadastral measurements in Maharashtra"
+        },
+        "Punjab": {
+          "primary": "EPSG:32643",
+          "description": "UTM Zone 43N for cadastral metrics in Punjab"
+        },
+        "Gujarat": {
+          "primary": "EPSG:32643",
+          "description": "UTM Zone 43N for cadastral metrics in Gujarat"
+        }
+      }
+    },
+    "land_use": {
+      "source_crs": "EPSG:4326",
+      "is_epsg4326": true,
+      "bounding_box": [
+        70.6122,
+        16.556,
+        79.1882,
+        31.793
+      ],
+      "bounds_valid": true,
+      "state_utm_mapping": {
+        "Maharashtra": {
+          "primary": "EPSG:32643",
+          "eastern": "EPSG:32644",
+          "description": "UTM Zone 43N / 44N for precise metric cadastral measurements in Maharashtra"
+        },
+        "Punjab": {
+          "primary": "EPSG:32643",
+          "description": "UTM Zone 43N for cadastral metrics in Punjab"
+        },
+        "Gujarat": {
+          "primary": "EPSG:32643",
+          "description": "UTM Zone 43N for cadastral metrics in Gujarat"
+        }
+      }
+    },
+    "roads": {
+      "source_crs": "EPSG:4326",
+      "is_epsg4326": true,
+      "bounding_box": [
+        70.5822,
+        16.5594,
+        79.3282,
+        31.7896
+      ],
+      "bounds_valid": true,
+      "state_utm_mapping": {
+        "Maharashtra": {
+          "primary": "EPSG:32643",
+          "eastern": "EPSG:32644",
+          "description": "UTM Zone 43N / 44N for precise metric cadastral measurements in Maharashtra"
+        },
+        "Punjab": {
+          "primary": "EPSG:32643",
+          "description": "UTM Zone 43N for cadastral metrics in Punjab"
+        },
+        "Gujarat": {
+          "primary": "EPSG:32643",
+          "description": "UTM Zone 43N for cadastral metrics in Gujarat"
+        }
+      }
+    },
+    "water_bodies": {
+      "source_crs": "EPSG:4326",
+      "is_epsg4326": true,
+      "bounding_box": [
+        70.6008,
+        16.525,
+        79.3096,
+        31.7854
+      ],
+      "bounds_valid": true,
+      "state_utm_mapping": {
+        "Maharashtra": {
+          "primary": "EPSG:32643",
+          "eastern": "EPSG:32644",
+          "description": "UTM Zone 43N / 44N for precise metric cadastral measurements in Maharashtra"
+        },
+        "Punjab": {
+          "primary": "EPSG:32643",
+          "description": "UTM Zone 43N for cadastral metrics in Punjab"
+        },
+        "Gujarat": {
+          "primary": "EPSG:32643",
+          "description": "UTM Zone 43N for cadastral metrics in Gujarat"
+        }
+      }
+    },
+    "utilities": {
+      "source_crs": "EPSG:4326",
+      "is_epsg4326": true,
+      "bounding_box": [
+        70.61343,
+        16.55694,
+        79.18574,
+        31.79131
+      ],
+      "bounds_valid": true,
+      "state_utm_mapping": {
+        "Maharashtra": {
+          "primary": "EPSG:32643",
+          "eastern": "EPSG:32644",
+          "description": "UTM Zone 43N / 44N for precise metric cadastral measurements in Maharashtra"
+        },
+        "Punjab": {
+          "primary": "EPSG:32643",
+          "description": "UTM Zone 43N for cadastral metrics in Punjab"
+        },
+        "Gujarat": {
+          "primary": "EPSG:32643",
+          "description": "UTM Zone 43N for cadastral metrics in Gujarat"
+        }
+      }
+    },
+    "land_restrictions": {
+      "source_crs": "EPSG:4326",
+      "is_epsg4326": true,
+      "bounding_box": [
+        70.6122,
+        16.55756,
+        79.18217,
+        31.79221
+      ],
+      "bounds_valid": true,
+      "state_utm_mapping": {
+        "Maharashtra": {
+          "primary": "EPSG:32643",
+          "eastern": "EPSG:32644",
+          "description": "UTM Zone 43N / 44N for precise metric cadastral measurements in Maharashtra"
+        },
+        "Punjab": {
+          "primary": "EPSG:32643",
+          "description": "UTM Zone 43N for cadastral metrics in Punjab"
+        },
+        "Gujarat": {
+          "primary": "EPSG:32643",
+          "description": "UTM Zone 43N for cadastral metrics in Gujarat"
+        }
+      }
+    }
+  }
+}

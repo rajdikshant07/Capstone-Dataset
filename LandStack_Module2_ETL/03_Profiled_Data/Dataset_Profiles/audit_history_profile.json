@@ -1,0 +1,167 @@
+{
+  "dataset_name": "audit_history",
+  "input_path": "D:\\Study And Work\\College\\Seventh Semester\\Capstone\\MyRole\\MODULE_1_FREEZE\\02_Synthetic_Departmental_Records\\Audit_History\\audit_history.csv",
+  "file_format": "csv",
+  "category": "tabular",
+  "file_size_bytes": 1159420,
+  "file_size_kb": 1132.25,
+  "record_count": 3500,
+  "column_count": 12,
+  "primary_id_column": "audit_id",
+  "unique_id_count": 3500,
+  "id_duplicate_count": 0,
+  "exact_duplicate_rows": 0,
+  "total_null_cells": 0,
+  "overall_null_percentage": 0.0,
+  "geospatial_profile": null,
+  "columns": {
+    "audit_id": {
+      "data_type": "str",
+      "null_count": 0,
+      "null_percentage": 0.0,
+      "unique_values_count": 3500,
+      "top_frequencies": {
+        "AUD_MH_0000001": 1,
+        "AUD_PB_0000002": 1,
+        "AUD_GJ_0000003": 1,
+        "AUD_PB_0000004": 1,
+        "AUD_PB_0000005": 1
+      }
+    },
+    "parcel_id": {
+      "data_type": "str",
+      "null_count": 0,
+      "null_percentage": 0.0,
+      "unique_values_count": 3500,
+      "top_frequencies": {
+        "PRCL_27_05_001_0038": 1,
+        "PRCL_03_03_004_0041": 1,
+        "PRCL_24_01_003_0008": 1,
+        "PRCL_03_03_001_0063": 1,
+        "PRCL_03_04_002_0033": 1
+      }
+    },
+    "simulated_ulpin": {
+      "data_type": "str",
+      "null_count": 0,
+      "null_percentage": 0.0,
+      "unique_values_count": 3500,
+      "top_frequencies": {
+        "2705001MPRQKBK": 1,
+        "0303004Y4TK4SG": 1,
+        "2401003SPM9RL4": 1,
+        "0303001UCV7HBA": 1,
+        "0304002FJR3OZL": 1
+      }
+    },
+    "operation_type": {
+      "data_type": "str",
+      "null_count": 0,
+      "null_percentage": 0.0,
+      "unique_values_count": 6,
+      "top_frequencies": {
+        "MUTATION_RECORDED": 608,
+        "RESTRICTION_NOTIFIED": 606,
+        "INSERT": 586,
+        "TAX_ASSESSED": 573,
+        "UPDATE": 573
+      }
+    },
+    "table_name": {
+      "data_type": "str",
+      "null_count": 0,
+      "null_percentage": 0.0,
+      "unique_values_count": 5,
+      "top_frequencies": {
+        "parcels": 1159,
+        "ownership_records": 608,
+        "land_restrictions": 606,
+        "property_tax": 573,
+        "mortgages_encumbrances": 554
+      }
+    },
+    "old_value": {
+      "data_type": "str",
+      "null_count": 0,
+      "null_percentage": 0.0,
+      "unique_values_count": 6,
+      "top_frequencies": {
+        "{'owner': 'Previous Titleholder', 'share': 100.0}": 608,
+        "{'legal_status': 'Clear'}": 606,
+        "N/A (Initial Record Creation)": 586,
+        "{'financial_year': '2022-2023'}": 573,
+        "{'land_type': 'Agricultural', 'land_use': 'Agricultural'}": 573
+      }
+    },
+    "new_value": {
+      "data_type": "str",
+      "null_count": 0,
+      "null_percentage": 0.0,
+      "unique_values_count": 6,
+      "top_frequencies": {
+        "{'owner': 'Registered Transferee', 'share': 100.0}": 608,
+        "{'restriction': 'Interim Injunction Order', 'status': 'Active'}": 606,
+        "{'status': 'Active', 'cadastre_ingestion': 'Phase-I'}": 586,
+        "{'financial_year': '2023-2024', 'revision': 'Annual Revision'}": 573,
+        "{'land_type': 'Non-Agricultural', 'land_use': 'Residential'}": 573
+      }
+    },
+    "modified_by": {
+      "data_type": "str",
+      "null_count": 0,
+      "null_percentage": 0.0,
+      "unique_values_count": 12,
+      "top_frequencies": {
+        "cir_inspector_surat": 319,
+        "sys_dlr_mahabhulekh": 312,
+        "patwari_patiala_east": 304,
+        "patwari_ldh_circle02": 299,
+        "talathi_pune_rev04": 298
+      }
+    },
+    "timestamp": {
+      "data_type": "str",
+      "null_count": 0,
+      "null_percentage": 0.0,
+      "unique_values_count": 3500,
+      "top_frequencies": {
+        "2021-01-14T13:15:14Z": 1,
+        "2021-12-14T17:05:37Z": 1,
+        "2021-02-18T12:14:32Z": 1,
+        "2022-11-30T17:26:14Z": 1,
+        "2023-01-05T11:44:27Z": 1
+      }
+    },
+    "change_reason": {
+      "data_type": "str",
+      "null_count": 0,
+      "null_percentage": 0.0,
+      "unique_values_count": 6,
+      "top_frequencies": {
+        "Mutation registered following certified Sale Deed registration": 608,
+        "Civil Court stay order communication entered into land registry": 606,
+        "Initial digital cadastral boundary capture via DGPS resurvey": 586,
+        "Annual statutory property tax reassessment and rate schedule update": 573,
+        "Non-Agricultural (NA) conversion order passed by District Collector": 573
+      }
+    },
+    "data_status": {
+      "data_type": "str",
+      "null_count": 0,
+      "null_percentage": 0.0,
+      "unique_values_count": 1,
+      "top_frequencies": {
+        "SYNTHETIC": 3500
+      }
+    },
+    "provenance": {
+      "data_type": "str",
+      "null_count": 0,
+      "null_percentage": 0.0,
+      "unique_values_count": 1,
+      "top_frequencies": {
+        "Synthetic immutable audit trail event": 3500
+      }
+    }
+  }
+}

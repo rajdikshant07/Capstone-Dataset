@@ -1,0 +1,272 @@
+table_name,column_name,sql_data_type,is_primary_key,is_foreign_key,referenced_table,is_nullable,null_count,sample_value,description
+states,state_id,VARCHAR,YES,NO,,NO,0,MH,"Primary 2-letter state identifier (e.g. MH, PB, GJ)"
+states,state_code,VARCHAR,NO,NO,,NO,0,27,Official Census/LGD 2-digit state code (e.g. 27 for Maharashtra)
+states,state_name,VARCHAR,NO,NO,,NO,0,Maharashtra,Full official state name
+states,state_abbr,VARCHAR,NO,NO,,NO,0,MH,Cadastral attribute state_abbr for table states
+states,ref_latitude,"NUMERIC(14,4)",NO,NO,,NO,0,19.7515,Cadastral attribute ref_latitude for table states
+states,ref_longitude,"NUMERIC(14,4)",NO,NO,,NO,0,75.7139,Cadastral attribute ref_longitude for table states
+states,sample_district_count,INTEGER,NO,NO,,NO,0,5,Cadastral attribute sample_district_count for table states
+states,sample_village_count,INTEGER,NO,NO,,NO,0,25,Cadastral attribute sample_village_count for table states
+states,boundary_type,VARCHAR,NO,NO,,NO,0,SYNTHETIC_STATE_ENVELOPE,Cadastral attribute boundary_type for table states
+states,crs,VARCHAR,NO,NO,,NO,0,EPSG:4326 (WGS 84 - 2D Geographic Coordinate Reference Syste,Cadastral attribute crs for table states
+states,data_status,VARCHAR,NO,NO,,NO,0,SYNTHETIC,Data governance authenticity badge (SYNTHETIC_SIMULATION)
+states,provenance,VARCHAR,NO,NO,,NO,0,Generated synthetic state envelope for Land Stack demonstrat,"Complete lineage, algorithm origin, and processing history"
+states,geometry,"geometry(Polygon, 4326)",NO,NO,,NO,0,"POLYGON ((79.5382 16.285, 79.5382 21.5658, 73.3398 21.5658, ",PostGIS 2D spatial geometry column (EPSG:4326 WGS 84)
+districts,district_id,VARCHAR,YES,NO,,NO,0,MH_PUN,Unique district identifier formatted as STATE_DIST
+districts,district_code,VARCHAR,NO,NO,,NO,0,01,Official 2-digit district code
+districts,district_name,VARCHAR,NO,NO,,NO,0,Pune,Full district name
+districts,state_id,VARCHAR,NO,YES,states.state_id,NO,0,MH,"Primary 2-letter state identifier (e.g. MH, PB, GJ)"
+districts,state_name,VARCHAR,NO,NO,,NO,0,Maharashtra,Full official state name
+districts,headquarters,VARCHAR,NO,NO,,NO,0,Pune,Cadastral attribute headquarters for table districts
+districts,latitude,"NUMERIC(14,4)",NO,NO,,NO,0,18.5204,Cadastral attribute latitude for table districts
+districts,longitude,"NUMERIC(14,4)",NO,NO,,NO,0,73.8567,Cadastral attribute longitude for table districts
+districts,sample_village_count,INTEGER,NO,NO,,NO,0,5,Cadastral attribute sample_village_count for table districts
+districts,boundary_type,VARCHAR,NO,NO,,NO,0,SYNTHETIC_ENVELOPE,Cadastral attribute boundary_type for table districts
+districts,data_status,VARCHAR,NO,NO,,NO,0,SYNTHETIC,Data governance authenticity badge (SYNTHETIC_SIMULATION)
+districts,provenance,VARCHAR,NO,NO,,NO,0,Generated synthetic district anchor for Land Stack simulatio,"Complete lineage, algorithm origin, and processing history"
+districts,geometry,"geometry(Polygon, 4326)",NO,NO,,NO,0,"POLYGON ((74.1067 18.3004, 74.1067 18.7404, 73.6067 18.7404,",PostGIS 2D spatial geometry column (EPSG:4326 WGS 84)
+villages,village_id,VARCHAR,YES,NO,,NO,0,VIL_MH_PUN_001,Standardized village revenue identifier (VIL_STATE_DIST_NNN)
+villages,village_code,VARCHAR,NO,NO,,NO,0,001,Local Government Directory (LGD) village revenue code
+villages,village_name,VARCHAR,NO,NO,,NO,0,Wagholi,Revenue village name
+villages,district_id,VARCHAR,NO,YES,districts.district_id,NO,0,MH_PUN,Unique district identifier formatted as STATE_DIST
+villages,district_name,VARCHAR,NO,NO,,NO,0,Pune,Full district name
+villages,state_id,VARCHAR,NO,YES,states.state_id,NO,0,MH,"Primary 2-letter state identifier (e.g. MH, PB, GJ)"
+villages,state_name,VARCHAR,NO,NO,,NO,0,Maharashtra,Full official state name
+villages,village_type,VARCHAR,NO,NO,,NO,0,Peri-Urban,Cadastral attribute village_type for table villages
+villages,population_category,VARCHAR,NO,NO,,NO,0,Medium,Cadastral attribute population_category for table villages
+villages,target_parcel_count,INTEGER,NO,NO,,NO,0,70,Cadastral attribute target_parcel_count for table villages
+villages,centroid_latitude,"NUMERIC(14,4)",NO,NO,,NO,0,18.5654,Latitude coordinate of parcel geometric center (WGS 84)
+villages,centroid_longitude,"NUMERIC(14,4)",NO,NO,,NO,0,73.9387,Longitude coordinate of parcel geometric center (WGS 84)
+villages,boundary_type,VARCHAR,NO,NO,,NO,0,SYNTHETIC_CADASTRAL_ZONE,Cadastral attribute boundary_type for table villages
+villages,data_status,VARCHAR,NO,NO,,NO,0,SYNTHETIC,Data governance authenticity badge (SYNTHETIC_SIMULATION)
+villages,provenance,VARCHAR,NO,NO,,NO,0,Generated synthetic village zone for Land Stack demonstratio,"Complete lineage, algorithm origin, and processing history"
+villages,geometry,"geometry(Polygon, 4326)",NO,NO,,NO,0,"POLYGON ((73.9567 18.5494, 73.9567 18.5814, 73.9207 18.5814,",PostGIS 2D spatial geometry column (EPSG:4326 WGS 84)
+parcels,parcel_id,VARCHAR,YES,NO,,NO,0,PRCL_27_01_001_0001,Unique master cadastral parcel identifier (PRC_STATE_DIST_VIL_NNNN)
+parcels,state_id,VARCHAR,NO,YES,states.state_id,NO,0,MH,"Primary 2-letter state identifier (e.g. MH, PB, GJ)"
+parcels,state_name,VARCHAR,NO,NO,,NO,0,Maharashtra,Full official state name
+parcels,district_id,VARCHAR,NO,YES,districts.district_id,NO,0,MH_PUN,Unique district identifier formatted as STATE_DIST
+parcels,district_name,VARCHAR,NO,NO,,NO,0,Pune,Full district name
+parcels,village_id,VARCHAR,NO,YES,villages.village_id,NO,0,VIL_MH_PUN_001,Standardized village revenue identifier (VIL_STATE_DIST_NNN)
+parcels,village_name,VARCHAR,NO,NO,,NO,0,Wagholi,Revenue village name
+parcels,survey_number,VARCHAR,NO,NO,,NO,0,Gat No. 1,Cadastral survey number assigned by Revenue/Survey Dept
+parcels,sub_survey_number,VARCHAR,NO,NO,,NO,0,2,Subdivided survey plot number or hissa number
+parcels,parcel_number,INTEGER,NO,NO,,NO,0,1,Cadastral attribute parcel_number for table parcels
+parcels,land_type,VARCHAR,NO,NO,,NO,0,Non-Agricultural,Cadastral attribute land_type for table parcels
+parcels,land_use_category,VARCHAR,NO,NO,,NO,0,Commercial,"Broad land classification (Agricultural, Residential, Commercial, Industrial, Forest)"
+parcels,area_sq_m,"NUMERIC(14,4)",NO,NO,,NO,0,3532.91,Total surface area of the land parcel in square meters
+parcels,area_hectares,"NUMERIC(14,4)",NO,NO,,NO,0,0.3533,"Total parcel area expressed in standard metric hectares (1 Ha = 10,000 sq.m)"
+parcels,perimeter_m,"NUMERIC(14,4)",NO,NO,,NO,0,250.75,Total boundary perimeter length in meters
+parcels,centroid_latitude,"NUMERIC(14,4)",NO,NO,,NO,0,18.565503,Latitude coordinate of parcel geometric center (WGS 84)
+parcels,centroid_longitude,"NUMERIC(14,4)",NO,NO,,NO,0,73.938913,Longitude coordinate of parcel geometric center (WGS 84)
+parcels,simulated_ulpin,VARCHAR,NO,NO,,NO,0,2701001V3EFULB,Unique 14-character alphanumeric Simulated ULPIN
+parcels,record_status,VARCHAR,NO,NO,,NO,0,Active,Cadastral attribute record_status for table parcels
+parcels,created_at,VARCHAR,NO,NO,,NO,0,2021-10-09 00:00:00,Cadastral attribute created_at for table parcels
+parcels,updated_at,DATE,NO,NO,,NO,0,2024-05-05 00:00:00,Cadastral attribute updated_at for table parcels
+parcels,data_status,VARCHAR,NO,NO,,NO,0,SYNTHETIC,Data governance authenticity badge (SYNTHETIC_SIMULATION)
+parcels,geometry,"geometry(Polygon, 4326)",NO,NO,,NO,0,"POLYGON ((73.93856293648928 18.565732344835805, 73.938602377",PostGIS 2D spatial geometry column (EPSG:4326 WGS 84)
+ulpin_records,ulpin,VARCHAR,YES,NO,,NO,0,2701001V3EFULB,Unique 14-character alphanumeric Simulated ULPIN
+ulpin_records,parcel_id,VARCHAR,NO,YES,parcels.parcel_id,NO,0,PRCL_27_01_001_0001,Unique master cadastral parcel identifier (PRC_STATE_DIST_VIL_NNNN)
+ulpin_records,state_id,VARCHAR,NO,NO,,NO,0,MH,"Primary 2-letter state identifier (e.g. MH, PB, GJ)"
+ulpin_records,state_code,INTEGER,NO,NO,,NO,0,27,Official Census/LGD 2-digit state code (e.g. 27 for Maharashtra)
+ulpin_records,district_id,VARCHAR,NO,NO,,NO,0,MH_PUN,Unique district identifier formatted as STATE_DIST
+ulpin_records,district_code,INTEGER,NO,NO,,NO,0,1,Official 2-digit district code
+ulpin_records,village_id,VARCHAR,NO,NO,,NO,0,VIL_MH_PUN_001,Standardized village revenue identifier (VIL_STATE_DIST_NNN)
+ulpin_records,village_code,INTEGER,NO,NO,,NO,0,1,Local Government Directory (LGD) village revenue code
+ulpin_records,centroid_latitude,"NUMERIC(14,4)",NO,NO,,NO,0,18.565503,Latitude coordinate of parcel geometric center (WGS 84)
+ulpin_records,centroid_longitude,"NUMERIC(14,4)",NO,NO,,NO,0,73.938913,Longitude coordinate of parcel geometric center (WGS 84)
+ulpin_records,generation_method,VARCHAR,NO,NO,,NO,0,DETERMINISTIC_GEO_BASE36_SIMULATION,Cadastral attribute generation_method for table ulpin_records
+ulpin_records,generation_timestamp,TIMESTAMPTZ,NO,NO,,NO,0,2026-11-02T19:01:52.259627+00:00,Cadastral attribute generation_timestamp for table ulpin_records
+ulpin_records,uniqueness_status,VARCHAR,NO,NO,,NO,0,GUARANTEED_UNIQUE,Cadastral attribute uniqueness_status for table ulpin_records
+ulpin_records,data_status,VARCHAR,NO,NO,,NO,0,SIMULATED,Data governance authenticity badge (SYNTHETIC_SIMULATION)
+ulpin_records,disclaimer,TEXT,NO,NO,,NO,0,Simulated 14-char identifier for DPI demonstration; not offi,Cadastral attribute disclaimer for table ulpin_records
+survey_numbers,survey_id,VARCHAR,YES,NO,,NO,0,SRV_MH_000001,Cadastral attribute survey_id for table survey_numbers
+survey_numbers,survey_number,VARCHAR,NO,NO,,NO,0,Gat No. 1,Cadastral survey number assigned by Revenue/Survey Dept
+survey_numbers,sub_survey_number,VARCHAR,NO,NO,,NO,0,2,Subdivided survey plot number or hissa number
+survey_numbers,full_survey_reference,VARCHAR,NO,NO,,NO,0,Gat No. 1/2,Cadastral attribute full_survey_reference for table survey_numbers
+survey_numbers,parcel_id,VARCHAR,NO,YES,parcels.parcel_id,NO,0,PRCL_27_01_001_0001,Unique master cadastral parcel identifier (PRC_STATE_DIST_VIL_NNNN)
+survey_numbers,simulated_ulpin,VARCHAR,NO,NO,,NO,0,2701001V3EFULB,Unique 14-character alphanumeric Simulated ULPIN
+survey_numbers,village_id,VARCHAR,NO,NO,,NO,0,VIL_MH_PUN_001,Standardized village revenue identifier (VIL_STATE_DIST_NNN)
+survey_numbers,district_id,VARCHAR,NO,NO,,NO,0,MH_PUN,Unique district identifier formatted as STATE_DIST
+survey_numbers,state_id,VARCHAR,NO,NO,,NO,0,MH,"Primary 2-letter state identifier (e.g. MH, PB, GJ)"
+survey_numbers,survey_year,INTEGER,NO,NO,,NO,0,2023,Cadastral attribute survey_year for table survey_numbers
+survey_numbers,survey_type,VARCHAR,NO,NO,,NO,0,Cadastral Resurvey (ETS/DGPS),Cadastral attribute survey_type for table survey_numbers
+survey_numbers,survey_status,VARCHAR,NO,NO,,NO,0,Finalized,Cadastral attribute survey_status for table survey_numbers
+survey_numbers,data_status,VARCHAR,NO,NO,,NO,0,SYNTHETIC,Data governance authenticity badge (SYNTHETIC_SIMULATION)
+survey_numbers,provenance,VARCHAR,NO,NO,,NO,0,Simulated cadastral survey reference for Land Stack,"Complete lineage, algorithm origin, and processing history"
+land_use,land_use_id,VARCHAR,YES,NO,,NO,0,LU_MH_000001,Cadastral attribute land_use_id for table land_use
+land_use,parcel_id,VARCHAR,NO,YES,parcels.parcel_id,NO,0,PRCL_27_01_001_0001,Unique master cadastral parcel identifier (PRC_STATE_DIST_VIL_NNNN)
+land_use,simulated_ulpin,VARCHAR,NO,NO,,NO,0,2701001V3EFULB,Unique 14-character alphanumeric Simulated ULPIN
+land_use,state_id,VARCHAR,NO,NO,,NO,0,MH,"Primary 2-letter state identifier (e.g. MH, PB, GJ)"
+land_use,state_name,VARCHAR,NO,NO,,NO,0,Maharashtra,Full official state name
+land_use,district_id,VARCHAR,NO,NO,,NO,0,MH_PUN,Unique district identifier formatted as STATE_DIST
+land_use,district_name,VARCHAR,NO,NO,,NO,0,Pune,Full district name
+land_use,village_id,VARCHAR,NO,NO,,NO,0,VIL_MH_PUN_001,Standardized village revenue identifier (VIL_STATE_DIST_NNN)
+land_use,village_name,VARCHAR,NO,NO,,NO,0,Wagholi,Revenue village name
+land_use,land_use_category,VARCHAR,NO,NO,,NO,0,Built-up Area,"Broad land classification (Agricultural, Residential, Commercial, Industrial, Forest)"
+land_use,land_use_subcategory,VARCHAR,NO,NO,,NO,0,Commercial Retail & Market Yard,"Detailed classification (e.g. Irrigated Double Crop, IT Park, Residential Plotted)"
+land_use,parcel_category,VARCHAR,NO,NO,,NO,0,Commercial,Cadastral attribute parcel_category for table land_use
+land_use,classification_year,INTEGER,NO,NO,,NO,0,2024,Cadastral attribute classification_year for table land_use
+land_use,classification_source,VARCHAR,NO,NO,,NO,0,Simulated Multi-Spectral Optical Satellite Classification (S,Cadastral attribute classification_source for table land_use
+land_use,confidence_score,"NUMERIC(14,4)",NO,NO,,NO,0,0.863,Cadastral attribute confidence_score for table land_use
+land_use,area_sq_m,"NUMERIC(14,4)",NO,NO,,NO,0,3532.91,Total surface area of the land parcel in square meters
+land_use,area_hectares,"NUMERIC(14,4)",NO,NO,,NO,0,0.3533,"Total parcel area expressed in standard metric hectares (1 Ha = 10,000 sq.m)"
+land_use,data_status,VARCHAR,NO,NO,,NO,0,SYNTHETIC,Data governance authenticity badge (SYNTHETIC_SIMULATION)
+land_use,provenance,VARCHAR,NO,NO,,NO,0,Simulated raster-to-cadastral zonal aggregation for Land Sta,"Complete lineage, algorithm origin, and processing history"
+land_use,geometry,"geometry(Polygon, 4326)",NO,NO,,NO,0,"POLYGON ((73.93856293648928 18.565732344835805, 73.938602377",PostGIS 2D spatial geometry column (EPSG:4326 WGS 84)
+roads,road_id,VARCHAR,YES,NO,,NO,0,RD_MH_00001,Cadastral attribute road_id for table roads
+roads,road_name,VARCHAR,NO,NO,,NO,0,Maharashtra Arterial Highway Corridor Pune,Cadastral attribute road_name for table roads
+roads,state_id,VARCHAR,NO,NO,,NO,0,MH,"Primary 2-letter state identifier (e.g. MH, PB, GJ)"
+roads,state_name,VARCHAR,NO,NO,,NO,0,Maharashtra,Full official state name
+roads,district_id,VARCHAR,NO,NO,,NO,0,MH_PUN,Unique district identifier formatted as STATE_DIST
+roads,district_name,VARCHAR,NO,NO,,NO,0,Pune,Full district name
+roads,village_id,VARCHAR,NO,YES,villages.village_id,NO,0,REGIONAL_CORRIDOR,Standardized village revenue identifier (VIL_STATE_DIST_NNN)
+roads,village_name,VARCHAR,NO,NO,,NO,0,Multiple Jurisdictions,Revenue village name
+roads,road_category,VARCHAR,NO,NO,,NO,0,State Highway,Cadastral attribute road_category for table roads
+roads,road_surface,VARCHAR,NO,NO,,NO,0,Bituminous (Asphalt),Cadastral attribute road_surface for table roads
+roads,road_width_m,"NUMERIC(14,4)",NO,NO,,NO,0,14.0,Cadastral attribute road_width_m for table roads
+roads,road_length_m,"NUMERIC(14,4)",NO,NO,,NO,0,106832.96,Cadastral attribute road_length_m for table roads
+roads,connectivity_info,VARCHAR,NO,NO,,NO,0,Interconnects Pune HQ with state transport spine,Cadastral attribute connectivity_info for table roads
+roads,data_status,VARCHAR,NO,NO,,NO,0,SYNTHETIC,Data governance authenticity badge (SYNTHETIC_SIMULATION)
+roads,provenance,VARCHAR,NO,NO,,NO,0,Synthetic road centerline alignment for demonstration,"Complete lineage, algorithm origin, and processing history"
+roads,geometry,"geometry(LineString, 4326)",NO,NO,,NO,0,"LINESTRING (73.6367 18.4404, 73.8067 18.5004, 73.9367 18.560",PostGIS 2D spatial geometry column (EPSG:4326 WGS 84)
+water_bodies,waterbody_id,VARCHAR,YES,NO,,NO,0,WB_MH_00001,Cadastral attribute waterbody_id for table water_bodies
+water_bodies,waterbody_name,VARCHAR,NO,NO,,NO,0,Pune Main Drainage River,Cadastral attribute waterbody_name for table water_bodies
+water_bodies,state_id,VARCHAR,NO,NO,,NO,0,MH,"Primary 2-letter state identifier (e.g. MH, PB, GJ)"
+water_bodies,state_name,VARCHAR,NO,NO,,NO,0,Maharashtra,Full official state name
+water_bodies,district_id,VARCHAR,NO,NO,,NO,0,MH_PUN,Unique district identifier formatted as STATE_DIST
+water_bodies,district_name,VARCHAR,NO,NO,,NO,0,Pune,Full district name
+water_bodies,village_id,VARCHAR,NO,YES,villages.village_id,NO,0,REGIONAL_BASIN,Standardized village revenue identifier (VIL_STATE_DIST_NNN)
+water_bodies,village_name,VARCHAR,NO,NO,,NO,0,Multiple Jurisdictions,Revenue village name
+water_bodies,waterbody_type,VARCHAR,NO,NO,,NO,0,River,Cadastral attribute waterbody_type for table water_bodies
+water_bodies,geometry_type,VARCHAR,NO,NO,,NO,0,Polygon,Cadastral attribute geometry_type for table water_bodies
+water_bodies,perennial_status,VARCHAR,NO,NO,,NO,0,Perennial,Cadastral attribute perennial_status for table water_bodies
+water_bodies,approx_area_sq_m,"NUMERIC(14,4)",NO,NO,,NO,0,16497658.88,Cadastral attribute approx_area_sq_m for table water_bodies
+water_bodies,approx_length_m,"NUMERIC(14,4)",NO,NO,,NO,0,54246.95,Cadastral attribute approx_length_m for table water_bodies
+water_bodies,data_status,VARCHAR,NO,NO,,NO,0,SYNTHETIC,Data governance authenticity badge (SYNTHETIC_SIMULATION)
+water_bodies,provenance,VARCHAR,NO,NO,,NO,0,Synthetic river channel envelope for spatial buffer queries,"Complete lineage, algorithm origin, and processing history"
+water_bodies,geometry,"geometry(Geometry, 4326)",NO,NO,,NO,0,"POLYGON ((73.80729203965147 18.60166865639599, 73.8073862747",PostGIS 2D spatial geometry column (EPSG:4326 WGS 84)
+utilities,utility_id,VARCHAR,YES,NO,,NO,0,UTL_GJ_000001,Cadastral attribute utility_id for table utilities
+utilities,utility_type,VARCHAR,NO,NO,,NO,0,Electricity Distribution Line (11kV),Cadastral attribute utility_type for table utilities
+utilities,parcel_id,VARCHAR,NO,YES,parcels.parcel_id,NO,0,MULTIPLE_PARCEL_RIGHT_OF_WAY,Unique master cadastral parcel identifier (PRC_STATE_DIST_VIL_NNNN)
+utilities,simulated_ulpin,VARCHAR,NO,NO,,NO,0,CORRIDOR_OVERLAY,Unique 14-character alphanumeric Simulated ULPIN
+utilities,village_id,VARCHAR,NO,YES,villages.village_id,NO,0,VIL_GJ_AMD_001,Standardized village revenue identifier (VIL_STATE_DIST_NNN)
+utilities,village_name,VARCHAR,NO,NO,,NO,0,Sanand,Revenue village name
+utilities,district_id,VARCHAR,NO,NO,,NO,0,GJ_AMD,Unique district identifier formatted as STATE_DIST
+utilities,state_id,VARCHAR,NO,NO,,NO,0,GJ,"Primary 2-letter state identifier (e.g. MH, PB, GJ)"
+utilities,installation_year,INTEGER,NO,NO,,NO,0,2012,Cadastral attribute installation_year for table utilities
+utilities,operational_status,VARCHAR,NO,NO,,NO,0,Operational,Cadastral attribute operational_status for table utilities
+utilities,capacity_spec,VARCHAR,NO,NO,,NO,0,11 kV High Tension 3-Phase Overhead Cable,Cadastral attribute capacity_spec for table utilities
+utilities,data_status,VARCHAR,NO,NO,,NO,0,SYNTHETIC,Data governance authenticity badge (SYNTHETIC_SIMULATION)
+utilities,provenance,VARCHAR,NO,NO,,NO,0,Synthetic utility transmission corridor,"Complete lineage, algorithm origin, and processing history"
+utilities,geometry,"geometry(Geometry, 4326)",NO,NO,,NO,0,"LINESTRING (72.42275848571428 22.98563935714286, 72.42975848",PostGIS 2D spatial geometry column (EPSG:4326 WGS 84)
+land_restrictions,restriction_id,VARCHAR,YES,NO,,NO,0,RES_GJ_00001,Cadastral attribute restriction_id for table land_restrictions
+land_restrictions,parcel_id,VARCHAR,NO,YES,parcels.parcel_id,NO,0,PRCL_24_05_005_0059,Unique master cadastral parcel identifier (PRC_STATE_DIST_VIL_NNNN)
+land_restrictions,simulated_ulpin,VARCHAR,NO,NO,,NO,0,24050059DXWX26,Unique 14-character alphanumeric Simulated ULPIN
+land_restrictions,state_id,VARCHAR,NO,NO,,NO,0,GJ,"Primary 2-letter state identifier (e.g. MH, PB, GJ)"
+land_restrictions,district_id,VARCHAR,NO,NO,,NO,0,GJ_GND,Unique district identifier formatted as STATE_DIST
+land_restrictions,village_id,VARCHAR,NO,NO,,NO,0,VIL_GJ_GND_005,Standardized village revenue identifier (VIL_STATE_DIST_NNN)
+land_restrictions,restriction_type,VARCHAR,NO,NO,,NO,0,Environmental restriction,Cadastral attribute restriction_type for table land_restrictions
+land_restrictions,description,TEXT,NO,NO,,NO,0,Prohibited non-forest industrial activity within 500m eco-se,Cadastral attribute description for table land_restrictions
+land_restrictions,effective_date,DATE,NO,NO,,NO,0,2021-07-07 00:00:00,Cadastral attribute effective_date for table land_restrictions
+land_restrictions,expiry_date,DATE,NO,NO,,YES,374,2026-12-05 00:00:00,Cadastral attribute expiry_date for table land_restrictions
+land_restrictions,status,VARCHAR,NO,NO,,NO,0,Active,Cadastral attribute status for table land_restrictions
+land_restrictions,issuing_authority,VARCHAR,NO,NO,,NO,0,"State Environment Impact Assessment Authority (SEIAA), Gujar",Cadastral attribute issuing_authority for table land_restrictions
+land_restrictions,data_status,VARCHAR,NO,NO,,NO,0,SYNTHETIC,Data governance authenticity badge (SYNTHETIC_SIMULATION)
+land_restrictions,provenance,VARCHAR,NO,NO,,NO,0,Synthetic statutory / legal restriction register for demonst,"Complete lineage, algorithm origin, and processing history"
+land_restrictions,geometry,"geometry(Polygon, 4326)",NO,NO,,NO,0,"POLYGON ((72.60536047511575 23.262646566145516, 72.603307676",PostGIS 2D spatial geometry column (EPSG:4326 WGS 84)
+ownership_records,owner_id,VARCHAR,YES,NO,,NO,0,OWN_MH_000001,Cadastral attribute owner_id for table ownership_records
+ownership_records,parcel_id,VARCHAR,NO,YES,parcels.parcel_id,NO,0,PRCL_27_01_001_0001,Unique master cadastral parcel identifier (PRC_STATE_DIST_VIL_NNNN)
+ownership_records,simulated_ulpin,VARCHAR,NO,NO,,NO,0,2701001V3EFULB,Unique 14-character alphanumeric Simulated ULPIN
+ownership_records,owner_name,VARCHAR,NO,NO,,NO,0,Ashok Shinde,Name of legal property owner or title holder
+ownership_records,ownership_type,VARCHAR,NO,NO,,NO,0,Joint,"Type of ownership (Sole Ownership, Joint Tenancy, Corporate, Government)"
+ownership_records,ownership_percentage,"NUMERIC(14,4)",NO,NO,,NO,0,50.0,Percentage share of total parcel owned (1.00 - 100.00%)
+ownership_records,fictional_address,VARCHAR,NO,NO,,NO,0,"Plot 54, Near Shivaji Chowk, Wagholi, Pune, Maharashtra - 41",Cadastral attribute fictional_address for table ownership_records
+ownership_records,state_id,VARCHAR,NO,NO,,NO,0,MH,"Primary 2-letter state identifier (e.g. MH, PB, GJ)"
+ownership_records,district_id,VARCHAR,NO,NO,,NO,0,MH_PUN,Unique district identifier formatted as STATE_DIST
+ownership_records,village_id,VARCHAR,NO,NO,,NO,0,VIL_MH_PUN_001,Standardized village revenue identifier (VIL_STATE_DIST_NNN)
+ownership_records,acquisition_date,DATE,NO,NO,,NO,0,2010-04-19,Cadastral attribute acquisition_date for table ownership_records
+ownership_records,ownership_status,VARCHAR,NO,NO,,NO,0,Active,Cadastral attribute ownership_status for table ownership_records
+ownership_records,data_status,VARCHAR,NO,NO,,NO,0,SYNTHETIC,Data governance authenticity badge (SYNTHETIC_SIMULATION)
+ownership_records,provenance,VARCHAR,NO,NO,,NO,0,Synthetic joint co-ownership fractional title,"Complete lineage, algorithm origin, and processing history"
+ror_records,ror_id,VARCHAR,YES,NO,,NO,0,ROR_MH_000001,Cadastral attribute ror_id for table ror_records
+ror_records,parcel_id,VARCHAR,NO,YES,parcels.parcel_id,NO,0,PRCL_27_01_001_0001,Unique master cadastral parcel identifier (PRC_STATE_DIST_VIL_NNNN)
+ror_records,simulated_ulpin,VARCHAR,NO,NO,,NO,0,2701001V3EFULB,Unique 14-character alphanumeric Simulated ULPIN
+ror_records,survey_number,VARCHAR,NO,NO,,NO,0,Gat No. 1,Cadastral survey number assigned by Revenue/Survey Dept
+ror_records,sub_survey_number,VARCHAR,NO,NO,,NO,0,2,Subdivided survey plot number or hissa number
+ror_records,primary_owner_id,VARCHAR,NO,NO,,NO,0,OWN_MH_000001,Cadastral attribute primary_owner_id for table ror_records
+ror_records,land_classification,VARCHAR,NO,NO,,NO,0,Non-Agricultural (Akarani Form 8A),Cadastral attribute land_classification for table ror_records
+ror_records,cultivation_details,VARCHAR,NO,NO,,NO,0,Non-Cultivable / Non-Agricultural (NA),Cadastral attribute cultivation_details for table ror_records
+ror_records,irrigation_status,VARCHAR,NO,NO,,NO,0,Municipal / Commercial Connection,"Irrigation availability (Canal Irrigated, Well/Tube Well, Rainfed)"
+ror_records,tenure_type,VARCHAR,NO,NO,,NO,0,Occupant Class I (Bhogavatdar Varg-1),"Land tenure class (Occupant Class I, Class II, Government Lessee)"
+ror_records,state_ror_extract_type,VARCHAR,NO,NO,,NO,0,7/12 Extract (Saat-Baara),Cadastral attribute state_ror_extract_type for table ror_records
+ror_records,state_specific_metadata,TEXT,NO,NO,,NO,0,"Khata No: 755, Pot-Kharaba: 0.02 Ha, Mutation Entry (Ferfar)",Cadastral attribute state_specific_metadata for table ror_records
+ror_records,record_year,INTEGER,NO,NO,,NO,0,2024,Cadastral attribute record_year for table ror_records
+ror_records,record_status,VARCHAR,NO,NO,,NO,0,Certified,Cadastral attribute record_status for table ror_records
+ror_records,data_status,VARCHAR,NO,NO,,NO,0,SYNTHETIC,Data governance authenticity badge (SYNTHETIC_SIMULATION)
+ror_records,provenance,VARCHAR,NO,NO,,NO,0,Synthetic computerized land record extract for Land Stack,"Complete lineage, algorithm origin, and processing history"
+property_registration,registration_id,VARCHAR,YES,NO,,NO,0,REG_MH_000001,Cadastral attribute registration_id for table property_registration
+property_registration,parcel_id,VARCHAR,NO,YES,parcels.parcel_id,NO,0,PRCL_27_05_001_0038,Unique master cadastral parcel identifier (PRC_STATE_DIST_VIL_NNNN)
+property_registration,simulated_ulpin,VARCHAR,NO,NO,,NO,0,2705001MPRQKBK,Unique 14-character alphanumeric Simulated ULPIN
+property_registration,deed_number,VARCHAR,NO,NO,,NO,0,DOC-MH-2020-2680,Sub-Registrar registered document / deed serial number
+property_registration,deed_type,VARCHAR,NO,NO,,NO,0,Gift Deed,Cadastral attribute deed_type for table property_registration
+property_registration,seller_owner_id,VARCHAR,NO,NO,,NO,0,OWN_MH_002254,Cadastral attribute seller_owner_id for table property_registration
+property_registration,buyer_owner_id,VARCHAR,NO,NO,,NO,0,OWN_MH_002007,Cadastral attribute buyer_owner_id for table property_registration
+property_registration,registration_date,DATE,NO,NO,,NO,0,2020-03-13,Cadastral attribute registration_date for table property_registration
+property_registration,transaction_value_inr,"NUMERIC(14,4)",NO,NO,,NO,0,12647000.0,Total declared financial transaction value in Indian Rupees
+property_registration,stamp_duty_inr,"NUMERIC(14,4)",NO,NO,,NO,0,758820.0,Cadastral attribute stamp_duty_inr for table property_registration
+property_registration,registration_fee_inr,"NUMERIC(14,4)",NO,NO,,NO,0,30000.0,Cadastral attribute registration_fee_inr for table property_registration
+property_registration,sub_registrar_office,VARCHAR,NO,NO,,NO,0,SRO Karveer (Kolhapur),Cadastral attribute sub_registrar_office for table property_registration
+property_registration,registration_status,VARCHAR,NO,NO,,NO,0,Registered,Cadastral attribute registration_status for table property_registration
+property_registration,data_status,VARCHAR,NO,NO,,NO,0,SYNTHETIC,Data governance authenticity badge (SYNTHETIC_SIMULATION)
+property_registration,provenance,VARCHAR,NO,NO,,NO,0,Synthetic computerized property registration deed transactio,"Complete lineage, algorithm origin, and processing history"
+property_tax,tax_id,VARCHAR,YES,NO,,NO,0,TAX_MH_0000001,Cadastral attribute tax_id for table property_tax
+property_tax,parcel_id,VARCHAR,NO,YES,parcels.parcel_id,NO,0,PRCL_27_01_001_0001,Unique master cadastral parcel identifier (PRC_STATE_DIST_VIL_NNNN)
+property_tax,simulated_ulpin,VARCHAR,NO,NO,,NO,0,2701001V3EFULB,Unique 14-character alphanumeric Simulated ULPIN
+property_tax,financial_year,VARCHAR,NO,NO,,NO,0,2023-2024,Assessment financial year (e.g. 2024-2025)
+property_tax,taxable_value_inr,"NUMERIC(14,4)",NO,NO,,NO,0,29765412.7,Cadastral attribute taxable_value_inr for table property_tax
+property_tax,tax_amount_inr,"NUMERIC(14,4)",NO,NO,,NO,0,178684.24,Cadastral attribute tax_amount_inr for table property_tax
+property_tax,penalty_inr,"NUMERIC(14,4)",NO,NO,,NO,0,0.0,Cadastral attribute penalty_inr for table property_tax
+property_tax,total_payable_inr,"NUMERIC(14,4)",NO,NO,,NO,0,178684.24,Total computed property tax demand including cess and penalties
+property_tax,payment_status,VARCHAR,NO,NO,,NO,0,Paid,"Tax or loan payment status (paid, pending, overdue, encumbered, cleared)"
+property_tax,payment_date,DATE,NO,NO,,YES,2066,2023-07-09,Cadastral attribute payment_date for table property_tax
+property_tax,tax_authority,VARCHAR,NO,NO,,NO,0,Pune Urban Development Authority / Municipal Council,Cadastral attribute tax_authority for table property_tax
+property_tax,data_status,VARCHAR,NO,NO,,NO,0,SYNTHETIC,Data governance authenticity badge (SYNTHETIC_SIMULATION)
+property_tax,provenance,VARCHAR,NO,NO,,NO,0,Synthetic municipal / panchayat property tax assessment,"Complete lineage, algorithm origin, and processing history"
+mortgages_encumbrances,encumbrance_id,VARCHAR,YES,NO,,NO,0,ENC_MH_000001,Cadastral attribute encumbrance_id for table mortgages_encumbrances
+mortgages_encumbrances,parcel_id,VARCHAR,NO,YES,parcels.parcel_id,NO,0,PRCL_27_05_001_0038,Unique master cadastral parcel identifier (PRC_STATE_DIST_VIL_NNNN)
+mortgages_encumbrances,simulated_ulpin,VARCHAR,NO,NO,,NO,0,2705001MPRQKBK,Unique 14-character alphanumeric Simulated ULPIN
+mortgages_encumbrances,mortgage_id,VARCHAR,NO,NO,,NO,0,MTG-MH-2021-93810,Cadastral attribute mortgage_id for table mortgages_encumbrances
+mortgages_encumbrances,lender_name,VARCHAR,NO,NO,,NO,0,State Apex Agriculture & Rural Development Cooperative Bank,"Name of commercial bank, NBFC, or financial institution holding charge"
+mortgages_encumbrances,loan_amount_inr,"NUMERIC(14,4)",NO,NO,,NO,0,600000.0,Total sanctioned mortgage / lien amount secured against the parcel
+mortgages_encumbrances,mortgage_date,DATE,NO,NO,,NO,0,2021-05-07,Cadastral attribute mortgage_date for table mortgages_encumbrances
+mortgages_encumbrances,loan_status,VARCHAR,NO,NO,,NO,0,Closed / Discharged,Cadastral attribute loan_status for table mortgages_encumbrances
+mortgages_encumbrances,release_date,DATE,NO,NO,,YES,856,2022-02-23,Cadastral attribute release_date for table mortgages_encumbrances
+mortgages_encumbrances,encumbrance_status,VARCHAR,NO,NO,,NO,0,Released,Mortgage status flag (encumbered or cleared)
+mortgages_encumbrances,charge_type,VARCHAR,NO,NO,,NO,0,First Registered Equitable Mortgage,Cadastral attribute charge_type for table mortgages_encumbrances
+mortgages_encumbrances,data_status,VARCHAR,NO,NO,,NO,0,SYNTHETIC,Data governance authenticity badge (SYNTHETIC_SIMULATION)
+mortgages_encumbrances,provenance,VARCHAR,NO,NO,,NO,0,Synthetic banking encumbrance register,"Complete lineage, algorithm origin, and processing history"
+building_permits,permit_id,VARCHAR,YES,NO,,NO,0,BP_PB_000001,Cadastral attribute permit_id for table building_permits
+building_permits,parcel_id,VARCHAR,NO,YES,parcels.parcel_id,NO,0,PRCL_03_04_003_0018,Unique master cadastral parcel identifier (PRC_STATE_DIST_VIL_NNNN)
+building_permits,simulated_ulpin,VARCHAR,NO,NO,,NO,0,0304003UKIOW7B,Unique 14-character alphanumeric Simulated ULPIN
+building_permits,application_number,VARCHAR,NO,NO,,NO,0,BP-APP-PB-2021-1410,Municipal town planning building permit application number
+building_permits,permit_type,VARCHAR,NO,NO,,NO,0,Residential Apartment Building (G+4),Cadastral attribute permit_type for table building_permits
+building_permits,proposed_construction_area_sq_m,"NUMERIC(14,4)",NO,NO,,NO,0,850.0,Cadastral attribute proposed_construction_area_sq_m for table building_permits
+building_permits,building_height_m,"NUMERIC(14,4)",NO,NO,,NO,0,8.4,Cadastral attribute building_height_m for table building_permits
+building_permits,application_date,DATE,NO,NO,,NO,0,2021-02-23,Cadastral attribute application_date for table building_permits
+building_permits,approval_date,DATE,NO,NO,,YES,95,2021-03-31,Cadastral attribute approval_date for table building_permits
+building_permits,approval_status,VARCHAR,NO,NO,,NO,0,Approved,"Planning clearance status (approved, rejected, in_review, submitted)"
+building_permits,authority_name,VARCHAR,NO,NO,,NO,0,Bathinda Development Authority (BDA),Cadastral attribute authority_name for table building_permits
+building_permits,data_status,VARCHAR,NO,NO,,NO,0,SYNTHETIC,Data governance authenticity badge (SYNTHETIC_SIMULATION)
+building_permits,provenance,VARCHAR,NO,NO,,NO,0,Synthetic municipal / urban development authority building s,"Complete lineage, algorithm origin, and processing history"
+audit_history,audit_id,VARCHAR,YES,NO,,NO,0,AUD_MH_0000001,Cadastral attribute audit_id for table audit_history
+audit_history,parcel_id,VARCHAR,NO,YES,parcels.parcel_id,NO,0,PRCL_27_05_001_0038,Unique master cadastral parcel identifier (PRC_STATE_DIST_VIL_NNNN)
+audit_history,simulated_ulpin,VARCHAR,NO,NO,,NO,0,2705001MPRQKBK,Unique 14-character alphanumeric Simulated ULPIN
+audit_history,operation_type,VARCHAR,NO,NO,,NO,0,RESTRICTION_NOTIFIED,"Database DML audit operation type (INSERT, UPDATE, DELETE, MUTATION)"
+audit_history,table_name,VARCHAR,NO,NO,,NO,0,land_restrictions,Cadastral attribute table_name for table audit_history
+audit_history,old_value,TEXT,NO,NO,,NO,0,{'legal_status': 'Clear'},Cadastral attribute old_value for table audit_history
+audit_history,new_value,TEXT,NO,NO,,NO,0,"{'restriction': 'Interim Injunction Order', 'status': 'Activ",Cadastral attribute new_value for table audit_history
+audit_history,modified_by,VARCHAR,NO,NO,,NO,0,circle_officer_nagpur,Cadastral attribute modified_by for table audit_history
+audit_history,timestamp,TIMESTAMPTZ,NO,NO,,NO,0,2021-01-14,Cadastral attribute timestamp for table audit_history
+audit_history,change_reason,VARCHAR,NO,NO,,NO,0,Civil Court stay order communication entered into land regis,Cadastral attribute change_reason for table audit_history
+audit_history,data_status,VARCHAR,NO,NO,,NO,0,SYNTHETIC,Data governance authenticity badge (SYNTHETIC_SIMULATION)
+audit_history,provenance,VARCHAR,NO,NO,,NO,0,Synthetic immutable audit trail event,"Complete lineage, algorithm origin, and processing history"

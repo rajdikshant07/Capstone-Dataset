@@ -1,0 +1,172 @@
+{
+  "dataset_name": "building_permits",
+  "input_path": "D:\\Study And Work\\College\\Seventh Semester\\Capstone\\MyRole\\MODULE_1_FREEZE\\02_Synthetic_Departmental_Records\\Building_Permits\\building_permits.csv",
+  "file_format": "csv",
+  "category": "tabular",
+  "file_size_bytes": 257259,
+  "file_size_kb": 251.23,
+  "record_count": 950,
+  "column_count": 13,
+  "primary_id_column": "permit_id",
+  "unique_id_count": 950,
+  "id_duplicate_count": 0,
+  "exact_duplicate_rows": 0,
+  "total_null_cells": 95,
+  "overall_null_percentage": 0.769,
+  "geospatial_profile": null,
+  "columns": {
+    "permit_id": {
+      "data_type": "str",
+      "null_count": 0,
+      "null_percentage": 0.0,
+      "unique_values_count": 950,
+      "top_frequencies": {
+        "BP_PB_000001": 1,
+        "BP_PB_000002": 1,
+        "BP_PB_000003": 1,
+        "BP_MH_000004": 1,
+        "BP_GJ_000005": 1
+      }
+    },
+    "parcel_id": {
+      "data_type": "str",
+      "null_count": 0,
+      "null_percentage": 0.0,
+      "unique_values_count": 950,
+      "top_frequencies": {
+        "PRCL_03_04_003_0018": 1,
+        "PRCL_03_04_005_0030": 1,
+        "PRCL_03_03_001_0017": 1,
+        "PRCL_27_01_003_0023": 1,
+        "PRCL_24_05_001_0007": 1
+      }
+    },
+    "simulated_ulpin": {
+      "data_type": "str",
+      "null_count": 0,
+      "null_percentage": 0.0,
+      "unique_values_count": 950,
+      "top_frequencies": {
+        "0304003UKIOW7B": 1,
+        "0304005KLDWXEX": 1,
+        "0303001JWGIV9M": 1,
+        "2701003IWHXDNK": 1,
+        "24050012ZW2JNV": 1
+      }
+    },
+    "application_number": {
+      "data_type": "str",
+      "null_count": 0,
+      "null_percentage": 0.0,
+      "unique_values_count": 946,
+      "top_frequencies": {
+        "BP-APP-GJ-2021-2792": 2,
+        "BP-APP-GJ-2023-5381": 2,
+        "BP-APP-GJ-2022-9815": 2,
+        "BP-APP-GJ-2021-5763": 2,
+        "BP-APP-PB-2021-1410": 1
+      }
+    },
+    "permit_type": {
+      "data_type": "str",
+      "null_count": 0,
+      "null_percentage": 0.0,
+      "unique_values_count": 7,
+      "top_frequencies": {
+        "Farmhouse & Allied Agricultural Storage Shed": 378,
+        "Residential Apartment Building (G+4)": 113,
+        "Row Housing Scheme": 112,
+        "Individual Residential Villa (G+1)": 111,
+        "Commercial Complex & Office Units": 99
+      }
+    },
+    "proposed_construction_area_sq_m": {
+      "data_type": "float64",
+      "null_count": 0,
+      "null_percentage": 0.0,
+      "unique_values_count": 390,
+      "min": 120.35,
+      "max": 5000.0,
+      "mean": 1100.0956,
+      "std": 1294.0502
+    },
+    "building_height_m": {
+      "data_type": "float64",
+      "null_count": 0,
+      "null_percentage": 0.0,
+      "unique_values_count": 644,
+      "min": 4.51,
+      "max": 23.83,
+      "mean": 9.7612,
+      "std": 4.2272
+    },
+    "application_date": {
+      "data_type": "str",
+      "null_count": 0,
+      "null_percentage": 0.0,
+      "unique_values_count": 636,
+      "top_frequencies": {
+        "2023-01-28": 5,
+        "2024-08-19": 5,
+        "2021-09-02": 5,
+        "2021-03-02": 5,
+        "2022-05-14": 5
+      }
+    },
+    "approval_date": {
+      "data_type": "str",
+      "null_count": 95,
+      "null_percentage": 10.0,
+      "unique_values_count": 621,
+      "top_frequencies": {
+        "nan": 95,
+        "2023-05-25": 4,
+        "2021-07-06": 4,
+        "2024-09-21": 4,
+        "2023-06-03": 4
+      }
+    },
+    "approval_status": {
+      "data_type": "str",
+      "null_count": 0,
+      "null_percentage": 0.0,
+      "unique_values_count": 3,
+      "top_frequencies": {
+        "Approved": 855,
+        "Under_Review": 63,
+        "Rejected": 32
+      }
+    },
+    "authority_name": {
+      "data_type": "str",
+      "null_count": 0,
+      "null_percentage": 0.0,
+      "unique_values_count": 15,
+      "top_frequencies": {
+        "Pune Metropolitan Region Development Authority (PMRDA)": 83,
+        "Chhatrapati Sambhajinagar Urban Development Authority": 80,
+        "Bathinda Development Authority (BDA)": 78,
+        "Vadodara Urban Development Authority (VUDA)": 77,
+        "Rajkot Urban Development Authority (RUDA)": 68
+      }
+    },
+    "data_status": {
+      "data_type": "str",
+      "null_count": 0,
+      "null_percentage": 0.0,
+      "unique_values_count": 1,
+      "top_frequencies": {
+        "SYNTHETIC": 950
+      }
+    },
+    "provenance": {
+      "data_type": "str",
+      "null_count": 0,
+      "null_percentage": 0.0,
+      "unique_values_count": 1,
+      "top_frequencies": {
+        "Synthetic municipal / urban development authority building sanction": 950
+      }
+    }
+  }
+}

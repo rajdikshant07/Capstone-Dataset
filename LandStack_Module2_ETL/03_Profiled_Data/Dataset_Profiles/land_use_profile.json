@@ -1,0 +1,251 @@
+{
+  "dataset_name": "land_use",
+  "input_path": "D:\\Study And Work\\College\\Seventh Semester\\Capstone\\MyRole\\MODULE_1_FREEZE\\01_Data_Acquisition\\Land_Use\\land_use.geojson",
+  "file_format": "geojson",
+  "category": "geospatial",
+  "file_size_bytes": 5694136,
+  "file_size_kb": 5560.68,
+  "record_count": 5250,
+  "column_count": 20,
+  "primary_id_column": "land_use_id",
+  "unique_id_count": 5250,
+  "id_duplicate_count": 0,
+  "exact_duplicate_rows": 0,
+  "total_null_cells": 0,
+  "overall_null_percentage": 0.0,
+  "geospatial_profile": {
+    "crs": "EPSG:4326",
+    "geometry_types": [
+      "Polygon"
+    ],
+    "valid_geometries_count": 5250,
+    "invalid_geometries_count": 0,
+    "total_bounds": {
+      "min_lon": 70.6122,
+      "min_lat": 16.556,
+      "max_lon": 79.1882,
+      "max_lat": 31.793
+    }
+  },
+  "columns": {
+    "land_use_id": {
+      "data_type": "str",
+      "null_count": 0,
+      "null_percentage": 0.0,
+      "unique_values_count": 5250,
+      "top_frequencies": {
+        "LU_MH_000001": 1,
+        "LU_MH_000002": 1,
+        "LU_MH_000003": 1,
+        "LU_MH_000004": 1,
+        "LU_MH_000005": 1
+      }
+    },
+    "parcel_id": {
+      "data_type": "str",
+      "null_count": 0,
+      "null_percentage": 0.0,
+      "unique_values_count": 5250,
+      "top_frequencies": {
+        "PRCL_27_01_001_0001": 1,
+        "PRCL_27_01_001_0002": 1,
+        "PRCL_27_01_001_0003": 1,
+        "PRCL_27_01_001_0004": 1,
+        "PRCL_27_01_001_0005": 1
+      }
+    },
+    "simulated_ulpin": {
+      "data_type": "str",
+      "null_count": 0,
+      "null_percentage": 0.0,
+      "unique_values_count": 5250,
+      "top_frequencies": {
+        "2701001V3EFULB": 1,
+        "2701001SAZFP1Z": 1,
+        "27010018WEN8HH": 1,
+        "2701001G5UO788": 1,
+        "270100184C5NWK": 1
+      }
+    },
+    "state_id": {
+      "data_type": "str",
+      "null_count": 0,
+      "null_percentage": 0.0,
+      "unique_values_count": 3,
+      "top_frequencies": {
+        "MH": 1750,
+        "PB": 1750,
+        "GJ": 1750
+      }
+    },
+    "state_name": {
+      "data_type": "str",
+      "null_count": 0,
+      "null_percentage": 0.0,
+      "unique_values_count": 3,
+      "top_frequencies": {
+        "Maharashtra": 1750,
+        "Punjab": 1750,
+        "Gujarat": 1750
+      }
+    },
+    "district_id": {
+      "data_type": "str",
+      "null_count": 0,
+      "null_percentage": 0.0,
+      "unique_values_count": 15,
+      "top_frequencies": {
+        "MH_PUN": 350,
+        "MH_NAG": 350,
+        "MH_NSK": 350,
+        "MH_CSN": 350,
+        "MH_KOL": 350
+      }
+    },
+    "district_name": {
+      "data_type": "str",
+      "null_count": 0,
+      "null_percentage": 0.0,
+      "unique_values_count": 15,
+      "top_frequencies": {
+        "Pune": 350,
+        "Nagpur": 350,
+        "Nashik": 350,
+        "Chhatrapati Sambhajinagar": 350,
+        "Kolhapur": 350
+      }
+    },
+    "village_id": {
+      "data_type": "str",
+      "null_count": 0,
+      "null_percentage": 0.0,
+      "unique_values_count": 75,
+      "top_frequencies": {
+        "VIL_MH_PUN_001": 70,
+        "VIL_MH_PUN_002": 70,
+        "VIL_MH_PUN_003": 70,
+        "VIL_MH_PUN_004": 70,
+        "VIL_MH_PUN_005": 70
+      }
+    },
+    "village_name": {
+      "data_type": "str",
+      "null_count": 0,
+      "null_percentage": 0.0,
+      "unique_values_count": 75,
+      "top_frequencies": {
+        "Wagholi": 70,
+        "Manchar": 70,
+        "Hinjawadi": 70,
+        "Shirur": 70,
+        "Baramati": 70
+      }
+    },
+    "land_use_category": {
+      "data_type": "str",
+      "null_count": 0,
+      "null_percentage": 0.0,
+      "unique_values_count": 7,
+      "top_frequencies": {
+        "Built-up Area": 2995,
+        "Cropland": 856,
+        "Plantation": 448,
+        "Fallow Land": 445,
+        "Grassland": 267
+      }
+    },
+    "land_use_subcategory": {
+      "data_type": "str",
+      "null_count": 0,
+      "null_percentage": 0.0,
+      "unique_values_count": 14,
+      "top_frequencies": {
+        "Built-up Rural Settlement (Abadi)": 816,
+        "Built-up Peri-Urban Plotted Development": 807,
+        "Commercial Retail & Market Yard": 464,
+        "Plantation (Horticulture/Orchards)": 448,
+        "Cropland Irrigated": 447
+      }
+    },
+    "parcel_category": {
+      "data_type": "str",
+      "null_count": 0,
+      "null_percentage": 0.0,
+      "unique_values_count": 8,
+      "top_frequencies": {
+        "Agricultural": 1749,
+        "Residential": 1623,
+        "Commercial": 464,
+        "Mixed Use": 390,
+        "Vacant Land": 290
+      }
+    },
+    "classification_year": {
+      "data_type": "int32",
+      "null_count": 0,
+      "null_percentage": 0.0,
+      "unique_values_count": 1,
+      "min": 2024.0,
+      "max": 2024.0,
+      "mean": 2024.0,
+      "std": 0.0
+    },
+    "classification_source": {
+      "data_type": "str",
+      "null_count": 0,
+      "null_percentage": 0.0,
+      "unique_values_count": 1,
+      "top_frequencies": {
+        "Simulated Multi-Spectral Optical Satellite Classification (Sentinel-2 10m L2A Simulation)": 5250
+      }
+    },
+    "confidence_score": {
+      "data_type": "float64",
+      "null_count": 0,
+      "null_percentage": 0.0,
+      "unique_values_count": 121,
+      "min": 0.86,
+      "max": 0.98,
+      "mean": 0.9198,
+      "std": 0.0345
+    },
+    "area_sq_m": {
+      "data_type": "float64",
+      "null_count": 0,
+      "null_percentage": 0.0,
+      "unique_values_count": 5248,
+      "min": 214.14,
+      "max": 470582.41,
+      "mean": 57667.7329,
+      "std": 57284.9173
+    },
+    "area_hectares": {
+      "data_type": "float64",
+      "null_count": 0,
+      "null_percentage": 0.0,
+      "unique_values_count": 5123,
+      "min": 0.0214,
+      "max": 47.0582,
+      "mean": 5.7668,
+      "std": 5.7285
+    },
+    "data_status": {
+      "data_type": "str",
+      "null_count": 0,
+      "null_percentage": 0.0,
+      "unique_values_count": 1,
+      "top_frequencies": {
+        "SYNTHETIC": 5250
+      }
+    },
+    "provenance": {
+      "data_type": "str",
+      "null_count": 0,
+      "null_percentage": 0.0,
+      "unique_values_count": 1,
+      "top_frequencies": {
+        "Simulated raster-to-cadastral zonal aggregation for Land Stack Module 1": 5250
+      }
+    }
+  }
+}

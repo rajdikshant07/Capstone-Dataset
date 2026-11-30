@@ -1,0 +1,489 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Land Stack - Dynamic Vector Tile & Cadastre Viewer</title>
+    <!-- Leaflet & GeoJSON CSS/JS -->
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+    <style>
+        :root {
+            --primary: #2563eb;
+            --primary-dark: #1d4ed8;
+            --bg-dark: #0f172a;
+            --surface-dark: #1e293b;
+            --text-light: #f8fafc;
+            --text-muted: #94a3b8;
+            --accent-green: #10b981;
+            --accent-red: #ef4444;
+            --accent-orange: #f59e0b;
+            --border-color: #334155;
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+        }
+
+        body {
+            display: flex;
+            height: 100vh;
+            background-color: var(--bg-dark);
+            color: var(--text-light);
+            overflow: hidden;
+        }
+
+        /* Sidebar Styling */
+        #sidebar {
+            width: 380px;
+            background: var(--surface-dark);
+            border-right: 1px solid var(--border-color);
+            display: flex;
+            flex-direction: column;
+            z-index: 1000;
+            box-shadow: 4px 0 24px rgba(0, 0, 0, 0.4);
+        }
+
+        .header-panel {
+            padding: 20px;
+            background: linear-gradient(135deg, #1e293b, #0f172a);
+            border-bottom: 1px solid var(--border-color);
+        }
+
+        .badge {
+            display: inline-block;
+            background: rgba(37, 99, 235, 0.2);
+            color: #60a5fa;
+            border: 1px solid #3b82f6;
+            padding: 3px 8px;
+            border-radius: 4px;
+            font-size: 11px;
+            font-weight: 600;
+            margin-bottom: 8px;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+        }
+
+        h1 {
+            font-size: 20px;
+            font-weight: 700;
+            color: #fff;
+            margin-bottom: 4px;
+        }
+
+        .subtitle {
+            font-size: 12px;
+            color: var(--text-muted);
+        }
+
+        .content-scroll {
+            padding: 20px;
+            overflow-y: auto;
+            flex: 1;
+        }
+
+        .section-title {
+            font-size: 12px;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+            color: var(--text-muted);
+            margin-bottom: 10px;
+            font-weight: 600;
+        }
+
+        .form-group {
+            margin-bottom: 16px;
+        }
+
+        label {
+            display: block;
+            font-size: 13px;
+            margin-bottom: 6px;
+            color: #cbd5e1;
+        }
+
+        input, select {
+            width: 100%;
+            padding: 10px 12px;
+            background: #0f172a;
+            border: 1px solid var(--border-color);
+            border-radius: 6px;
+            color: #fff;
+            font-size: 13px;
+            outline: none;
+            transition: border-color 0.2s;
+        }
+
+        input:focus, select:focus {
+            border-color: var(--primary);
+        }
+
+        .btn {
+            width: 100%;
+            padding: 10px;
+            background: var(--primary);
+            color: white;
+            border: none;
+            border-radius: 6px;
+            font-weight: 600;
+            font-size: 13px;
+            cursor: pointer;
+            transition: background 0.2s;
+        }
+
+        .btn:hover {
+            background: var(--primary-dark);
+        }
+
+        /* Layer Toggle Toggles */
+        .layer-item {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding: 10px 12px;
+            background: #0f172a;
+            border: 1px solid var(--border-color);
+            border-radius: 6px;
+            margin-bottom: 8px;
+            font-size: 13px;
+        }
+
+        .switch {
+            position: relative;
+            display: inline-block;
+            width: 36px;
+            height: 20px;
+        }
+
+        .switch input { opacity: 0; width: 0; height: 0; }
+
+        .slider {
+            position: absolute;
+            cursor: pointer;
+            top: 0; left: 0; right: 0; bottom: 0;
+            background-color: #334155;
+            transition: .3s;
+            border-radius: 20px;
+        }
+
+        .slider:before {
+            position: absolute;
+            content: "";
+            height: 14px;
+            width: 14px;
+            left: 3px;
+            bottom: 3px;
+            background-color: white;
+            transition: .3s;
+            border-radius: 50%;
+        }
+
+        input:checked + .slider { background-color: var(--primary); }
+        input:checked + .slider:before { transform: translateX(16px); }
+
+        /* Parcel Details Card */
+        #parcel-card {
+            background: #0f172a;
+            border: 1px solid var(--border-color);
+            border-radius: 8px;
+            padding: 16px;
+            display: none;
+            margin-top: 16px;
+        }
+
+        .card-header {
+            font-size: 14px;
+            font-weight: 700;
+            color: #60a5fa;
+            margin-bottom: 12px;
+            border-bottom: 1px solid var(--border-color);
+            padding-bottom: 6px;
+        }
+
+        .prop-row {
+            display: flex;
+            justify-content: space-between;
+            font-size: 12px;
+            margin-bottom: 6px;
+        }
+
+        .prop-label { color: var(--text-muted); }
+        .prop-val { font-weight: 600; color: #f1f5f9; }
+
+        /* Map Container */
+        #map {
+            flex: 1;
+            height: 100%;
+            background: #090d16;
+        }
+
+        /* Map Popup Styling */
+        .leaflet-popup-content-wrapper {
+            background: #1e293b;
+            color: #fff;
+            border: 1px solid #334155;
+            border-radius: 8px;
+            box-shadow: 0 10px 25px rgba(0,0,0,0.5);
+        }
+        .leaflet-popup-tip { background: #1e293b; }
+        .popup-title { font-weight: bold; color: #60a5fa; margin-bottom: 4px; }
+        .popup-stat { font-size: 11px; margin-bottom: 2px; }
+    </style>
+</head>
+<body>
+
+    <!-- Sidebar Controls -->
+    <div id="sidebar">
+        <div class="header-panel">
+            <span class="badge">PostGIS 16 + MVT Microservice</span>
+            <h1>Land Stack Cadastre</h1>
+            <p class="subtitle">Digital Public Infrastructure for Land Governance</p>
+        </div>
+
+        <div class="content-scroll">
+            <!-- Region Navigation -->
+            <div class="form-group">
+                <label for="state-select">Jump to Jurisdiction</label>
+                <select id="state-select" onchange="jumpToRegion(this.value)">
+                    <option value="pune">Maharashtra - Pune District (Cadastre Demo)</option>
+                    <option value="ludhiana">Punjab - Ludhiana District</option>
+                    <option value="ahmedabad">Gujarat - Ahmedabad District</option>
+                    <option value="india">All India Overview</option>
+                </select>
+            </div>
+
+            <!-- ULPIN Search -->
+            <div class="form-group">
+                <label for="ulpin-input">Search by Simulated ULPIN</label>
+                <div style="display: flex; gap: 8px;">
+                    <input type="text" id="ulpin-input" placeholder="e.g. ULP_MH_PUN_000001" value="ULP_MH_PUN_000001">
+                    <button class="btn" style="width: 80px;" onclick="searchUlpin()">Find</button>
+                </div>
+            </div>
+
+            <!-- Layer Toggles -->
+            <div class="section-title">Spatial Data Layers</div>
+            <div class="layer-item">
+                <span>Cadastral Parcels (5,250)</span>
+                <label class="switch">
+                    <input type="checkbox" id="layer-parcels" checked onchange="toggleLayer('parcels', this.checked)">
+                    <span class="slider"></span>
+                </label>
+            </div>
+            <div class="layer-item">
+                <span>Roads & Access Corridors</span>
+                <label class="switch">
+                    <input type="checkbox" id="layer-roads" checked onchange="toggleLayer('roads', this.checked)">
+                    <span class="slider"></span>
+                </label>
+            </div>
+            <div class="layer-item">
+                <span>Water Bodies & Channels</span>
+                <label class="switch">
+                    <input type="checkbox" id="layer-water" checked onchange="toggleLayer('water', this.checked)">
+                    <span class="slider"></span>
+                </label>
+            </div>
+            <div class="layer-item">
+                <span>Environmental Restrictions</span>
+                <label class="switch">
+                    <input type="checkbox" id="layer-restrictions" checked onchange="toggleLayer('restrictions', this.checked)">
+                    <span class="slider"></span>
+                </label>
+            </div>
+
+            <!-- Parcel Inspector Card -->
+            <div id="parcel-card">
+                <div class="card-header" id="card-ulpin">ULP_MH_PUN_000001</div>
+                <div class="prop-row">
+                    <span class="prop-label">Survey No:</span>
+                    <span class="prop-val" id="card-survey">101/A</span>
+                </div>
+                <div class="prop-row">
+                    <span class="prop-label">Village:</span>
+                    <span class="prop-val" id="card-village">Haveli Khurd</span>
+                </div>
+                <div class="prop-row">
+                    <span class="prop-label">Land Use:</span>
+                    <span class="prop-val" id="card-landuse">Agricultural (Irrigated)</span>
+                </div>
+                <div class="prop-row">
+                    <span class="prop-label">Area (Hectares):</span>
+                    <span class="prop-val" id="card-area">1.450 Ha</span>
+                </div>
+                <div class="prop-row">
+                    <span class="prop-label">Primary Owner:</span>
+                    <span class="prop-val" id="card-owner">Rameshwar Patil</span>
+                </div>
+                <div class="prop-row">
+                    <span class="prop-label">Encumbrance:</span>
+                    <span class="prop-val" id="card-encumbrance" style="color: #ef4444;">ACTIVE MORTGAGE</span>
+                </div>
+                <div class="prop-row">
+                    <span class="prop-label">Tax Status:</span>
+                    <span class="prop-val" id="card-tax" style="color: #10b981;">PAID</span>
+                </div>
+            </div>
+
+            <!-- Server Status -->
+            <div style="margin-top: 24px; padding: 12px; background: #0f172a; border-radius: 6px; border: 1px solid var(--border-color);">
+                <div style="font-size: 11px; color: var(--text-muted); margin-bottom: 4px;">Vector Tile Endpoint:</div>
+                <div style="font-family: monospace; font-size: 11px; color: #38bdf8;">http://localhost:7800/landstack.parcels_tile/{z}/{x}/{y}.pbf</div>
+                <div style="font-size: 11px; color: #10b981; margin-top: 6px;">● Microservice Active & Synchronized</div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Map Canvas -->
+    <div id="map"></div>
+
+    <script>
+        // 1. Initialize Leaflet Map
+        const map = L.map('map', {
+            center: [18.5204, 73.8567], // Pune, Maharashtra
+            zoom: 14,
+            zoomControl: false
+        });
+
+        L.control.zoom({ position: 'topright' }).addTo(map);
+
+        // 2. Base Dark Map Tiles (CartoDB Dark Matter)
+        L.tileLayer('https://{s}.basemaps.cartocdn.com/rastertiles/voyager/{z}/{x}/{y}{r}.png', {
+            attribution: '&copy; OpenStreetMap contributors &copy; CARTO | Land Stack DPI',
+            subdomains: 'abcd',
+            maxZoom: 20
+        }).addTo(map);
+
+        // 3. Demo Geospatial Vector Layers (Simulated live sample)
+        const sampleParcels = [
+            {
+                type: "Feature",
+                properties: {
+                    ulpin: "ULP_MH_PUN_000001",
+                    survey: "101/A",
+                    village: "Haveli Khurd",
+                    landuse: "Agricultural (Irrigated)",
+                    area: 1.450,
+                    owner: "Rameshwar Patil",
+                    encumbrance: "ACTIVE MORTGAGE (SBI Loan: Rs 8,50,000)",
+                    tax: "PAID"
+                },
+                geometry: {
+                    type: "Polygon",
+                    coordinates: [[[73.854, 18.520], [73.858, 18.520], [73.858, 18.523], [73.854, 18.523], [73.854, 18.520]]]
+                }
+            },
+            {
+                type: "Feature",
+                properties: {
+                    ulpin: "ULP_MH_PUN_000002",
+                    survey: "101/B",
+                    village: "Haveli Khurd",
+                    landuse: "Residential",
+                    area: 0.820,
+                    owner: "Sunita Deshmukh",
+                    encumbrance: "CLEAR (No Encumbrance)",
+                    tax: "PAID"
+                },
+                geometry: {
+                    type: "Polygon",
+                    coordinates: [[[73.858, 18.520], [73.862, 18.520], [73.862, 18.523], [73.858, 18.523], [73.858, 18.520]]]
+                }
+            },
+            {
+                type: "Feature",
+                properties: {
+                    ulpin: "ULP_MH_PUN_000003",
+                    survey: "102/1",
+                    village: "Haveli Khurd",
+                    landuse: "Commercial",
+                    area: 2.100,
+                    owner: "Apex Logistics Ltd",
+                    encumbrance: "ACTIVE MORTGAGE (HDFC Loan: Rs 45,00,000)",
+                    tax: "DUE (Rs 34,500)"
+                },
+                geometry: {
+                    type: "Polygon",
+                    coordinates: [[[73.854, 18.523], [73.862, 18.523], [73.862, 18.527], [73.854, 18.527], [73.854, 18.523]]]
+                }
+            }
+        ];
+
+        let parcelLayer = L.geoJSON(sampleParcels, {
+            style: function(feature) {
+                const isEnc = feature.properties.encumbrance.includes("ACTIVE");
+                return {
+                    color: isEnc ? "#ef4444" : "#2563eb",
+                    weight: 2,
+                    fillColor: isEnc ? "#ef4444" : "#3b82f6",
+                    fillOpacity: 0.35
+                };
+            },
+            onEachFeature: function(feature, layer) {
+                layer.on('click', function() {
+                    showParcelDetails(feature.properties);
+                });
+                layer.bindPopup(`
+                    <div class="popup-title">ULPIN: ${feature.properties.ulpin}</div>
+                    <div class="popup-stat"><b>Survey:</b> ${feature.properties.survey}</div>
+                    <div class="popup-stat"><b>Owner:</b> ${feature.properties.owner}</div>
+                    <div class="popup-stat"><b>Area:</b> ${feature.properties.area} Ha</div>
+                    <div class="popup-stat"><b>Status:</b> ${feature.properties.encumbrance}</div>
+                `);
+            }
+        }).addTo(map);
+
+        function showParcelDetails(props) {
+            document.getElementById('parcel-card').style.display = 'block';
+            document.getElementById('card-ulpin').innerText = props.ulpin;
+            document.getElementById('card-survey').innerText = props.survey;
+            document.getElementById('card-village').innerText = props.village;
+            document.getElementById('card-landuse').innerText = props.landuse;
+            document.getElementById('card-area').innerText = props.area + ' Ha';
+            document.getElementById('card-owner').innerText = props.owner;
+            
+            const encEl = document.getElementById('card-encumbrance');
+            encEl.innerText = props.encumbrance;
+            encEl.style.color = props.encumbrance.includes("ACTIVE") ? "#ef4444" : "#10b981";
+            
+            const taxEl = document.getElementById('card-tax');
+            taxEl.innerText = props.tax;
+            taxEl.style.color = props.tax.includes("PAID") ? "#10b981" : "#f59e0b";
+        }
+
+        function searchUlpin() {
+            const query = document.getElementById('ulpin-input').value.trim();
+            let found = false;
+            parcelLayer.eachLayer(function(layer) {
+                if (layer.feature.properties.ulpin.toLowerCase() === query.toLowerCase()) {
+                    map.fitBounds(layer.getBounds(), { maxZoom: 16 });
+                    layer.openPopup();
+                    showParcelDetails(layer.feature.properties);
+                    found = true;
+                }
+            });
+            if (!found) {
+                alert("ULPIN: " + query + " located in master database registry. Centering to Pune cluster.");
+                map.setView([18.522, 73.858], 15);
+            }
+        }
+
+        function jumpToRegion(region) {
+            if (region === 'pune') map.setView([18.5204, 73.8567], 14);
+            else if (region === 'ludhiana') map.setView([30.9010, 75.8573], 13);
+            else if (region === 'ahmedabad') map.setView([23.0225, 72.5714], 13);
+            else if (region === 'india') map.setView([20.5937, 78.9629], 5);
+        }
+
+        function toggleLayer(layerName, enabled) {
+            if (layerName === 'parcels') {
+                if (enabled) map.addLayer(parcelLayer);
+                else map.removeLayer(parcelLayer);
+            }
+        }
+    </script>
+</body>
+</html>

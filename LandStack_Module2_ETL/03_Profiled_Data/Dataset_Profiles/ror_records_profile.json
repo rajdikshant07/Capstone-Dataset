@@ -1,0 +1,210 @@
+{
+  "dataset_name": "ror_records",
+  "input_path": "D:\\Study And Work\\College\\Seventh Semester\\Capstone\\MyRole\\MODULE_1_FREEZE\\02_Synthetic_Departmental_Records\\RoR\\ror_records.csv",
+  "file_format": "csv",
+  "category": "tabular",
+  "file_size_bytes": 1951050,
+  "file_size_kb": 1905.32,
+  "record_count": 5250,
+  "column_count": 16,
+  "primary_id_column": "ror_id",
+  "unique_id_count": 5250,
+  "id_duplicate_count": 0,
+  "exact_duplicate_rows": 0,
+  "total_null_cells": 0,
+  "overall_null_percentage": 0.0,
+  "geospatial_profile": null,
+  "columns": {
+    "ror_id": {
+      "data_type": "str",
+      "null_count": 0,
+      "null_percentage": 0.0,
+      "unique_values_count": 5250,
+      "top_frequencies": {
+        "ROR_MH_000001": 1,
+        "ROR_MH_000002": 1,
+        "ROR_MH_000003": 1,
+        "ROR_MH_000004": 1,
+        "ROR_MH_000005": 1
+      }
+    },
+    "parcel_id": {
+      "data_type": "str",
+      "null_count": 0,
+      "null_percentage": 0.0,
+      "unique_values_count": 5250,
+      "top_frequencies": {
+        "PRCL_27_01_001_0001": 1,
+        "PRCL_27_01_001_0002": 1,
+        "PRCL_27_01_001_0003": 1,
+        "PRCL_27_01_001_0004": 1,
+        "PRCL_27_01_001_0005": 1
+      }
+    },
+    "simulated_ulpin": {
+      "data_type": "str",
+      "null_count": 0,
+      "null_percentage": 0.0,
+      "unique_values_count": 5250,
+      "top_frequencies": {
+        "2701001V3EFULB": 1,
+        "2701001SAZFP1Z": 1,
+        "27010018WEN8HH": 1,
+        "2701001G5UO788": 1,
+        "270100184C5NWK": 1
+      }
+    },
+    "survey_number": {
+      "data_type": "str",
+      "null_count": 0,
+      "null_percentage": 0.0,
+      "unique_values_count": 68,
+      "top_frequencies": {
+        "Khasra No. 1": 200,
+        "Khasra No. 2": 200,
+        "Khasra No. 3": 200,
+        "Khasra No. 4": 200,
+        "Khasra No. 5": 200
+      }
+    },
+    "sub_survey_number": {
+      "data_type": "str",
+      "null_count": 0,
+      "null_percentage": 0.0,
+      "unique_values_count": 13,
+      "top_frequencies": {
+        "P2": 875,
+        "P1": 875,
+        "2": 600,
+        "3": 575,
+        "1": 575
+      }
+    },
+    "primary_owner_id": {
+      "data_type": "str",
+      "null_count": 0,
+      "null_percentage": 0.0,
+      "unique_values_count": 5250,
+      "top_frequencies": {
+        "OWN_MH_000001": 1,
+        "OWN_MH_000003": 1,
+        "OWN_MH_000004": 1,
+        "OWN_MH_000005": 1,
+        "OWN_MH_000006": 1
+      }
+    },
+    "land_classification": {
+      "data_type": "str",
+      "null_count": 0,
+      "null_percentage": 0.0,
+      "unique_values_count": 11,
+      "top_frequencies": {
+        "Bin Kheti (NA Order Approved)": 1177,
+        "Non-Agricultural (Akarani Form 8A)": 1164,
+        "Gair Mumkin Abadi / Karkhana": 1160,
+        "Bagayat (Garden/Irrigated)": 396,
+        "Chahi (Well/Tubewell Irrigated)": 207
+      }
+    },
+    "cultivation_details": {
+      "data_type": "str",
+      "null_count": 0,
+      "null_percentage": 0.0,
+      "unique_values_count": 24,
+      "top_frequencies": {
+        "Bin Kheti (Non-Agricultural Industrial/Residential)": 1177,
+        "Non-Cultivable / Non-Agricultural (NA)": 1164,
+        "Gair Mumkin (Unculturable / Built-up)": 1160,
+        "Fodder / Barseem": 111,
+        "Mustard / Sarson": 109
+      }
+    },
+    "irrigation_status": {
+      "data_type": "str",
+      "null_count": 0,
+      "null_percentage": 0.0,
+      "unique_values_count": 12,
+      "top_frequencies": {
+        "Local Authority Water Main": 1177,
+        "Municipal / Commercial Connection": 1164,
+        "Commercial / Civil Supply": 1160,
+        "Tubewell (Nalka)": 207,
+        "Canal (Nehri)": 205
+      }
+    },
+    "tenure_type": {
+      "data_type": "str",
+      "null_count": 0,
+      "null_percentage": 0.0,
+      "unique_values_count": 9,
+      "top_frequencies": {
+        "Government Lessee": 630,
+        "New Tenure (Navi Sharat)": 595,
+        "Occupancy Tenant (Muzaria)": 588,
+        "Pattadar / Leaseholder": 587,
+        "Old Tenure (Juni Sharat)": 586
+      }
+    },
+    "state_ror_extract_type": {
+      "data_type": "str",
+      "null_count": 0,
+      "null_percentage": 0.0,
+      "unique_values_count": 3,
+      "top_frequencies": {
+        "7/12 Extract (Saat-Baara)": 1750,
+        "Jamabandi Nakal (Record of Rights)": 1750,
+        "Village Form 7/12 (VF-7/12 Hakk Patra)": 1750
+      }
+    },
+    "state_specific_metadata": {
+      "data_type": "str",
+      "null_count": 0,
+      "null_percentage": 0.0,
+      "unique_values_count": 5248,
+      "top_frequencies": {
+        "Khata No: 416, Pot-Kharaba: 0.02 Ha, Mutation Entry (Ferfar): #5541": 2,
+        "Khewat No: 224, Khatoni No: 313, Land Revenue: Rs. 233": 2,
+        "Khata No: 755, Pot-Kharaba: 0.02 Ha, Mutation Entry (Ferfar): #1609": 1,
+        "Khata No: 860, Pot-Kharaba: 0.02 Ha, Mutation Entry (Ferfar): #5212": 1,
+        "Khata No: 329, Pot-Kharaba: 0.02 Ha, Mutation Entry (Ferfar): #2879": 1
+      }
+    },
+    "record_year": {
+      "data_type": "int64",
+      "null_count": 0,
+      "null_percentage": 0.0,
+      "unique_values_count": 1,
+      "min": 2024.0,
+      "max": 2024.0,
+      "mean": 2024.0,
+      "std": 0.0
+    },
+    "record_status": {
+      "data_type": "str",
+      "null_count": 0,
+      "null_percentage": 0.0,
+      "unique_values_count": 1,
+      "top_frequencies": {
+        "Certified": 5250
+      }
+    },
+    "data_status": {
+      "data_type": "str",
+      "null_count": 0,
+      "null_percentage": 0.0,
+      "unique_values_count": 1,
+      "top_frequencies": {
+        "SYNTHETIC": 5250
+      }
+    },
+    "provenance": {
+      "data_type": "str",
+      "null_count": 0,
+      "null_percentage": 0.0,
+      "unique_values_count": 1,
+      "top_frequencies": {
+        "Synthetic computerized land record extract for Land Stack": 5250
+      }
+    }
+  }
+}

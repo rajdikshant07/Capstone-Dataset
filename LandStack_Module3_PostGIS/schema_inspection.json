@@ -1,0 +1,1447 @@
+{
+  "states": {
+    "count": 3,
+    "columns": {
+      "state_id": {
+        "dtype": "str",
+        "nulls": 0,
+        "sample": "MH"
+      },
+      "state_code": {
+        "dtype": "str",
+        "nulls": 0,
+        "sample": "27"
+      },
+      "state_name": {
+        "dtype": "str",
+        "nulls": 0,
+        "sample": "Maharashtra"
+      },
+      "state_abbr": {
+        "dtype": "str",
+        "nulls": 0,
+        "sample": "MH"
+      },
+      "ref_latitude": {
+        "dtype": "float64",
+        "nulls": 0,
+        "sample": "19.7515"
+      },
+      "ref_longitude": {
+        "dtype": "float64",
+        "nulls": 0,
+        "sample": "75.7139"
+      },
+      "sample_district_count": {
+        "dtype": "int32",
+        "nulls": 0,
+        "sample": "5"
+      },
+      "sample_village_count": {
+        "dtype": "int32",
+        "nulls": 0,
+        "sample": "25"
+      },
+      "boundary_type": {
+        "dtype": "str",
+        "nulls": 0,
+        "sample": "SYNTHETIC_STATE_ENVELOPE"
+      },
+      "crs": {
+        "dtype": "str",
+        "nulls": 0,
+        "sample": "EPSG:4326 (WGS 84 - 2D Geographic Coordinate Reference System)"
+      },
+      "data_status": {
+        "dtype": "str",
+        "nulls": 0,
+        "sample": "SYNTHETIC"
+      },
+      "provenance": {
+        "dtype": "str",
+        "nulls": 0,
+        "sample": "Generated synthetic state envelope for Land Stack demonstration"
+      },
+      "geometry": {
+        "dtype": "geometry",
+        "nulls": 0,
+        "sample": "POLYGON ((79.5382 16.285, 79.5382 21.5658, 73.3398 21.5658, 73.3398 16.285, 79.5382 16.285))"
+      }
+    }
+  },
+  "districts": {
+    "count": 15,
+    "columns": {
+      "district_id": {
+        "dtype": "str",
+        "nulls": 0,
+        "sample": "MH_PUN"
+      },
+      "district_code": {
+        "dtype": "str",
+        "nulls": 0,
+        "sample": "01"
+      },
+      "district_name": {
+        "dtype": "str",
+        "nulls": 0,
+        "sample": "Pune"
+      },
+      "state_id": {
+        "dtype": "str",
+        "nulls": 0,
+        "sample": "MH"
+      },
+      "state_name": {
+        "dtype": "str",
+        "nulls": 0,
+        "sample": "Maharashtra"
+      },
+      "headquarters": {
+        "dtype": "str",
+        "nulls": 0,
+        "sample": "Pune"
+      },
+      "latitude": {
+        "dtype": "float64",
+        "nulls": 0,
+        "sample": "18.5204"
+      },
+      "longitude": {
+        "dtype": "float64",
+        "nulls": 0,
+        "sample": "73.8567"
+      },
+      "sample_village_count": {
+        "dtype": "int32",
+        "nulls": 0,
+        "sample": "5"
+      },
+      "boundary_type": {
+        "dtype": "str",
+        "nulls": 0,
+        "sample": "SYNTHETIC_ENVELOPE"
+      },
+      "data_status": {
+        "dtype": "str",
+        "nulls": 0,
+        "sample": "SYNTHETIC"
+      },
+      "provenance": {
+        "dtype": "str",
+        "nulls": 0,
+        "sample": "Generated synthetic district anchor for Land Stack simulation"
+      },
+      "geometry": {
+        "dtype": "geometry",
+        "nulls": 0,
+        "sample": "POLYGON ((74.1067 18.3004, 74.1067 18.7404, 73.6067 18.7404, 73.6067 18.3004, 74.1067 18.3004))"
+      }
+    }
+  },
+  "villages": {
+    "count": 75,
+    "columns": {
+      "village_id": {
+        "dtype": "str",
+        "nulls": 0,
+        "sample": "VIL_MH_PUN_001"
+      },
+      "village_code": {
+        "dtype": "str",
+        "nulls": 0,
+        "sample": "001"
+      },
+      "village_name": {
+        "dtype": "str",
+        "nulls": 0,
+        "sample": "Wagholi"
+      },
+      "district_id": {
+        "dtype": "str",
+        "nulls": 0,
+        "sample": "MH_PUN"
+      },
+      "district_name": {
+        "dtype": "str",
+        "nulls": 0,
+        "sample": "Pune"
+      },
+      "state_id": {
+        "dtype": "str",
+        "nulls": 0,
+        "sample": "MH"
+      },
+      "state_name": {
+        "dtype": "str",
+        "nulls": 0,
+        "sample": "Maharashtra"
+      },
+      "village_type": {
+        "dtype": "str",
+        "nulls": 0,
+        "sample": "Peri-Urban"
+      },
+      "population_category": {
+        "dtype": "str",
+        "nulls": 0,
+        "sample": "Medium"
+      },
+      "target_parcel_count": {
+        "dtype": "int32",
+        "nulls": 0,
+        "sample": "70"
+      },
+      "centroid_latitude": {
+        "dtype": "float64",
+        "nulls": 0,
+        "sample": "18.5654"
+      },
+      "centroid_longitude": {
+        "dtype": "float64",
+        "nulls": 0,
+        "sample": "73.9387"
+      },
+      "boundary_type": {
+        "dtype": "str",
+        "nulls": 0,
+        "sample": "SYNTHETIC_CADASTRAL_ZONE"
+      },
+      "data_status": {
+        "dtype": "str",
+        "nulls": 0,
+        "sample": "SYNTHETIC"
+      },
+      "provenance": {
+        "dtype": "str",
+        "nulls": 0,
+        "sample": "Generated synthetic village zone for Land Stack demonstration"
+      },
+      "geometry": {
+        "dtype": "geometry",
+        "nulls": 0,
+        "sample": "POLYGON ((73.9567 18.5494, 73.9567 18.5814, 73.9207 18.5814, 73.9207 18.5494, 73.9567 18.5494))"
+      }
+    }
+  },
+  "parcels": {
+    "count": 5250,
+    "columns": {
+      "parcel_id": {
+        "dtype": "str",
+        "nulls": 0,
+        "sample": "PRCL_27_01_001_0001"
+      },
+      "state_id": {
+        "dtype": "str",
+        "nulls": 0,
+        "sample": "MH"
+      },
+      "state_name": {
+        "dtype": "str",
+        "nulls": 0,
+        "sample": "Maharashtra"
+      },
+      "district_id": {
+        "dtype": "str",
+        "nulls": 0,
+        "sample": "MH_PUN"
+      },
+      "district_name": {
+        "dtype": "str",
+        "nulls": 0,
+        "sample": "Pune"
+      },
+      "village_id": {
+        "dtype": "str",
+        "nulls": 0,
+        "sample": "VIL_MH_PUN_001"
+      },
+      "village_name": {
+        "dtype": "str",
+        "nulls": 0,
+        "sample": "Wagholi"
+      },
+      "survey_number": {
+        "dtype": "str",
+        "nulls": 0,
+        "sample": "Gat No. 1"
+      },
+      "sub_survey_number": {
+        "dtype": "str",
+        "nulls": 0,
+        "sample": "2"
+      },
+      "parcel_number": {
+        "dtype": "int32",
+        "nulls": 0,
+        "sample": "1"
+      },
+      "land_type": {
+        "dtype": "str",
+        "nulls": 0,
+        "sample": "Non-Agricultural"
+      },
+      "land_use_category": {
+        "dtype": "str",
+        "nulls": 0,
+        "sample": "Commercial"
+      },
+      "area_sq_m": {
+        "dtype": "float64",
+        "nulls": 0,
+        "sample": "3532.91"
+      },
+      "area_hectares": {
+        "dtype": "float64",
+        "nulls": 0,
+        "sample": "0.3533"
+      },
+      "perimeter_m": {
+        "dtype": "float64",
+        "nulls": 0,
+        "sample": "250.75"
+      },
+      "centroid_latitude": {
+        "dtype": "float64",
+        "nulls": 0,
+        "sample": "18.565503"
+      },
+      "centroid_longitude": {
+        "dtype": "float64",
+        "nulls": 0,
+        "sample": "73.938913"
+      },
+      "simulated_ulpin": {
+        "dtype": "str",
+        "nulls": 0,
+        "sample": "2701001V3EFULB"
+      },
+      "record_status": {
+        "dtype": "str",
+        "nulls": 0,
+        "sample": "Active"
+      },
+      "created_at": {
+        "dtype": "datetime64[ms]",
+        "nulls": 0,
+        "sample": "2021-10-09 00:00:00"
+      },
+      "updated_at": {
+        "dtype": "datetime64[ms]",
+        "nulls": 0,
+        "sample": "2024-05-05 00:00:00"
+      },
+      "data_status": {
+        "dtype": "str",
+        "nulls": 0,
+        "sample": "SYNTHETIC"
+      },
+      "geometry": {
+        "dtype": "geometry",
+        "nulls": 0,
+        "sample": "POLYGON ((73.93856293648928 18.565732344835805, 73.93860237748119 18.56573324747163, 73.93940638510138 18.565649273407598, 73.93912351748203 18.565252915567314, 73.93853090399863 18.565326472668797, 73.93856293648928 18.565732344835805))"
+      }
+    }
+  },
+  "ulpin_records": {
+    "count": 5250,
+    "columns": {
+      "ulpin": {
+        "dtype": "str",
+        "nulls": 0,
+        "sample": "2701001V3EFULB"
+      },
+      "parcel_id": {
+        "dtype": "str",
+        "nulls": 0,
+        "sample": "PRCL_27_01_001_0001"
+      },
+      "state_id": {
+        "dtype": "str",
+        "nulls": 0,
+        "sample": "MH"
+      },
+      "state_code": {
+        "dtype": "int64",
+        "nulls": 0,
+        "sample": "27"
+      },
+      "district_id": {
+        "dtype": "str",
+        "nulls": 0,
+        "sample": "MH_PUN"
+      },
+      "district_code": {
+        "dtype": "int64",
+        "nulls": 0,
+        "sample": "1"
+      },
+      "village_id": {
+        "dtype": "str",
+        "nulls": 0,
+        "sample": "VIL_MH_PUN_001"
+      },
+      "village_code": {
+        "dtype": "int64",
+        "nulls": 0,
+        "sample": "1"
+      },
+      "centroid_latitude": {
+        "dtype": "float64",
+        "nulls": 0,
+        "sample": "18.565503"
+      },
+      "centroid_longitude": {
+        "dtype": "float64",
+        "nulls": 0,
+        "sample": "73.938913"
+      },
+      "generation_method": {
+        "dtype": "str",
+        "nulls": 0,
+        "sample": "DETERMINISTIC_GEO_BASE36_SIMULATION"
+      },
+      "generation_timestamp": {
+        "dtype": "str",
+        "nulls": 0,
+        "sample": "2026-11-02T19:01:52.259627+00:00"
+      },
+      "uniqueness_status": {
+        "dtype": "str",
+        "nulls": 0,
+        "sample": "GUARANTEED_UNIQUE"
+      },
+      "data_status": {
+        "dtype": "str",
+        "nulls": 0,
+        "sample": "SIMULATED"
+      },
+      "disclaimer": {
+        "dtype": "str",
+        "nulls": 0,
+        "sample": "Simulated 14-char identifier for DPI demonstration; not official GoI Bhu-Aadhaar."
+      }
+    }
+  },
+  "survey_numbers": {
+    "count": 5250,
+    "columns": {
+      "survey_id": {
+        "dtype": "str",
+        "nulls": 0,
+        "sample": "SRV_MH_000001"
+      },
+      "survey_number": {
+        "dtype": "str",
+        "nulls": 0,
+        "sample": "Gat No. 1"
+      },
+      "sub_survey_number": {
+        "dtype": "str",
+        "nulls": 0,
+        "sample": "2"
+      },
+      "full_survey_reference": {
+        "dtype": "str",
+        "nulls": 0,
+        "sample": "Gat No. 1/2"
+      },
+      "parcel_id": {
+        "dtype": "str",
+        "nulls": 0,
+        "sample": "PRCL_27_01_001_0001"
+      },
+      "simulated_ulpin": {
+        "dtype": "str",
+        "nulls": 0,
+        "sample": "2701001V3EFULB"
+      },
+      "village_id": {
+        "dtype": "str",
+        "nulls": 0,
+        "sample": "VIL_MH_PUN_001"
+      },
+      "district_id": {
+        "dtype": "str",
+        "nulls": 0,
+        "sample": "MH_PUN"
+      },
+      "state_id": {
+        "dtype": "str",
+        "nulls": 0,
+        "sample": "MH"
+      },
+      "survey_year": {
+        "dtype": "int64",
+        "nulls": 0,
+        "sample": "2023"
+      },
+      "survey_type": {
+        "dtype": "str",
+        "nulls": 0,
+        "sample": "Cadastral Resurvey (ETS/DGPS)"
+      },
+      "survey_status": {
+        "dtype": "str",
+        "nulls": 0,
+        "sample": "Finalized"
+      },
+      "data_status": {
+        "dtype": "str",
+        "nulls": 0,
+        "sample": "SYNTHETIC"
+      },
+      "provenance": {
+        "dtype": "str",
+        "nulls": 0,
+        "sample": "Simulated cadastral survey reference for Land Stack"
+      }
+    }
+  },
+  "land_use": {
+    "count": 5250,
+    "columns": {
+      "land_use_id": {
+        "dtype": "str",
+        "nulls": 0,
+        "sample": "LU_MH_000001"
+      },
+      "parcel_id": {
+        "dtype": "str",
+        "nulls": 0,
+        "sample": "PRCL_27_01_001_0001"
+      },
+      "simulated_ulpin": {
+        "dtype": "str",
+        "nulls": 0,
+        "sample": "2701001V3EFULB"
+      },
+      "state_id": {
+        "dtype": "str",
+        "nulls": 0,
+        "sample": "MH"
+      },
+      "state_name": {
+        "dtype": "str",
+        "nulls": 0,
+        "sample": "Maharashtra"
+      },
+      "district_id": {
+        "dtype": "str",
+        "nulls": 0,
+        "sample": "MH_PUN"
+      },
+      "district_name": {
+        "dtype": "str",
+        "nulls": 0,
+        "sample": "Pune"
+      },
+      "village_id": {
+        "dtype": "str",
+        "nulls": 0,
+        "sample": "VIL_MH_PUN_001"
+      },
+      "village_name": {
+        "dtype": "str",
+        "nulls": 0,
+        "sample": "Wagholi"
+      },
+      "land_use_category": {
+        "dtype": "str",
+        "nulls": 0,
+        "sample": "Built-up Area"
+      },
+      "land_use_subcategory": {
+        "dtype": "str",
+        "nulls": 0,
+        "sample": "Commercial Retail & Market Yard"
+      },
+      "parcel_category": {
+        "dtype": "str",
+        "nulls": 0,
+        "sample": "Commercial"
+      },
+      "classification_year": {
+        "dtype": "int32",
+        "nulls": 0,
+        "sample": "2024"
+      },
+      "classification_source": {
+        "dtype": "str",
+        "nulls": 0,
+        "sample": "Simulated Multi-Spectral Optical Satellite Classification (Sentinel-2 10m L2A Simulation)"
+      },
+      "confidence_score": {
+        "dtype": "float64",
+        "nulls": 0,
+        "sample": "0.863"
+      },
+      "area_sq_m": {
+        "dtype": "float64",
+        "nulls": 0,
+        "sample": "3532.91"
+      },
+      "area_hectares": {
+        "dtype": "float64",
+        "nulls": 0,
+        "sample": "0.3533"
+      },
+      "data_status": {
+        "dtype": "str",
+        "nulls": 0,
+        "sample": "SYNTHETIC"
+      },
+      "provenance": {
+        "dtype": "str",
+        "nulls": 0,
+        "sample": "Simulated raster-to-cadastral zonal aggregation for Land Stack Module 1"
+      },
+      "geometry": {
+        "dtype": "geometry",
+        "nulls": 0,
+        "sample": "POLYGON ((73.93856293648928 18.565732344835805, 73.93860237748119 18.56573324747163, 73.93940638510138 18.565649273407598, 73.93912351748203 18.565252915567314, 73.93853090399863 18.565326472668797, 73.93856293648928 18.565732344835805))"
+      }
+    }
+  },
+  "roads": {
+    "count": 375,
+    "columns": {
+      "road_id": {
+        "dtype": "str",
+        "nulls": 0,
+        "sample": "RD_MH_00001"
+      },
+      "road_name": {
+        "dtype": "str",
+        "nulls": 0,
+        "sample": "Maharashtra Arterial Highway Corridor Pune"
+      },
+      "state_id": {
+        "dtype": "str",
+        "nulls": 0,
+        "sample": "MH"
+      },
+      "state_name": {
+        "dtype": "str",
+        "nulls": 0,
+        "sample": "Maharashtra"
+      },
+      "district_id": {
+        "dtype": "str",
+        "nulls": 0,
+        "sample": "MH_PUN"
+      },
+      "district_name": {
+        "dtype": "str",
+        "nulls": 0,
+        "sample": "Pune"
+      },
+      "village_id": {
+        "dtype": "str",
+        "nulls": 0,
+        "sample": "REGIONAL_CORRIDOR"
+      },
+      "village_name": {
+        "dtype": "str",
+        "nulls": 0,
+        "sample": "Multiple Jurisdictions"
+      },
+      "road_category": {
+        "dtype": "str",
+        "nulls": 0,
+        "sample": "State Highway"
+      },
+      "road_surface": {
+        "dtype": "str",
+        "nulls": 0,
+        "sample": "Bituminous (Asphalt)"
+      },
+      "road_width_m": {
+        "dtype": "float64",
+        "nulls": 0,
+        "sample": "14.0"
+      },
+      "road_length_m": {
+        "dtype": "float64",
+        "nulls": 0,
+        "sample": "106832.96"
+      },
+      "connectivity_info": {
+        "dtype": "str",
+        "nulls": 0,
+        "sample": "Interconnects Pune HQ with state transport spine"
+      },
+      "data_status": {
+        "dtype": "str",
+        "nulls": 0,
+        "sample": "SYNTHETIC"
+      },
+      "provenance": {
+        "dtype": "str",
+        "nulls": 0,
+        "sample": "Synthetic road centerline alignment for demonstration"
+      },
+      "geometry": {
+        "dtype": "geometry",
+        "nulls": 0,
+        "sample": "LINESTRING (73.6367 18.4404, 73.8067 18.5004, 73.9367 18.5604, 74.0967 18.6404)"
+      }
+    }
+  },
+  "water_bodies": {
+    "count": 105,
+    "columns": {
+      "waterbody_id": {
+        "dtype": "str",
+        "nulls": 0,
+        "sample": "WB_MH_00001"
+      },
+      "waterbody_name": {
+        "dtype": "str",
+        "nulls": 0,
+        "sample": "Pune Main Drainage River"
+      },
+      "state_id": {
+        "dtype": "str",
+        "nulls": 0,
+        "sample": "MH"
+      },
+      "state_name": {
+        "dtype": "str",
+        "nulls": 0,
+        "sample": "Maharashtra"
+      },
+      "district_id": {
+        "dtype": "str",
+        "nulls": 0,
+        "sample": "MH_PUN"
+      },
+      "district_name": {
+        "dtype": "str",
+        "nulls": 0,
+        "sample": "Pune"
+      },
+      "village_id": {
+        "dtype": "str",
+        "nulls": 0,
+        "sample": "REGIONAL_BASIN"
+      },
+      "village_name": {
+        "dtype": "str",
+        "nulls": 0,
+        "sample": "Multiple Jurisdictions"
+      },
+      "waterbody_type": {
+        "dtype": "str",
+        "nulls": 0,
+        "sample": "River"
+      },
+      "geometry_type": {
+        "dtype": "str",
+        "nulls": 0,
+        "sample": "Polygon"
+      },
+      "perennial_status": {
+        "dtype": "str",
+        "nulls": 0,
+        "sample": "Perennial"
+      },
+      "approx_area_sq_m": {
+        "dtype": "float64",
+        "nulls": 0,
+        "sample": "16497658.88"
+      },
+      "approx_length_m": {
+        "dtype": "float64",
+        "nulls": 0,
+        "sample": "54246.95"
+      },
+      "data_status": {
+        "dtype": "str",
+        "nulls": 0,
+        "sample": "SYNTHETIC"
+      },
+      "provenance": {
+        "dtype": "str",
+        "nulls": 0,
+        "sample": "Synthetic river channel envelope for spatial buffer queries"
+      },
+      "geometry": {
+        "dtype": "geometry",
+        "nulls": 0,
+        "sample": "POLYGON ((73.80729203965147 18.60166865639599, 73.80738627473231 18.601620256936794, 73.80747658027472 18.60156487041207, 73.95747658027472 18.50156487041207, 73.95759625815953 18.501475509791437, 74.07759625815953 18.401475509791435, 74.07769736082568 18.40138248225603, 74.07778885836186 18.401279992879417, 74.07786986959678 18.401169028690322, 74.07793961434797 18.401050658334547, 74.07799742093535 18.400926021783324, 74.07804273264988 18.400796319354775, 74.07807511311498 18.40066280015419, 74.07809425048906 18.400526750044456, 74.07809996046876 18.400389479262508, 74.07809218806385 18.40025230980101, 74.07807100812684 18.40011656267687, 74.0780366246321 18.39998354520909, 74.07798936871148 18.399854538428606, 74.07792969546533 18.39973078474123, 74.07785817957962 18.39961347596263, 74.07777550979144 18.399503741840466, 74.07768248225604 18.399402639174326, 74.07757999287942 18.399311141638147, 74.07746902869033 18.39923013040322, 74.07735065833455 18.39916038565203, 74.07722602178333 18.399102579064653, 74.07709631935478 18.399057267350127, 74.07696280015419 18.39902488688503, 74.07682675004446 18.39900574951094, 74.07668947926251 18.39900003953124, 74.07655230980102 18.399007811936148, 74.07641656267687 18.39902899187316, 74.0762835452091 18.3990633753679, 74.07615453842861 18.399110631288522, 74.07603078474123 18.399170304534675, 74.07591347596264 18.39924182042038, 74.07580374184047 18.39932449020856, 73.95586119402503 18.49927661338809, 73.80601175485731 18.599176239499915, 73.65610796034854 18.669131343604004, 73.65598646110928 18.66919548256491, 73.65587183363961 18.66927122168717, 73.65576518186471 18.669357831561634, 73.65566753289947 18.669454478087868, 73.65557982715681 18.669560230506992, 73.65550290929099 18.669674070365396, 73.65543752006309 18.669794901323016, 73.65538428920712 18.669921559711675, 73.65534372936533 18.670052825741855, 73.65531623115116 18.67018743524992, 73.65530205938745 18.670324091872736, 73.65530135055603 18.67046147953231, 73.65531411148335 18.67059827511038, 73.65534021927468 18.670733161190746, 73.65537942249772 18.670864838746724, 73.65543134360401 18.67099203965146, 73.65549548256492 18.671113538890715, 73.65557122168717 18.67122816636039, 73.65565783156164 18.671334818135293, 73.65575447808787 18.67143246710053, 73.65586023050699 18.671520172843184, 73.6559740703654 18.67159709070901, 73.65609490132302 18.671662479936913, 73.65622155971168 18.67171571079288, 73.65635282574186 18.671756270634674, 73.65648743524993 18.67178376884884, 73.65662409187274 18.671797940612546, 73.6567614795323 18.671798649443964, 73.65689827511038 18.671785888516656, 73.65703316119075 18.671759780725328, 73.65716483874672 18.671720577502285, 73.65729203965147 18.67166865639599, 73.80729203965147 18.60166865639599))"
+      }
+    }
+  },
+  "utilities": {
+    "count": 900,
+    "columns": {
+      "utility_id": {
+        "dtype": "str",
+        "nulls": 0,
+        "sample": "UTL_GJ_000001"
+      },
+      "utility_type": {
+        "dtype": "str",
+        "nulls": 0,
+        "sample": "Electricity Distribution Line (11kV)"
+      },
+      "parcel_id": {
+        "dtype": "str",
+        "nulls": 0,
+        "sample": "MULTIPLE_PARCEL_RIGHT_OF_WAY"
+      },
+      "simulated_ulpin": {
+        "dtype": "str",
+        "nulls": 0,
+        "sample": "CORRIDOR_OVERLAY"
+      },
+      "village_id": {
+        "dtype": "str",
+        "nulls": 0,
+        "sample": "VIL_GJ_AMD_001"
+      },
+      "village_name": {
+        "dtype": "str",
+        "nulls": 0,
+        "sample": "Sanand"
+      },
+      "district_id": {
+        "dtype": "str",
+        "nulls": 0,
+        "sample": "GJ_AMD"
+      },
+      "state_id": {
+        "dtype": "str",
+        "nulls": 0,
+        "sample": "GJ"
+      },
+      "installation_year": {
+        "dtype": "int32",
+        "nulls": 0,
+        "sample": "2012"
+      },
+      "operational_status": {
+        "dtype": "str",
+        "nulls": 0,
+        "sample": "Operational"
+      },
+      "capacity_spec": {
+        "dtype": "str",
+        "nulls": 0,
+        "sample": "11 kV High Tension 3-Phase Overhead Cable"
+      },
+      "data_status": {
+        "dtype": "str",
+        "nulls": 0,
+        "sample": "SYNTHETIC"
+      },
+      "provenance": {
+        "dtype": "str",
+        "nulls": 0,
+        "sample": "Synthetic utility transmission corridor"
+      },
+      "geometry": {
+        "dtype": "geometry",
+        "nulls": 0,
+        "sample": "LINESTRING (72.42275848571428 22.98563935714286, 72.42975848571429 22.99163935714286, 72.43575848571429 22.99563935714286, 72.43975848571428 22.99963935714286)"
+      }
+    }
+  },
+  "land_restrictions": {
+    "count": 450,
+    "columns": {
+      "restriction_id": {
+        "dtype": "str",
+        "nulls": 0,
+        "sample": "RES_GJ_00001"
+      },
+      "parcel_id": {
+        "dtype": "str",
+        "nulls": 0,
+        "sample": "PRCL_24_05_005_0059"
+      },
+      "simulated_ulpin": {
+        "dtype": "str",
+        "nulls": 0,
+        "sample": "24050059DXWX26"
+      },
+      "state_id": {
+        "dtype": "str",
+        "nulls": 0,
+        "sample": "GJ"
+      },
+      "district_id": {
+        "dtype": "str",
+        "nulls": 0,
+        "sample": "GJ_GND"
+      },
+      "village_id": {
+        "dtype": "str",
+        "nulls": 0,
+        "sample": "VIL_GJ_GND_005"
+      },
+      "restriction_type": {
+        "dtype": "str",
+        "nulls": 0,
+        "sample": "Environmental restriction"
+      },
+      "description": {
+        "dtype": "str",
+        "nulls": 0,
+        "sample": "Prohibited non-forest industrial activity within 500m eco-sensitive buffer"
+      },
+      "effective_date": {
+        "dtype": "datetime64[ms]",
+        "nulls": 0,
+        "sample": "2021-07-07 00:00:00"
+      },
+      "expiry_date": {
+        "dtype": "datetime64[ms]",
+        "nulls": 374,
+        "sample": "2026-12-05 00:00:00"
+      },
+      "status": {
+        "dtype": "str",
+        "nulls": 0,
+        "sample": "Active"
+      },
+      "issuing_authority": {
+        "dtype": "str",
+        "nulls": 0,
+        "sample": "State Environment Impact Assessment Authority (SEIAA), Gujarat"
+      },
+      "data_status": {
+        "dtype": "str",
+        "nulls": 0,
+        "sample": "SYNTHETIC"
+      },
+      "provenance": {
+        "dtype": "str",
+        "nulls": 0,
+        "sample": "Synthetic statutory / legal restriction register for demonstration"
+      },
+      "geometry": {
+        "dtype": "geometry",
+        "nulls": 0,
+        "sample": "POLYGON ((72.60536047511575 23.262646566145516, 72.60330767607651 23.261712973951834, 72.60282836311725 23.261812225071488, 72.60037516330377 23.2646, 72.60481424971339 23.2646, 72.60536047511575 23.262646566145516))"
+      }
+    }
+  },
+  "ownership_records": {
+    "count": 6748,
+    "columns": {
+      "owner_id": {
+        "dtype": "str",
+        "nulls": 0,
+        "sample": "OWN_MH_000001"
+      },
+      "parcel_id": {
+        "dtype": "str",
+        "nulls": 0,
+        "sample": "PRCL_27_01_001_0001"
+      },
+      "simulated_ulpin": {
+        "dtype": "str",
+        "nulls": 0,
+        "sample": "2701001V3EFULB"
+      },
+      "owner_name": {
+        "dtype": "str",
+        "nulls": 0,
+        "sample": "Ashok Shinde"
+      },
+      "ownership_type": {
+        "dtype": "str",
+        "nulls": 0,
+        "sample": "Joint"
+      },
+      "ownership_percentage": {
+        "dtype": "float64",
+        "nulls": 0,
+        "sample": "50.0"
+      },
+      "fictional_address": {
+        "dtype": "str",
+        "nulls": 0,
+        "sample": "Plot 54, Near Shivaji Chowk, Wagholi, Pune, Maharashtra - 411001"
+      },
+      "state_id": {
+        "dtype": "str",
+        "nulls": 0,
+        "sample": "MH"
+      },
+      "district_id": {
+        "dtype": "str",
+        "nulls": 0,
+        "sample": "MH_PUN"
+      },
+      "village_id": {
+        "dtype": "str",
+        "nulls": 0,
+        "sample": "VIL_MH_PUN_001"
+      },
+      "acquisition_date": {
+        "dtype": "str",
+        "nulls": 0,
+        "sample": "2010-04-19"
+      },
+      "ownership_status": {
+        "dtype": "str",
+        "nulls": 0,
+        "sample": "Active"
+      },
+      "data_status": {
+        "dtype": "str",
+        "nulls": 0,
+        "sample": "SYNTHETIC"
+      },
+      "provenance": {
+        "dtype": "str",
+        "nulls": 0,
+        "sample": "Synthetic joint co-ownership fractional title"
+      }
+    }
+  },
+  "ror_records": {
+    "count": 5250,
+    "columns": {
+      "ror_id": {
+        "dtype": "str",
+        "nulls": 0,
+        "sample": "ROR_MH_000001"
+      },
+      "parcel_id": {
+        "dtype": "str",
+        "nulls": 0,
+        "sample": "PRCL_27_01_001_0001"
+      },
+      "simulated_ulpin": {
+        "dtype": "str",
+        "nulls": 0,
+        "sample": "2701001V3EFULB"
+      },
+      "survey_number": {
+        "dtype": "str",
+        "nulls": 0,
+        "sample": "Gat No. 1"
+      },
+      "sub_survey_number": {
+        "dtype": "str",
+        "nulls": 0,
+        "sample": "2"
+      },
+      "primary_owner_id": {
+        "dtype": "str",
+        "nulls": 0,
+        "sample": "OWN_MH_000001"
+      },
+      "land_classification": {
+        "dtype": "str",
+        "nulls": 0,
+        "sample": "Non-Agricultural (Akarani Form 8A)"
+      },
+      "cultivation_details": {
+        "dtype": "str",
+        "nulls": 0,
+        "sample": "Non-Cultivable / Non-Agricultural (NA)"
+      },
+      "irrigation_status": {
+        "dtype": "str",
+        "nulls": 0,
+        "sample": "Municipal / Commercial Connection"
+      },
+      "tenure_type": {
+        "dtype": "str",
+        "nulls": 0,
+        "sample": "Occupant Class I (Bhogavatdar Varg-1)"
+      },
+      "state_ror_extract_type": {
+        "dtype": "str",
+        "nulls": 0,
+        "sample": "7/12 Extract (Saat-Baara)"
+      },
+      "state_specific_metadata": {
+        "dtype": "str",
+        "nulls": 0,
+        "sample": "Khata No: 755, Pot-Kharaba: 0.02 Ha, Mutation Entry (Ferfar): #1609"
+      },
+      "record_year": {
+        "dtype": "int64",
+        "nulls": 0,
+        "sample": "2024"
+      },
+      "record_status": {
+        "dtype": "str",
+        "nulls": 0,
+        "sample": "Certified"
+      },
+      "data_status": {
+        "dtype": "str",
+        "nulls": 0,
+        "sample": "SYNTHETIC"
+      },
+      "provenance": {
+        "dtype": "str",
+        "nulls": 0,
+        "sample": "Synthetic computerized land record extract for Land Stack"
+      }
+    }
+  },
+  "property_registration": {
+    "count": 2500,
+    "columns": {
+      "registration_id": {
+        "dtype": "str",
+        "nulls": 0,
+        "sample": "REG_MH_000001"
+      },
+      "parcel_id": {
+        "dtype": "str",
+        "nulls": 0,
+        "sample": "PRCL_27_05_001_0038"
+      },
+      "simulated_ulpin": {
+        "dtype": "str",
+        "nulls": 0,
+        "sample": "2705001MPRQKBK"
+      },
+      "deed_number": {
+        "dtype": "str",
+        "nulls": 0,
+        "sample": "DOC-MH-2020-2680"
+      },
+      "deed_type": {
+        "dtype": "str",
+        "nulls": 0,
+        "sample": "Gift Deed"
+      },
+      "seller_owner_id": {
+        "dtype": "str",
+        "nulls": 0,
+        "sample": "OWN_MH_002254"
+      },
+      "buyer_owner_id": {
+        "dtype": "str",
+        "nulls": 0,
+        "sample": "OWN_MH_002007"
+      },
+      "registration_date": {
+        "dtype": "str",
+        "nulls": 0,
+        "sample": "2020-03-13"
+      },
+      "transaction_value_inr": {
+        "dtype": "float64",
+        "nulls": 0,
+        "sample": "12647000.0"
+      },
+      "stamp_duty_inr": {
+        "dtype": "float64",
+        "nulls": 0,
+        "sample": "758820.0"
+      },
+      "registration_fee_inr": {
+        "dtype": "float64",
+        "nulls": 0,
+        "sample": "30000.0"
+      },
+      "sub_registrar_office": {
+        "dtype": "str",
+        "nulls": 0,
+        "sample": "SRO Karveer (Kolhapur)"
+      },
+      "registration_status": {
+        "dtype": "str",
+        "nulls": 0,
+        "sample": "Registered"
+      },
+      "data_status": {
+        "dtype": "str",
+        "nulls": 0,
+        "sample": "SYNTHETIC"
+      },
+      "provenance": {
+        "dtype": "str",
+        "nulls": 0,
+        "sample": "Synthetic computerized property registration deed transaction"
+      }
+    }
+  },
+  "property_tax": {
+    "count": 10500,
+    "columns": {
+      "tax_id": {
+        "dtype": "str",
+        "nulls": 0,
+        "sample": "TAX_MH_0000001"
+      },
+      "parcel_id": {
+        "dtype": "str",
+        "nulls": 0,
+        "sample": "PRCL_27_01_001_0001"
+      },
+      "simulated_ulpin": {
+        "dtype": "str",
+        "nulls": 0,
+        "sample": "2701001V3EFULB"
+      },
+      "financial_year": {
+        "dtype": "str",
+        "nulls": 0,
+        "sample": "2023-2024"
+      },
+      "taxable_value_inr": {
+        "dtype": "float64",
+        "nulls": 0,
+        "sample": "29765412.7"
+      },
+      "tax_amount_inr": {
+        "dtype": "float64",
+        "nulls": 0,
+        "sample": "178684.24"
+      },
+      "penalty_inr": {
+        "dtype": "float64",
+        "nulls": 0,
+        "sample": "0.0"
+      },
+      "total_payable_inr": {
+        "dtype": "float64",
+        "nulls": 0,
+        "sample": "178684.24"
+      },
+      "payment_status": {
+        "dtype": "str",
+        "nulls": 0,
+        "sample": "Paid"
+      },
+      "payment_date": {
+        "dtype": "str",
+        "nulls": 2066,
+        "sample": "2023-07-09"
+      },
+      "tax_authority": {
+        "dtype": "str",
+        "nulls": 0,
+        "sample": "Pune Urban Development Authority / Municipal Council"
+      },
+      "data_status": {
+        "dtype": "str",
+        "nulls": 0,
+        "sample": "SYNTHETIC"
+      },
+      "provenance": {
+        "dtype": "str",
+        "nulls": 0,
+        "sample": "Synthetic municipal / panchayat property tax assessment"
+      }
+    }
+  },
+  "mortgages_encumbrances": {
+    "count": 1250,
+    "columns": {
+      "encumbrance_id": {
+        "dtype": "str",
+        "nulls": 0,
+        "sample": "ENC_MH_000001"
+      },
+      "parcel_id": {
+        "dtype": "str",
+        "nulls": 0,
+        "sample": "PRCL_27_05_001_0038"
+      },
+      "simulated_ulpin": {
+        "dtype": "str",
+        "nulls": 0,
+        "sample": "2705001MPRQKBK"
+      },
+      "mortgage_id": {
+        "dtype": "str",
+        "nulls": 0,
+        "sample": "MTG-MH-2021-93810"
+      },
+      "lender_name": {
+        "dtype": "str",
+        "nulls": 0,
+        "sample": "State Apex Agriculture & Rural Development Cooperative Bank"
+      },
+      "loan_amount_inr": {
+        "dtype": "float64",
+        "nulls": 0,
+        "sample": "600000.0"
+      },
+      "mortgage_date": {
+        "dtype": "str",
+        "nulls": 0,
+        "sample": "2021-05-07"
+      },
+      "loan_status": {
+        "dtype": "str",
+        "nulls": 0,
+        "sample": "Closed / Discharged"
+      },
+      "release_date": {
+        "dtype": "str",
+        "nulls": 856,
+        "sample": "2022-02-23"
+      },
+      "encumbrance_status": {
+        "dtype": "str",
+        "nulls": 0,
+        "sample": "Released"
+      },
+      "charge_type": {
+        "dtype": "str",
+        "nulls": 0,
+        "sample": "First Registered Equitable Mortgage"
+      },
+      "data_status": {
+        "dtype": "str",
+        "nulls": 0,
+        "sample": "SYNTHETIC"
+      },
+      "provenance": {
+        "dtype": "str",
+        "nulls": 0,
+        "sample": "Synthetic banking encumbrance register"
+      }
+    }
+  },
+  "building_permits": {
+    "count": 950,
+    "columns": {
+      "permit_id": {
+        "dtype": "str",
+        "nulls": 0,
+        "sample": "BP_PB_000001"
+      },
+      "parcel_id": {
+        "dtype": "str",
+        "nulls": 0,
+        "sample": "PRCL_03_04_003_0018"
+      },
+      "simulated_ulpin": {
+        "dtype": "str",
+        "nulls": 0,
+        "sample": "0304003UKIOW7B"
+      },
+      "application_number": {
+        "dtype": "str",
+        "nulls": 0,
+        "sample": "BP-APP-PB-2021-1410"
+      },
+      "permit_type": {
+        "dtype": "str",
+        "nulls": 0,
+        "sample": "Residential Apartment Building (G+4)"
+      },
+      "proposed_construction_area_sq_m": {
+        "dtype": "float64",
+        "nulls": 0,
+        "sample": "850.0"
+      },
+      "building_height_m": {
+        "dtype": "float64",
+        "nulls": 0,
+        "sample": "8.4"
+      },
+      "application_date": {
+        "dtype": "str",
+        "nulls": 0,
+        "sample": "2021-02-23"
+      },
+      "approval_date": {
+        "dtype": "str",
+        "nulls": 95,
+        "sample": "2021-03-31"
+      },
+      "approval_status": {
+        "dtype": "str",
+        "nulls": 0,
+        "sample": "Approved"
+      },
+      "authority_name": {
+        "dtype": "str",
+        "nulls": 0,
+        "sample": "Bathinda Development Authority (BDA)"
+      },
+      "data_status": {
+        "dtype": "str",
+        "nulls": 0,
+        "sample": "SYNTHETIC"
+      },
+      "provenance": {
+        "dtype": "str",
+        "nulls": 0,
+        "sample": "Synthetic municipal / urban development authority building sanction"
+      }
+    }
+  },
+  "audit_history": {
+    "count": 3500,
+    "columns": {
+      "audit_id": {
+        "dtype": "str",
+        "nulls": 0,
+        "sample": "AUD_MH_0000001"
+      },
+      "parcel_id": {
+        "dtype": "str",
+        "nulls": 0,
+        "sample": "PRCL_27_05_001_0038"
+      },
+      "simulated_ulpin": {
+        "dtype": "str",
+        "nulls": 0,
+        "sample": "2705001MPRQKBK"
+      },
+      "operation_type": {
+        "dtype": "str",
+        "nulls": 0,
+        "sample": "RESTRICTION_NOTIFIED"
+      },
+      "table_name": {
+        "dtype": "str",
+        "nulls": 0,
+        "sample": "land_restrictions"
+      },
+      "old_value": {
+        "dtype": "str",
+        "nulls": 0,
+        "sample": "{'legal_status': 'Clear'}"
+      },
+      "new_value": {
+        "dtype": "str",
+        "nulls": 0,
+        "sample": "{'restriction': 'Interim Injunction Order', 'status': 'Active'}"
+      },
+      "modified_by": {
+        "dtype": "str",
+        "nulls": 0,
+        "sample": "circle_officer_nagpur"
+      },
+      "timestamp": {
+        "dtype": "str",
+        "nulls": 0,
+        "sample": "2021-01-14"
+      },
+      "change_reason": {
+        "dtype": "str",
+        "nulls": 0,
+        "sample": "Civil Court stay order communication entered into land registry"
+      },
+      "data_status": {
+        "dtype": "str",
+        "nulls": 0,
+        "sample": "SYNTHETIC"
+      },
+      "provenance": {
+        "dtype": "str",
+        "nulls": 0,
+        "sample": "Synthetic immutable audit trail event"
+      }
+    }
+  }
+}

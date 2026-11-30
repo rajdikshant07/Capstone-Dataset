@@ -1,0 +1,10 @@
+dataset_name,source_crs,target_interchange_crs,min_longitude,max_longitude,min_latitude,max_latitude,coordinate_order,bounds_valid_india,metric_utm_evaluation,validation_status
+states,EPSG:4326,EPSG:4326,70.3522,79.5382,16.285,32.054,Longitude_Latitude (X_Y),True,N/A,COMPLIANT
+districts,EPSG:4326,EPSG:4326,70.5522,79.3382,16.485,31.854,Longitude_Latitude (X_Y),True,N/A,COMPLIANT
+villages,EPSG:4326,EPSG:4326,70.6042,79.1962,16.549,31.8,Longitude_Latitude (X_Y),True,N/A,COMPLIANT
+parcels,EPSG:4326,EPSG:4326,70.6122,79.1882,16.556,31.793,Longitude_Latitude (X_Y),True,PASSED (Mean Divergence: 0.1002%),COMPLIANT
+land_use,EPSG:4326,EPSG:4326,70.6122,79.1882,16.556,31.793,Longitude_Latitude (X_Y),True,N/A,COMPLIANT
+roads,EPSG:4326,EPSG:4326,70.5822,79.3282,16.5594,31.7896,Longitude_Latitude (X_Y),True,N/A,COMPLIANT
+water_bodies,EPSG:4326,EPSG:4326,70.6008,79.3096,16.525,31.7854,Longitude_Latitude (X_Y),True,N/A,COMPLIANT
+utilities,EPSG:4326,EPSG:4326,70.61343,79.18574,16.55694,31.79131,Longitude_Latitude (X_Y),True,N/A,COMPLIANT
+land_restrictions,EPSG:4326,EPSG:4326,70.6122,79.18217,16.55756,31.79221,Longitude_Latitude (X_Y),True,N/A,COMPLIANT

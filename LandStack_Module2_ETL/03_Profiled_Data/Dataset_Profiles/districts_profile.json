@@ -1,0 +1,163 @@
+{
+  "dataset_name": "districts",
+  "input_path": "D:\\Study And Work\\College\\Seventh Semester\\Capstone\\MyRole\\MODULE_1_FREEZE\\01_Data_Acquisition\\Administrative_Geography\\districts.geojson",
+  "file_format": "geojson",
+  "category": "geospatial",
+  "file_size_bytes": 16298,
+  "file_size_kb": 15.92,
+  "record_count": 15,
+  "column_count": 13,
+  "primary_id_column": "district_id",
+  "unique_id_count": 15,
+  "id_duplicate_count": 0,
+  "exact_duplicate_rows": 0,
+  "total_null_cells": 0,
+  "overall_null_percentage": 0.0,
+  "geospatial_profile": {
+    "crs": "EPSG:4326",
+    "geometry_types": [
+      "Polygon"
+    ],
+    "valid_geometries_count": 15,
+    "invalid_geometries_count": 0,
+    "total_bounds": {
+      "min_lon": 70.5522,
+      "min_lat": 16.485,
+      "max_lon": 79.3382,
+      "max_lat": 31.854
+    }
+  },
+  "columns": {
+    "district_id": {
+      "data_type": "str",
+      "null_count": 0,
+      "null_percentage": 0.0,
+      "unique_values_count": 15,
+      "top_frequencies": {
+        "MH_PUN": 1,
+        "MH_NAG": 1,
+        "MH_NSK": 1,
+        "MH_CSN": 1,
+        "MH_KOL": 1
+      }
+    },
+    "district_code": {
+      "data_type": "str",
+      "null_count": 0,
+      "null_percentage": 0.0,
+      "unique_values_count": 5,
+      "top_frequencies": {
+        "01": 3,
+        "02": 3,
+        "03": 3,
+        "04": 3,
+        "05": 3
+      }
+    },
+    "district_name": {
+      "data_type": "str",
+      "null_count": 0,
+      "null_percentage": 0.0,
+      "unique_values_count": 15,
+      "top_frequencies": {
+        "Pune": 1,
+        "Nagpur": 1,
+        "Nashik": 1,
+        "Chhatrapati Sambhajinagar": 1,
+        "Kolhapur": 1
+      }
+    },
+    "state_id": {
+      "data_type": "str",
+      "null_count": 0,
+      "null_percentage": 0.0,
+      "unique_values_count": 3,
+      "top_frequencies": {
+        "MH": 5,
+        "PB": 5,
+        "GJ": 5
+      }
+    },
+    "state_name": {
+      "data_type": "str",
+      "null_count": 0,
+      "null_percentage": 0.0,
+      "unique_values_count": 3,
+      "top_frequencies": {
+        "Maharashtra": 5,
+        "Punjab": 5,
+        "Gujarat": 5
+      }
+    },
+    "headquarters": {
+      "data_type": "str",
+      "null_count": 0,
+      "null_percentage": 0.0,
+      "unique_values_count": 15,
+      "top_frequencies": {
+        "Pune": 1,
+        "Nagpur": 1,
+        "Nashik": 1,
+        "Chhatrapati Sambhajinagar": 1,
+        "Kolhapur": 1
+      }
+    },
+    "latitude": {
+      "data_type": "float64",
+      "null_count": 0,
+      "null_percentage": 0.0,
+      "unique_values_count": 15,
+      "min": 16.705,
+      "max": 31.634,
+      "mean": 24.1784,
+      "std": 5.1934
+    },
+    "longitude": {
+      "data_type": "float64",
+      "null_count": 0,
+      "null_percentage": 0.0,
+      "unique_values_count": 15,
+      "min": 70.8022,
+      "max": 79.0882,
+      "mean": 74.3988,
+      "std": 1.9799
+    },
+    "sample_village_count": {
+      "data_type": "int32",
+      "null_count": 0,
+      "null_percentage": 0.0,
+      "unique_values_count": 1,
+      "min": 5.0,
+      "max": 5.0,
+      "mean": 5.0,
+      "std": 0.0
+    },
+    "boundary_type": {
+      "data_type": "str",
+      "null_count": 0,
+      "null_percentage": 0.0,
+      "unique_values_count": 1,
+      "top_frequencies": {
+        "SYNTHETIC_ENVELOPE": 15
+      }
+    },
+    "data_status": {
+      "data_type": "str",
+      "null_count": 0,
+      "null_percentage": 0.0,
+      "unique_values_count": 1,
+      "top_frequencies": {
+        "SYNTHETIC": 15
+      }
+    },
+    "provenance": {
+      "data_type": "str",
+      "null_count": 0,
+      "null_percentage": 0.0,
+      "unique_values_count": 1,
+      "top_frequencies": {
+        "Generated synthetic district anchor for Land Stack simulation": 15
+      }
+    }
+  }
+}

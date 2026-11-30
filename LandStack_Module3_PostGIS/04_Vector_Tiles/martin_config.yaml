@@ -1,0 +1,27 @@
+# =============================================================================
+# Land Stack: Integrated GIS-Based Digital Public Infrastructure for Land Governance
+# Module 3 / Phase 3: PostgreSQL 16 + PostGIS 3.4 Spatial Database
+# Configuration: Martin High-Speed Rust-Based Vector Tile Server
+# =============================================================================
+
+srv:
+  listen_addresses: '0.0.0.0:7800'
+  cors:
+    allow_origin: '*'
+    allow_methods: ['GET', 'OPTIONS']
+    allow_headers: ['Content-Type', 'Authorization']
+
+postgres:
+  connection_string: 'postgresql://postgres:postgres123@localhost:5432/landstack_db'
+  ssl_mode: disable
+  pool_size: 20
+  auto_publish:
+    tables:
+      from_schemas: ['landstack']
+      id_format: '{schema}.{table}'
+    functions:
+      from_schemas: ['landstack']
+      id_format: '{schema}.{function}'
+
+cache:
+  size: 512MB
